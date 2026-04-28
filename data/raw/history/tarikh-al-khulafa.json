@@ -1,0 +1,73 @@
+[
+  {
+    "id": "abu-bakr",
+    "name": "Abu Bakr al-Siddiq",
+    "era": "rashidun",
+    "summary_urdu": "حضرت ابو بکر رضی اللہ عنہ پہلے خلیفہ راشد ہیں، جنہوں نے ارتداد کی جنگیں منظم کیں اور قرآن کے جمع میں اہم کردار ادا کیا۔",
+    "summary_en": "Abu Bakr (Allah be pleased with him) was the first Rightly Guided Caliph, known for unifying the community and the compilation of the Qur'an in the context of the wars of apostasy.",
+    "keywords": ["abu bakr", "rashidun", "caliph", "khilafah"],
+    "timeline": [
+      { "year": "632 CE", "event": "Became Caliph after the Messenger of Allah ﷺ" },
+      { "year": "634 CE", "event": "Death; Umar succeeded" }
+    ],
+    "sections": [
+      {
+        "title": "Governance",
+        "urdu": "حضرت ابو بکر نے سخت مگر منصفانہ انتظام کیا، اور زکوٰۃ کے نفاذ کو جاری رکھا۔",
+        "english": "Abu Bakr upheld zakat collection, appointed capable governors, and responded to threats to unity with firmness guided by consultation.",
+        "keywords": ["governance", "zakat", "unity"]
+      },
+      {
+        "title": "Character",
+        "urdu": "ان کی سادگی، خشوع، اور قرآن کی محبت مشہور ہے۔",
+        "english": "His humility, closeness to revelation, and care for community welfare are emphasised in classical sources.",
+        "keywords": ["character", "humility"]
+      }
+    ]
+  },
+  {
+    "id": "umar-ibn-khattab",
+    "name": "Umar ibn al-Khattab",
+    "era": "rashidun",
+    "summary_urdu": "حضرت عمر رضی اللہ عنہ دوسرے خلیفہ راشد ہیں؛ انصاف، دیوان، اور فتوحات کے انتظام میں ان کا نام نمایاں ہے۔",
+    "summary_en": "Umar ibn al-Khattab (Allah be pleased with him) was the second Rightly Guided Caliph, noted for administrative reforms and justice.",
+    "keywords": ["umar", "justice", "rashidun", "khalifa"],
+    "timeline": [
+      { "year": "634 CE", "event": "Became Caliph" },
+      { "year": "644 CE", "event": "Martyrdom" }
+    ],
+    "sections": [
+      {
+        "title": "Governance",
+        "urdu": "دیوان کی بنیاد اور صوبوں کی تنظیم سے ریاستی انتظام مستحکم ہوا۔",
+        "english": "Central registers (dīwān) and provincial organisation expanded; consultative practice (shūrā) remained central in accounts of his rule.",
+        "keywords": ["governance", "diwan", "justice"]
+      },
+      {
+        "title": "Teachings",
+        "urdu": "عوام میں انصاف، سادگی، اور ذمہ داری کی تاکید۔",
+        "english": "Sources stress accountability of officials, care for non-Muslim subjects under treaty, and emphasis on measured use of public funds.",
+        "keywords": ["justice", "accountability"]
+      }
+    ]
+  },
+  {
+    "id": "harun-al-rashid",
+    "name": "Harun al-Rashid",
+    "era": "abbasid",
+    "summary_urdu": "عباسی خلیفہ؛ بغداد کے عہد میں سیاست و ثقافت کے حوالے سے معروف نام۔",
+    "summary_en": "Abbasid caliph associated with the high period of Baghdad; political and cultural developments are discussed in narrative histories (this is not hadith).",
+    "keywords": ["abbasid", "baghdad", "harun"],
+    "timeline": [
+      { "year": "786 CE", "event": "Accession (classical dating varies by source)" }
+    ],
+    "sections": [
+      {
+        "title": "Court and administration",
+        "urdu": "درباری انتظام اور صوبوں سے تعلقات کے بیانات تاریخی مآخذ میں ملتے ہیں۔",
+        "english": "Court protocol, viziers, and provincial relations appear in chronicles; treat as historical narrative, not Prophetic hadith.",
+        "keywords": ["administration", "baghdad"]
+      }
+    ]
+  }
+]

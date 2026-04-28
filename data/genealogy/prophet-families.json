@@ -1,0 +1,424 @@
+{
+  "meta": {
+    "version": "1.0",
+    "description": "Detailed family tree per prophet - person by person",
+    "sources": ["Quran", "Authentic Hadith", "Studio Arabiya", "Islamic scholarship"],
+    "reference": "https://www.studioarabiyainegypt.com/family-tree-of-prophets/"
+  },
+  "families": {
+    "adam": {
+      "prophetId": "adam",
+      "prophetName": "Adam",
+      "arabic": "آدم",
+      "parents": [],
+      "spouses": [
+        { "id": "hawwa", "name": "Hawwa (Eve)", "arabic": "حواء", "relation": "wife" }
+      ],
+      "children": [
+        { "id": "qabil", "name": "Qabil (Cain)", "arabic": "قابيل", "type": "person" },
+        { "id": "habil", "name": "Habil (Abel)", "arabic": "هابيل", "type": "person" },
+        { "id": "sheth", "name": "Sheth (Seth)", "arabic": "شيث", "type": "person", "note": "Lineage continued through Sheth" }
+      ],
+      "siblings": []
+    },
+    "idris": {
+      "prophetId": "idris",
+      "prophetName": "Idris",
+      "arabic": "إدريس",
+      "parents": [
+        { "id": "adam", "name": "Adam", "arabic": "آدم", "relation": "ancestor" },
+        { "id": "sheth", "name": "Sheth (Seth)", "arabic": "شيث", "relation": "ancestor", "note": "Lineage through Sheth" }
+      ],
+      "spouses": [],
+      "children": [],
+      "siblings": [],
+      "note": "Descendant of Adam through Sheth. Identified with Enoch in some traditions"
+    },
+    "nuh": {
+      "prophetId": "nuh",
+      "prophetName": "Nuh",
+      "arabic": "نوح",
+      "parents": [],
+      "spouses": [
+        { "id": "naamah", "name": "Na'amah", "arabic": "نعمه", "relation": "wife" }
+      ],
+      "children": [
+        { "id": "sam", "name": "Sam (Shem)", "arabic": "سام", "type": "person", "note": "Ancestor of Arabs and prophets" },
+        { "id": "ham", "name": "Ham", "arabic": "حام", "type": "person", "note": "Ancestor of African peoples" },
+        { "id": "yafith", "name": "Yafith (Japheth)", "arabic": "يافث", "type": "person", "note": "Ancestor of European peoples" },
+        { "id": "yam", "name": "Yam (Canaan)", "arabic": "يام", "type": "person", "note": "Did not board the Ark" }
+      ],
+      "siblings": []
+    },
+    "hud": {
+      "prophetId": "hud",
+      "prophetName": "Hud",
+      "arabic": "هود",
+      "parents": [
+        { "id": "abdullah-hud", "name": "Abdullah", "arabic": "عبدالله", "relation": "father" }
+      ],
+      "spouses": [],
+      "children": [
+        { "id": "haran", "name": "Haran", "arabic": "هاران", "relation": "son", "note": "Father of Lut" }
+      ],
+      "siblings": [],
+      "note": "Sent to people of Ad"
+    },
+    "salih": {
+      "prophetId": "salih",
+      "prophetName": "Salih",
+      "arabic": "صالح",
+      "parents": [
+        { "id": "ars", "name": "'Ars", "arabic": "عارص", "relation": "father" }
+      ],
+      "spouses": [],
+      "children": [],
+      "siblings": [],
+      "note": "Sent to Thamud. Descendant of Yafith (son of Nuh)"
+    },
+    "ibrahim": {
+      "prophetId": "ibrahim",
+      "prophetName": "Ibrahim",
+      "arabic": "إبراهيم",
+      "parents": [
+        { "id": "azar", "name": "Azar", "arabic": "آزر", "relation": "father" },
+        { "id": "mahalath", "name": "Mahalath", "relation": "mother" }
+      ],
+      "spouses": [
+        { "id": "sarah", "name": "Sarah", "arabic": "سارة", "relation": "wife", "note": "Mother of Ishaq" },
+        { "id": "hajar", "name": "Hajar (Hagar)", "arabic": "هاجر", "relation": "wife", "note": "Mother of Ismail" },
+        { "id": "keturah", "name": "Keturah", "arabic": "قطورة", "relation": "wife", "note": "Married after Sarah's death" }
+      ],
+      "children": [
+        { "id": "ismail", "name": "Isma'il", "arabic": "إسماعيل", "type": "prophet", "mother": "hajar" },
+        { "id": "ishaq", "name": "Ishaq", "arabic": "إسحاق", "type": "prophet", "mother": "sarah" },
+        { "id": "zimran", "name": "Zimran", "type": "person", "mother": "keturah" },
+        { "id": "jokshan", "name": "Jokshan", "type": "person", "mother": "keturah" },
+        { "id": "medan", "name": "Medan", "type": "person", "mother": "keturah" },
+        { "id": "midian", "name": "Midian", "type": "person", "mother": "keturah" },
+        { "id": "ishbak", "name": "Ishbak", "type": "person", "mother": "keturah" },
+        { "id": "shuah", "name": "Shuah", "type": "person", "mother": "keturah" }
+      ],
+      "siblings": []
+    },
+    "lut": {
+      "prophetId": "lut",
+      "prophetName": "Lut",
+      "arabic": "لوط",
+      "parents": [
+        { "id": "haran", "name": "Haran", "arabic": "هاران", "relation": "father", "note": "Son of Hud" }
+      ],
+      "spouses": [],
+      "children": [],
+      "siblings": [],
+      "note": "Grandson of Prophet Hud"
+    },
+    "ismail": {
+      "prophetId": "ismail",
+      "prophetName": "Isma'il",
+      "arabic": "إسماعيل",
+      "parents": [
+        { "id": "ibrahim", "name": "Ibrahim", "relation": "father" },
+        { "id": "hajar", "name": "Hajar", "relation": "mother" }
+      ],
+      "spouses": [],
+      "children": [
+        { "id": "qidar", "name": "Qidar", "arabic": "قيدار", "type": "person", "note": "Ancestor of Quraysh" }
+      ],
+      "siblings": [
+        { "id": "ishaq", "name": "Ishaq", "relation": "brother" }
+      ]
+    },
+    "ishaq": {
+      "prophetId": "ishaq",
+      "prophetName": "Ishaq",
+      "arabic": "إسحاق",
+      "parents": [
+        { "id": "ibrahim", "name": "Ibrahim", "relation": "father" },
+        { "id": "sarah", "name": "Sarah", "relation": "mother" }
+      ],
+      "spouses": [
+        { "id": "rifqah", "name": "Rifqah (Rebecca)", "arabic": "رفقة", "relation": "wife" }
+      ],
+      "children": [
+        { "id": "yaqub", "name": "Yaqub", "arabic": "يعقوب", "type": "prophet" },
+        { "id": "esau", "name": "Esau", "arabic": "العيص", "type": "person" }
+      ],
+      "siblings": [
+        { "id": "ismail", "name": "Isma'il", "relation": "brother" }
+      ]
+    },
+    "yaqub": {
+      "prophetId": "yaqub",
+      "prophetName": "Yaqub",
+      "arabic": "يعقوب",
+      "parents": [
+        { "id": "ishaq", "name": "Ishaq", "arabic": "إسحاق", "relation": "father" },
+        { "id": "rifqah", "name": "Rifqah (Rebecca)", "arabic": "رفقة", "relation": "mother" }
+      ],
+      "spouses": [
+        { "id": "raheel", "name": "Raheel (Rachel)", "arabic": "راحيل", "relation": "wife" },
+        { "id": "leah", "name": "Leah", "arabic": "ليا", "relation": "wife" }
+      ],
+      "children": [
+        { "id": "yusuf", "name": "Yusuf", "arabic": "يوسف", "type": "prophet" },
+        { "id": "binyamin", "name": "Binyamin (Benjamin)", "arabic": "بنيامين", "type": "person" },
+        { "id": "reuben", "name": "Reuben", "arabic": "رأوبين", "type": "person" },
+        { "id": "simeon", "name": "Simeon", "arabic": "شمعون", "type": "person" },
+        { "id": "levi", "name": "Levi", "arabic": "لاوي", "type": "person" },
+        { "id": "judah", "name": "Judah", "arabic": "يهوذا", "type": "person", "note": "Ancestor of Dawud" },
+        { "id": "issachar", "name": "Issachar", "arabic": "يساكر", "type": "person" },
+        { "id": "zebulun", "name": "Zebulun", "arabic": "زبولون", "type": "person" },
+        { "id": "dan", "name": "Dan", "arabic": "دان", "type": "person" },
+        { "id": "naphtali", "name": "Naphtali", "arabic": "نفتالي", "type": "person" },
+        { "id": "gad", "name": "Gad", "arabic": "جاد", "type": "person" },
+        { "id": "asher", "name": "Asher", "arabic": "أشير", "type": "person" }
+      ],
+      "siblings": []
+    },
+    "yusuf": {
+      "prophetId": "yusuf",
+      "prophetName": "Yusuf",
+      "arabic": "يوسف",
+      "parents": [
+        { "id": "yaqub", "name": "Yaqub", "arabic": "يعقوب", "relation": "father" },
+        { "id": "raheel", "name": "Raheel (Rachel)", "arabic": "راحيل", "relation": "mother" }
+      ],
+      "spouses": [
+        { "id": "zuleikha", "name": "Zuleikha", "arabic": "زليخا", "relation": "wife" }
+      ],
+      "children": [
+        { "id": "efraim", "name": "Efraim", "type": "person" },
+        { "id": "manasseh", "name": "Manasseh", "type": "person" }
+      ],
+      "siblings": [
+        { "id": "binyamin", "name": "Binyamin (Benjamin)", "arabic": "بنيامين", "relation": "brother" },
+        { "id": "reuben", "name": "Reuben", "relation": "brother" },
+        { "id": "simeon", "name": "Simeon", "relation": "brother" },
+        { "id": "levi", "name": "Levi", "relation": "brother" },
+        { "id": "judah", "name": "Judah", "relation": "brother" }
+      ]
+    },
+    "ayyub": {
+      "prophetId": "ayyub",
+      "prophetName": "Ayyub",
+      "arabic": "أيوب",
+      "parents": [
+        { "id": "yaakboun", "name": "Yaakboun", "arabic": "يعقوبون", "relation": "father" }
+      ],
+      "spouses": [
+        { "id": "rahma", "name": "Rahma", "arabic": "رحمة", "relation": "wife" }
+      ],
+      "children": [
+        { "id": "dhul-kifl", "name": "Dhu'l-Kifl", "arabic": "ذو الكفل", "type": "prophet" }
+      ],
+      "siblings": [],
+      "note": "Descendant of Yaqub (through Yahudza). Known for his patience"
+    },
+    "shuayb": {
+      "prophetId": "shuayb",
+      "prophetName": "Shu'ayb",
+      "arabic": "شعيب",
+      "parents": [
+        { "id": "safyun", "name": "Safyun", "arabic": "صفيون", "relation": "father" }
+      ],
+      "spouses": [],
+      "children": [
+        { "id": "safura", "name": "Safura", "arabic": "صفورا", "type": "person", "note": "Married Musa" }
+      ],
+      "siblings": [],
+      "note": "Sent to Madyan. Related to Lut's lineage (collateral branch)"
+    },
+    "musa": {
+      "prophetId": "musa",
+      "prophetName": "Musa",
+      "arabic": "موسى",
+      "parents": [
+        { "id": "imran", "name": "Imran", "arabic": "عمران", "relation": "father" },
+        { "id": "yochebed", "name": "Yochebed", "arabic": "يوكابد", "relation": "mother" }
+      ],
+      "spouses": [
+        { "id": "safura", "name": "Safura", "arabic": "صفورا", "relation": "wife", "note": "Daughter of Shu'ayb" }
+      ],
+      "children": [
+        { "id": "gershom", "name": "Gershom", "arabic": "جرشوم", "type": "person" },
+        { "id": "eliezer", "name": "Eliezer", "arabic": "اليعازر", "type": "person" }
+      ],
+      "siblings": [
+        { "id": "harun", "name": "Harun", "relation": "brother" },
+        { "id": "maryam-sister", "name": "Maryam (sister)", "relation": "sister" }
+      ]
+    },
+    "harun": {
+      "prophetId": "harun",
+      "prophetName": "Harun",
+      "arabic": "هارون",
+      "parents": [
+        { "id": "imran", "name": "Imran", "arabic": "عمران", "relation": "father" },
+        { "id": "yochebed", "name": "Yochebed", "arabic": "يوكابد", "relation": "mother" }
+      ],
+      "spouses": [
+        { "id": "elishaba", "name": "Elishaba", "arabic": "اليشابع", "relation": "wife" }
+      ],
+      "children": [
+        { "id": "nadab", "name": "Nadab", "type": "person" },
+        { "id": "abihu", "name": "Abihu", "type": "person" },
+        { "id": "eleazar", "name": "Eleazar", "type": "person" },
+        { "id": "ithmar", "name": "Ithamar", "type": "person" }
+      ],
+      "siblings": [
+        { "id": "musa", "name": "Musa", "relation": "brother" }
+      ]
+    },
+    "dhul-kifl": {
+      "prophetId": "dhul-kifl",
+      "prophetName": "Dhu'l-Kifl",
+      "arabic": "ذو الكفل",
+      "parents": [
+        { "id": "ayyub", "name": "Ayyub", "arabic": "أيوب", "relation": "father", "type": "prophet" }
+      ],
+      "spouses": [],
+      "children": [],
+      "siblings": [],
+      "note": "Son of Prophet Ayyub"
+    },
+    "dawud": {
+      "prophetId": "dawud",
+      "prophetName": "Dawud",
+      "arabic": "داود",
+      "parents": [
+        { "id": "yishai", "name": "Yishai (Jesse)", "arabic": "يسى", "relation": "father", "note": "Descendant of Judah" }
+      ],
+      "spouses": [
+        { "id": "bat-sheba", "name": "Bat-Sheba", "arabic": "بتشبع", "relation": "wife", "note": "Mother of Sulayman" }
+      ],
+      "children": [
+        { "id": "sulayman", "name": "Sulayman", "arabic": "سليمان", "type": "prophet" }
+      ],
+      "siblings": [],
+      "note": "Had many children; Sulayman was chosen as successor"
+    },
+    "sulayman": {
+      "prophetId": "sulayman",
+      "prophetName": "Sulayman",
+      "arabic": "سليمان",
+      "parents": [
+        { "id": "dawud", "name": "Dawud", "relation": "father" },
+        { "id": "bat-sheba", "name": "Bat-Sheba", "relation": "mother" }
+      ],
+      "spouses": [],
+      "children": [
+        { "id": "rehoboam", "name": "Rehoboam", "arabic": "رحبعام", "type": "person" }
+      ],
+      "siblings": []
+    },
+    "ilyas": {
+      "prophetId": "ilyas",
+      "prophetName": "Ilyas",
+      "arabic": "إلياس",
+      "parents": [
+        { "id": "yasin", "name": "Yasin", "arabic": "ياسين", "relation": "father" }
+      ],
+      "spouses": [],
+      "children": [],
+      "siblings": [
+        { "id": "ukhtub", "name": "Ukhtub", "arabic": "أختوب", "relation": "cousin", "note": "Father of Alyasa" }
+      ],
+      "note": "Descendant of Harun. Mentor of Alyasa"
+    },
+    "alyasa": {
+      "prophetId": "alyasa",
+      "prophetName": "Alyasa'",
+      "arabic": "اليسع",
+      "parents": [
+        { "id": "ukhtub", "name": "Ukhtub", "arabic": "أختوب", "relation": "father" }
+      ],
+      "spouses": [],
+      "children": [],
+      "siblings": [],
+      "note": "Successor of Ilyas. Descendant of Harun (through Izar, Fahnaz)"
+    },
+    "yunus": {
+      "prophetId": "yunus",
+      "prophetName": "Yunus",
+      "arabic": "يونس",
+      "parents": [
+        { "id": "matta", "name": "Matta", "arabic": "ماطا", "relation": "father" }
+      ],
+      "spouses": [],
+      "children": [],
+      "siblings": [],
+      "note": "Sent to People of Nineveh. Descendant of Yaqub through Bunyamin"
+    },
+    "zakariya": {
+      "prophetId": "zakariya",
+      "prophetName": "Zakariya",
+      "arabic": "زكريا",
+      "parents": [],
+      "spouses": [
+        { "id": "elizabeth", "name": "Elizabeth", "arabic": "اليصابات", "relation": "wife" }
+      ],
+      "children": [
+        { "id": "yahya", "name": "Yahya", "arabic": "يحيى", "type": "prophet" }
+      ],
+      "siblings": []
+    },
+    "yahya": {
+      "prophetId": "yahya",
+      "prophetName": "Yahya",
+      "arabic": "يحيى",
+      "parents": [
+        { "id": "zakariya", "name": "Zakariya", "relation": "father" },
+        { "id": "elizabeth", "name": "Elizabeth", "relation": "mother" }
+      ],
+      "spouses": [],
+      "children": [],
+      "siblings": []
+    },
+    "isa": {
+      "prophetId": "isa",
+      "prophetName": "Isa",
+      "arabic": "عيسى",
+      "parents": [
+        { "id": "maryam", "name": "Maryam", "arabic": "مريم", "relation": "mother" }
+      ],
+      "spouses": [],
+      "children": [],
+      "siblings": [],
+      "note": "Born to Maryam without human father"
+    },
+    "prophet-muhammad": {
+      "prophetId": "prophet-muhammad",
+      "prophetName": "Muhammad",
+      "arabic": "محمد",
+      "parents": [
+        { "id": "abdullah", "name": "Abdullah", "arabic": "عبدالله", "relation": "father" },
+        { "id": "aminah", "name": "Aminah", "arabic": "آمنة", "relation": "mother" }
+      ],
+      "spouses": [
+        { "id": "khadijah", "name": "Khadijah bint Khuwaylid", "arabic": "خديجة بنت خويلد", "relation": "wife", "note": "First wife, mother of his children" },
+        { "id": "sawda", "name": "Sawda bint Zam'a", "arabic": "سودة بنت زمعة", "relation": "wife" },
+        { "id": "aisha", "name": "Aisha bint Abu Bakr", "arabic": "عائشة بنت أبي بكر", "relation": "wife" },
+        { "id": "hafsa", "name": "Hafsa bint Umar", "arabic": "حفصة بنت عمر", "relation": "wife" },
+        { "id": "zaynab-khuzayma", "name": "Zaynab bint Khuzayma", "arabic": "زينب بنت خزيمة", "relation": "wife" },
+        { "id": "umm-habiba", "name": "Umm Habiba (Ramla)", "arabic": "أم حبيبة", "relation": "wife" },
+        { "id": "juwayriyya", "name": "Juwayriyya bint Al-Harith", "arabic": "جويرية بنت الحارث", "relation": "wife" },
+        { "id": "maymunah", "name": "Maymunah bint Al-Harith", "arabic": "ميمونة بنت الحارث", "relation": "wife" },
+        { "id": "safiyya", "name": "Safiyya bint Huyayy", "arabic": "صفية بنت حيي", "relation": "wife" },
+        { "id": "zaynab-jahsh", "name": "Zaynab bint Jahsh", "arabic": "زينب بنت جحش", "relation": "wife" },
+        { "id": "umm-salamah", "name": "Umm Salamah", "arabic": "أم سلمة", "relation": "wife" },
+        { "id": "maria", "name": "Maria al-Qibtiyya", "arabic": "مارية القبطية", "relation": "wife" }
+      ],
+      "children": [
+        { "id": "qasim", "name": "Qasim", "arabic": "القاسم", "type": "person", "mother": "khadijah" },
+        { "id": "zaynab-daughter", "name": "Zaynab", "arabic": "زينب", "type": "person", "mother": "khadijah" },
+        { "id": "ruqayyah", "name": "Ruqayyah", "arabic": "رقية", "type": "person", "mother": "khadijah" },
+        { "id": "umm-kulthum", "name": "Umm Kulthum", "arabic": "أم كلثوم", "type": "person", "mother": "khadijah" },
+        { "id": "fatima", "name": "Fatima", "arabic": "فاطمة", "type": "person", "mother": "khadijah", "note": "Mother of Ahl al-Bayt" },
+        { "id": "abdullah-son", "name": "Abdullah", "arabic": "عبدالله", "type": "person", "mother": "khadijah" },
+        { "id": "ibrahim-son", "name": "Ibrahim", "arabic": "إبراهيم", "type": "person", "mother": "maria" }
+      ],
+      "siblings": []
+    }
+  }
+}

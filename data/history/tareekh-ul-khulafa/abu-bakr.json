@@ -1,0 +1,67 @@
+{
+  "id": "abu-bakr",
+  "title": {
+    "urdu": "حضرت ابو بکر رضی اللہ عنہ",
+    "english": "Abu Bakr al-Siddiq"
+  },
+  "summary": {
+    "urdu": "پہلے خلیفہٴ راشد؛ ارتدادی جنگوں کا انتظام، زکوٰۃ، اور امت کی یکجہتی کے لیے مشہور دور۔",
+    "english": "The first Rightly Guided Caliph; remembered for the wars of apostasy, zakat, and steering early communal unity (historical narratives)."
+  },
+  "keywords": ["Abu Bakr", "rashidun", "khilafah", "apostasy wars", "zakat"],
+  "era": "rashidun",
+  "caliphName": {
+    "urdu": "حضرت ابو بکر الصدیق رضی اللہ عنہ",
+    "english": "Abu Bakr al-Siddiq"
+  },
+  "timeline": [
+    {
+      "year": "632 CE",
+      "urdu": "خلافت۔",
+      "english": "Accession after the Prophet ﷺ."
+    },
+    {
+      "year": "634 CE",
+      "urdu": "وفات؛ حضرت عمر رضی اللہ عنہ کو خلافت۔",
+      "english": "Death; Umar succeeds."
+    }
+  ],
+  "sections": [
+    {
+      "id": "ab-h0",
+      "type": "heading",
+      "urdu": "تعارف",
+      "english": "Overview"
+    },
+    {
+      "id": "ab-p0",
+      "type": "paragraph",
+      "urdu": "حضرت ابو بکر رضی اللہ عنہ پہلے خلیفہ راشد ہیں، جنہوں نے ارتداد کی جنگیں منظم کیں اور قرآن کے جمع میں اہم کردار ادا کیا۔ رجوع: 2:186۔",
+      "english": "Abu Bakr (Allah be pleased with him) was the first Rightly Guided Caliph, known for unifying the community and the compilation of the Qur'an in the context of the wars of apostasy. Cited alongside revelation (e.g. 2:186) in classical narratives."
+    },
+    {
+      "id": "ab-h1",
+      "type": "heading",
+      "urdu": "Governance",
+      "english": "Governance"
+    },
+    {
+      "id": "ab-p1",
+      "type": "paragraph",
+      "urdu": "حضرت ابو بکر نے سخت مگر منصفانہ انتظام کیا، اور زکوٰۃ کے نفاذ کو جاری رکھا۔",
+      "english": "Abu Bakr upheld zakat collection, appointed capable governors, and responded to threats to unity with firmness guided by consultation."
+    },
+    {
+      "id": "ab-h2",
+      "type": "heading",
+      "urdu": "Character",
+      "english": "Character"
+    },
+    {
+      "id": "ab-p2",
+      "type": "paragraph",
+      "urdu": "ان کی سادگی، خشوع، اور قرآن کی محبت مشہور ہے۔",
+      "english": "His humility, closeness to revelation, and care for community welfare are emphasised in classical sources."
+    }
+  ]
+}

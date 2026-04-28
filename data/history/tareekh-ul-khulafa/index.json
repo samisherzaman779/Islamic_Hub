@@ -1,0 +1,18 @@
+{
+  "bookId": "tareekh-ul-khulafa",
+  "editionNote": "Structured dataset + ingest pipeline (scripts/ingest/tareekh-ul-khulafa.ts). Replace body text with your licensed source when expanding.",
+  "title": {
+    "urdu": "تاریخ الخلفاء",
+    "english": "Tareekh al-Khulafa"
+  },
+  "chapters": [
+    { "id": "muqadima", "order": 0, "title": { "urdu": "مقدمہ", "english": "Introduction" } },
+    { "id": "abu-bakr", "order": 1, "title": { "urdu": "حضرت ابو بکر رضی اللہ عنہ", "english": "Abu Bakr al-Siddiq" } },
+    { "id": "umar", "order": 2, "title": { "urdu": "حضرت عمر بن خطاب رضی اللہ عنہ", "english": "Umar ibn al-Khattab" } },
+    { "id": "uthman", "order": 3, "title": { "urdu": "حضرت عثمان رضی اللہ عنہ", "english": "Uthman ibn Affan" } },
+    { "id": "ali", "order": 4, "title": { "urdu": "حضرت علی رضی اللہ عنہ", "english": "Ali ibn Abi Talib" } },
+    { "id": "umayyad", "order": 5, "title": { "urdu": "دورٴِ اموی", "english": "The Umayyad period" } },
+    { "id": "abbasid", "order": 6, "title": { "urdu": "دور عباسی", "english": "The Abbasid period" } },
+    { "id": "major-rulers", "order": 7, "title": { "urdu": "نمایاں حکمران", "english": "Major rulers and legacies" } }
+  ]
+}

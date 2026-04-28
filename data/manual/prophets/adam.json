@@ -1,0 +1,70 @@
+{
+  "id": "adam",
+  "summary": "Adam (آدم) is the first human and first prophet. Created by Allah from clay, given knowledge of names, and placed in Paradise. After disobeying, he was sent to Earth where he repented and was forgiven.",
+  "key_events": [
+    {
+      "id": "adam-creation",
+      "title": "Creation from clay",
+      "description": "Allah created Adam from clay and breathed into him the soul.",
+      "type": "revelation",
+      "location": "Paradise",
+      "relatedEntities": ["Hawwa"],
+      "quranRef": { "surah": 2, "ayah": 31 }
+    },
+    {
+      "id": "adam-names",
+      "title": "Taught the names of all things",
+      "description": "Allah taught Adam the names of all things, which the angels did not know.",
+      "type": "revelation",
+      "location": "Paradise",
+      "quranRef": { "surah": 2, "ayah": 31 }
+    },
+    {
+      "id": "adam-prostration",
+      "title": "Prostration of angels, Iblis refused",
+      "description": "Allah commanded the angels to prostrate to Adam. All did except Iblis.",
+      "type": "revelation",
+      "relatedEntities": ["Iblis"],
+      "quranRef": { "surah": 2, "ayah": 34 }
+    },
+    {
+      "id": "adam-paradise",
+      "title": "Placed in Paradise with Hawwa",
+      "description": "Adam and Hawwa were placed in Paradise and permitted to enjoy all except one tree.",
+      "type": "other",
+      "location": "Paradise",
+      "relatedEntities": ["Hawwa"],
+      "quranRef": { "surah": 2, "ayah": 35 }
+    },
+    {
+      "id": "adam-disobedience",
+      "title": "Disobedience and descent to Earth",
+      "description": "Adam and Hawwa ate from the forbidden tree and were sent down to Earth.",
+      "type": "trial",
+      "location": "Earth",
+      "relatedEntities": ["Hawwa"],
+      "quranRef": { "surah": 2, "ayah": 36 }
+    },
+    {
+      "id": "adam-repentance",
+      "title": "Repentance and forgiveness",
+      "description": "Adam received words from his Lord and repented. Allah accepted his repentance.",
+      "type": "revelation",
+      "location": "Earth",
+      "quranRef": { "surah": 2, "ayah": 37 }
+    }
+  ],
+  "miracles": [
+    "Creation from clay",
+    "Direct speech with Allah",
+    "Knowledge of names"
+  ],
+  "qawm": "First human",
+  "locations": ["Paradise", "Earth"],
+  "timeline": { "era": "Beginning of creation", "approximate": "First human" },
+  "sources": {
+    "quran": true,
+    "hadith": "sahih",
+    "tafsir": ["Tafsir Ibn Kathir", "Tafsir al-Tabari"]
+  }
+}

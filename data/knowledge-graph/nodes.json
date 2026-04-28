@@ -1,0 +1,4857 @@
+[
+  {
+    "id": "adam",
+    "type": "prophet",
+    "name": "Adam",
+    "arabic": "آدم",
+    "href": "/entity/adam"
+  },
+  {
+    "id": "idris",
+    "type": "prophet",
+    "name": "Idris",
+    "arabic": "إدريس",
+    "href": "/entity/idris"
+  },
+  {
+    "id": "nuh",
+    "type": "prophet",
+    "name": "Nuh",
+    "arabic": "نوح",
+    "href": "/entity/nuh"
+  },
+  {
+    "id": "hud",
+    "type": "prophet",
+    "name": "Hud",
+    "arabic": "هود",
+    "href": "/entity/hud"
+  },
+  {
+    "id": "salih",
+    "type": "prophet",
+    "name": "Salih",
+    "arabic": "صالح",
+    "href": "/entity/salih"
+  },
+  {
+    "id": "ibrahim",
+    "type": "prophet",
+    "name": "Ibrahim",
+    "arabic": "إبراهيم",
+    "href": "/entity/ibrahim"
+  },
+  {
+    "id": "lut",
+    "type": "prophet",
+    "name": "Lut",
+    "arabic": "لوط",
+    "href": "/entity/lut"
+  },
+  {
+    "id": "ismail",
+    "type": "prophet",
+    "name": "Isma'il",
+    "arabic": "إسماعيل",
+    "href": "/entity/ismail"
+  },
+  {
+    "id": "ishaq",
+    "type": "prophet",
+    "name": "Ishaq",
+    "arabic": "إسحاق",
+    "href": "/entity/ishaq"
+  },
+  {
+    "id": "yaqub",
+    "type": "prophet",
+    "name": "Yaqub",
+    "arabic": "يعقوب",
+    "href": "/entity/yaqub"
+  },
+  {
+    "id": "yusuf",
+    "type": "prophet",
+    "name": "Yusuf",
+    "arabic": "يوسف",
+    "href": "/entity/yusuf"
+  },
+  {
+    "id": "ayyub",
+    "type": "prophet",
+    "name": "Ayyub",
+    "arabic": "أيوب",
+    "href": "/entity/ayyub"
+  },
+  {
+    "id": "shuayb",
+    "type": "prophet",
+    "name": "Shu'ayb",
+    "arabic": "شعيب",
+    "href": "/entity/shuayb"
+  },
+  {
+    "id": "musa",
+    "type": "prophet",
+    "name": "Musa",
+    "arabic": "موسى",
+    "href": "/entity/musa"
+  },
+  {
+    "id": "harun",
+    "type": "prophet",
+    "name": "Harun",
+    "arabic": "هارون",
+    "href": "/entity/harun"
+  },
+  {
+    "id": "dhul-kifl",
+    "type": "prophet",
+    "name": "Dhu'l-Kifl",
+    "arabic": "ذو الكفل",
+    "href": "/entity/dhul-kifl"
+  },
+  {
+    "id": "dawud",
+    "type": "prophet",
+    "name": "Dawud",
+    "arabic": "داود",
+    "href": "/entity/dawud"
+  },
+  {
+    "id": "sulayman",
+    "type": "prophet",
+    "name": "Sulayman",
+    "arabic": "سليمان",
+    "href": "/entity/sulayman"
+  },
+  {
+    "id": "ilyas",
+    "type": "prophet",
+    "name": "Ilyas",
+    "arabic": "إلياس",
+    "href": "/entity/ilyas"
+  },
+  {
+    "id": "alyasa",
+    "type": "prophet",
+    "name": "Alyasa'",
+    "arabic": "اليسع",
+    "href": "/entity/alyasa"
+  },
+  {
+    "id": "yunus",
+    "type": "prophet",
+    "name": "Yunus",
+    "arabic": "يونس",
+    "href": "/entity/yunus"
+  },
+  {
+    "id": "zakariya",
+    "type": "prophet",
+    "name": "Zakariya",
+    "arabic": "زكريا",
+    "href": "/entity/zakariya"
+  },
+  {
+    "id": "yahya",
+    "type": "prophet",
+    "name": "Yahya",
+    "arabic": "يحيى",
+    "href": "/entity/yahya"
+  },
+  {
+    "id": "isa",
+    "type": "prophet",
+    "name": "Isa",
+    "arabic": "عيسى",
+    "href": "/entity/isa"
+  },
+  {
+    "id": "prophet-muhammad",
+    "type": "prophet",
+    "name": "Muhammad",
+    "arabic": "محمد",
+    "href": "/entity/prophet-muhammad"
+  },
+  {
+    "id": "quran-2-31",
+    "type": "quran",
+    "name": "Surah 2:31",
+    "href": "/quran/surah/2"
+  },
+  {
+    "id": "quran-2-33",
+    "type": "quran",
+    "name": "Surah 2:33",
+    "href": "/quran/surah/2"
+  },
+  {
+    "id": "quran-2-34",
+    "type": "quran",
+    "name": "Surah 2:34",
+    "href": "/quran/surah/2"
+  },
+  {
+    "id": "quran-2-35",
+    "type": "quran",
+    "name": "Surah 2:35",
+    "href": "/quran/surah/2"
+  },
+  {
+    "id": "quran-2-37",
+    "type": "quran",
+    "name": "Surah 2:37",
+    "href": "/quran/surah/2"
+  },
+  {
+    "id": "quran-3-33",
+    "type": "quran",
+    "name": "Surah 3:33",
+    "href": "/quran/surah/3"
+  },
+  {
+    "id": "quran-3-59",
+    "type": "quran",
+    "name": "Surah 3:59",
+    "href": "/quran/surah/3"
+  },
+  {
+    "id": "quran-5-27",
+    "type": "quran",
+    "name": "Surah 5:27",
+    "href": "/quran/surah/5"
+  },
+  {
+    "id": "quran-7-11",
+    "type": "quran",
+    "name": "Surah 7:11",
+    "href": "/quran/surah/7"
+  },
+  {
+    "id": "quran-7-19",
+    "type": "quran",
+    "name": "Surah 7:19",
+    "href": "/quran/surah/7"
+  },
+  {
+    "id": "quran-7-26",
+    "type": "quran",
+    "name": "Surah 7:26",
+    "href": "/quran/surah/7"
+  },
+  {
+    "id": "quran-7-27",
+    "type": "quran",
+    "name": "Surah 7:27",
+    "href": "/quran/surah/7"
+  },
+  {
+    "id": "quran-7-31",
+    "type": "quran",
+    "name": "Surah 7:31",
+    "href": "/quran/surah/7"
+  },
+  {
+    "id": "quran-7-35",
+    "type": "quran",
+    "name": "Surah 7:35",
+    "href": "/quran/surah/7"
+  },
+  {
+    "id": "quran-17-61",
+    "type": "quran",
+    "name": "Surah 17:61",
+    "href": "/quran/surah/17"
+  },
+  {
+    "id": "quran-17-70",
+    "type": "quran",
+    "name": "Surah 17:70",
+    "href": "/quran/surah/17"
+  },
+  {
+    "id": "quran-18-50",
+    "type": "quran",
+    "name": "Surah 18:50",
+    "href": "/quran/surah/18"
+  },
+  {
+    "id": "quran-19-58",
+    "type": "quran",
+    "name": "Surah 19:58",
+    "href": "/quran/surah/19"
+  },
+  {
+    "id": "quran-20-115",
+    "type": "quran",
+    "name": "Surah 20:115",
+    "href": "/quran/surah/20"
+  },
+  {
+    "id": "quran-20-116",
+    "type": "quran",
+    "name": "Surah 20:116",
+    "href": "/quran/surah/20"
+  },
+  {
+    "id": "quran-20-117",
+    "type": "quran",
+    "name": "Surah 20:117",
+    "href": "/quran/surah/20"
+  },
+  {
+    "id": "quran-20-120",
+    "type": "quran",
+    "name": "Surah 20:120",
+    "href": "/quran/surah/20"
+  },
+  {
+    "id": "quran-20-121",
+    "type": "quran",
+    "name": "Surah 20:121",
+    "href": "/quran/surah/20"
+  },
+  {
+    "id": "quran-36-60",
+    "type": "quran",
+    "name": "Surah 36:60",
+    "href": "/quran/surah/36"
+  },
+  {
+    "id": "quran-19-56",
+    "type": "quran",
+    "name": "Surah 19:56",
+    "href": "/quran/surah/19"
+  },
+  {
+    "id": "quran-19-57",
+    "type": "quran",
+    "name": "Surah 19:57",
+    "href": "/quran/surah/19"
+  },
+  {
+    "id": "quran-21-85",
+    "type": "quran",
+    "name": "Surah 21:85",
+    "href": "/quran/surah/21"
+  },
+  {
+    "id": "quran-4-163",
+    "type": "quran",
+    "name": "Surah 4:163",
+    "href": "/quran/surah/4"
+  },
+  {
+    "id": "quran-6-84",
+    "type": "quran",
+    "name": "Surah 6:84",
+    "href": "/quran/surah/6"
+  },
+  {
+    "id": "quran-7-59",
+    "type": "quran",
+    "name": "Surah 7:59",
+    "href": "/quran/surah/7"
+  },
+  {
+    "id": "quran-7-69",
+    "type": "quran",
+    "name": "Surah 7:69",
+    "href": "/quran/surah/7"
+  },
+  {
+    "id": "quran-9-70",
+    "type": "quran",
+    "name": "Surah 9:70",
+    "href": "/quran/surah/9"
+  },
+  {
+    "id": "quran-10-71",
+    "type": "quran",
+    "name": "Surah 10:71",
+    "href": "/quran/surah/10"
+  },
+  {
+    "id": "quran-11-25",
+    "type": "quran",
+    "name": "Surah 11:25",
+    "href": "/quran/surah/11"
+  },
+  {
+    "id": "quran-11-32",
+    "type": "quran",
+    "name": "Surah 11:32",
+    "href": "/quran/surah/11"
+  },
+  {
+    "id": "quran-11-36",
+    "type": "quran",
+    "name": "Surah 11:36",
+    "href": "/quran/surah/11"
+  },
+  {
+    "id": "quran-11-42",
+    "type": "quran",
+    "name": "Surah 11:42",
+    "href": "/quran/surah/11"
+  },
+  {
+    "id": "quran-11-45",
+    "type": "quran",
+    "name": "Surah 11:45",
+    "href": "/quran/surah/11"
+  },
+  {
+    "id": "quran-11-46",
+    "type": "quran",
+    "name": "Surah 11:46",
+    "href": "/quran/surah/11"
+  },
+  {
+    "id": "quran-11-48",
+    "type": "quran",
+    "name": "Surah 11:48",
+    "href": "/quran/surah/11"
+  },
+  {
+    "id": "quran-11-89",
+    "type": "quran",
+    "name": "Surah 11:89",
+    "href": "/quran/surah/11"
+  },
+  {
+    "id": "quran-14-9",
+    "type": "quran",
+    "name": "Surah 14:9",
+    "href": "/quran/surah/14"
+  },
+  {
+    "id": "quran-17-3",
+    "type": "quran",
+    "name": "Surah 17:3",
+    "href": "/quran/surah/17"
+  },
+  {
+    "id": "quran-17-17",
+    "type": "quran",
+    "name": "Surah 17:17",
+    "href": "/quran/surah/17"
+  },
+  {
+    "id": "quran-21-76",
+    "type": "quran",
+    "name": "Surah 21:76",
+    "href": "/quran/surah/21"
+  },
+  {
+    "id": "quran-22-42",
+    "type": "quran",
+    "name": "Surah 22:42",
+    "href": "/quran/surah/22"
+  },
+  {
+    "id": "quran-23-23",
+    "type": "quran",
+    "name": "Surah 23:23",
+    "href": "/quran/surah/23"
+  },
+  {
+    "id": "quran-25-37",
+    "type": "quran",
+    "name": "Surah 25:37",
+    "href": "/quran/surah/25"
+  },
+  {
+    "id": "quran-26-105",
+    "type": "quran",
+    "name": "Surah 26:105",
+    "href": "/quran/surah/26"
+  },
+  {
+    "id": "quran-29-14",
+    "type": "quran",
+    "name": "Surah 29:14",
+    "href": "/quran/surah/29"
+  },
+  {
+    "id": "quran-33-7",
+    "type": "quran",
+    "name": "Surah 33:7",
+    "href": "/quran/surah/33"
+  },
+  {
+    "id": "quran-37-75",
+    "type": "quran",
+    "name": "Surah 37:75",
+    "href": "/quran/surah/37"
+  },
+  {
+    "id": "quran-40-31",
+    "type": "quran",
+    "name": "Surah 40:31",
+    "href": "/quran/surah/40"
+  },
+  {
+    "id": "quran-42-13",
+    "type": "quran",
+    "name": "Surah 42:13",
+    "href": "/quran/surah/42"
+  },
+  {
+    "id": "quran-50-12",
+    "type": "quran",
+    "name": "Surah 50:12",
+    "href": "/quran/surah/50"
+  },
+  {
+    "id": "quran-51-46",
+    "type": "quran",
+    "name": "Surah 51:46",
+    "href": "/quran/surah/51"
+  },
+  {
+    "id": "quran-53-52",
+    "type": "quran",
+    "name": "Surah 53:52",
+    "href": "/quran/surah/53"
+  },
+  {
+    "id": "quran-54-9",
+    "type": "quran",
+    "name": "Surah 54:9",
+    "href": "/quran/surah/54"
+  },
+  {
+    "id": "quran-57-26",
+    "type": "quran",
+    "name": "Surah 57:26",
+    "href": "/quran/surah/57"
+  },
+  {
+    "id": "quran-66-10",
+    "type": "quran",
+    "name": "Surah 66:10",
+    "href": "/quran/surah/66"
+  },
+  {
+    "id": "quran-7-65",
+    "type": "quran",
+    "name": "Surah 7:65",
+    "href": "/quran/surah/7"
+  },
+  {
+    "id": "quran-11-50",
+    "type": "quran",
+    "name": "Surah 11:50",
+    "href": "/quran/surah/11"
+  },
+  {
+    "id": "quran-11-53",
+    "type": "quran",
+    "name": "Surah 11:53",
+    "href": "/quran/surah/11"
+  },
+  {
+    "id": "quran-11-58",
+    "type": "quran",
+    "name": "Surah 11:58",
+    "href": "/quran/surah/11"
+  },
+  {
+    "id": "quran-11-60",
+    "type": "quran",
+    "name": "Surah 11:60",
+    "href": "/quran/surah/11"
+  },
+  {
+    "id": "quran-26-124",
+    "type": "quran",
+    "name": "Surah 26:124",
+    "href": "/quran/surah/26"
+  },
+  {
+    "id": "quran-7-73",
+    "type": "quran",
+    "name": "Surah 7:73",
+    "href": "/quran/surah/7"
+  },
+  {
+    "id": "quran-7-75",
+    "type": "quran",
+    "name": "Surah 7:75",
+    "href": "/quran/surah/7"
+  },
+  {
+    "id": "quran-7-77",
+    "type": "quran",
+    "name": "Surah 7:77",
+    "href": "/quran/surah/7"
+  },
+  {
+    "id": "quran-11-61",
+    "type": "quran",
+    "name": "Surah 11:61",
+    "href": "/quran/surah/11"
+  },
+  {
+    "id": "quran-11-62",
+    "type": "quran",
+    "name": "Surah 11:62",
+    "href": "/quran/surah/11"
+  },
+  {
+    "id": "quran-11-66",
+    "type": "quran",
+    "name": "Surah 11:66",
+    "href": "/quran/surah/11"
+  },
+  {
+    "id": "quran-26-142",
+    "type": "quran",
+    "name": "Surah 26:142",
+    "href": "/quran/surah/26"
+  },
+  {
+    "id": "quran-27-45",
+    "type": "quran",
+    "name": "Surah 27:45",
+    "href": "/quran/surah/27"
+  },
+  {
+    "id": "quran-27-47",
+    "type": "quran",
+    "name": "Surah 27:47",
+    "href": "/quran/surah/27"
+  },
+  {
+    "id": "quran-27-48",
+    "type": "quran",
+    "name": "Surah 27:48",
+    "href": "/quran/surah/27"
+  },
+  {
+    "id": "quran-54-23",
+    "type": "quran",
+    "name": "Surah 54:23",
+    "href": "/quran/surah/54"
+  },
+  {
+    "id": "quran-54-27",
+    "type": "quran",
+    "name": "Surah 54:27",
+    "href": "/quran/surah/54"
+  },
+  {
+    "id": "quran-91-11",
+    "type": "quran",
+    "name": "Surah 91:11",
+    "href": "/quran/surah/91"
+  },
+  {
+    "id": "quran-2-124",
+    "type": "quran",
+    "name": "Surah 2:124",
+    "href": "/quran/surah/2"
+  },
+  {
+    "id": "quran-2-125",
+    "type": "quran",
+    "name": "Surah 2:125",
+    "href": "/quran/surah/2"
+  },
+  {
+    "id": "quran-2-126",
+    "type": "quran",
+    "name": "Surah 2:126",
+    "href": "/quran/surah/2"
+  },
+  {
+    "id": "quran-2-127",
+    "type": "quran",
+    "name": "Surah 2:127",
+    "href": "/quran/surah/2"
+  },
+  {
+    "id": "quran-2-130",
+    "type": "quran",
+    "name": "Surah 2:130",
+    "href": "/quran/surah/2"
+  },
+  {
+    "id": "quran-2-132",
+    "type": "quran",
+    "name": "Surah 2:132",
+    "href": "/quran/surah/2"
+  },
+  {
+    "id": "quran-2-133",
+    "type": "quran",
+    "name": "Surah 2:133",
+    "href": "/quran/surah/2"
+  },
+  {
+    "id": "quran-2-135",
+    "type": "quran",
+    "name": "Surah 2:135",
+    "href": "/quran/surah/2"
+  },
+  {
+    "id": "quran-2-136",
+    "type": "quran",
+    "name": "Surah 2:136",
+    "href": "/quran/surah/2"
+  },
+  {
+    "id": "quran-2-140",
+    "type": "quran",
+    "name": "Surah 2:140",
+    "href": "/quran/surah/2"
+  },
+  {
+    "id": "quran-2-258",
+    "type": "quran",
+    "name": "Surah 2:258",
+    "href": "/quran/surah/2"
+  },
+  {
+    "id": "quran-2-260",
+    "type": "quran",
+    "name": "Surah 2:260",
+    "href": "/quran/surah/2"
+  },
+  {
+    "id": "quran-3-65",
+    "type": "quran",
+    "name": "Surah 3:65",
+    "href": "/quran/surah/3"
+  },
+  {
+    "id": "quran-3-67",
+    "type": "quran",
+    "name": "Surah 3:67",
+    "href": "/quran/surah/3"
+  },
+  {
+    "id": "quran-3-68",
+    "type": "quran",
+    "name": "Surah 3:68",
+    "href": "/quran/surah/3"
+  },
+  {
+    "id": "quran-3-84",
+    "type": "quran",
+    "name": "Surah 3:84",
+    "href": "/quran/surah/3"
+  },
+  {
+    "id": "quran-3-95",
+    "type": "quran",
+    "name": "Surah 3:95",
+    "href": "/quran/surah/3"
+  },
+  {
+    "id": "quran-3-97",
+    "type": "quran",
+    "name": "Surah 3:97",
+    "href": "/quran/surah/3"
+  },
+  {
+    "id": "quran-4-54",
+    "type": "quran",
+    "name": "Surah 4:54",
+    "href": "/quran/surah/4"
+  },
+  {
+    "id": "quran-4-125",
+    "type": "quran",
+    "name": "Surah 4:125",
+    "href": "/quran/surah/4"
+  },
+  {
+    "id": "quran-6-74",
+    "type": "quran",
+    "name": "Surah 6:74",
+    "href": "/quran/surah/6"
+  },
+  {
+    "id": "quran-6-75",
+    "type": "quran",
+    "name": "Surah 6:75",
+    "href": "/quran/surah/6"
+  },
+  {
+    "id": "quran-6-83",
+    "type": "quran",
+    "name": "Surah 6:83",
+    "href": "/quran/surah/6"
+  },
+  {
+    "id": "quran-6-161",
+    "type": "quran",
+    "name": "Surah 6:161",
+    "href": "/quran/surah/6"
+  },
+  {
+    "id": "quran-9-114",
+    "type": "quran",
+    "name": "Surah 9:114",
+    "href": "/quran/surah/9"
+  },
+  {
+    "id": "quran-11-69",
+    "type": "quran",
+    "name": "Surah 11:69",
+    "href": "/quran/surah/11"
+  },
+  {
+    "id": "quran-11-74",
+    "type": "quran",
+    "name": "Surah 11:74",
+    "href": "/quran/surah/11"
+  },
+  {
+    "id": "quran-11-75",
+    "type": "quran",
+    "name": "Surah 11:75",
+    "href": "/quran/surah/11"
+  },
+  {
+    "id": "quran-11-76",
+    "type": "quran",
+    "name": "Surah 11:76",
+    "href": "/quran/surah/11"
+  },
+  {
+    "id": "quran-12-6",
+    "type": "quran",
+    "name": "Surah 12:6",
+    "href": "/quran/surah/12"
+  },
+  {
+    "id": "quran-12-38",
+    "type": "quran",
+    "name": "Surah 12:38",
+    "href": "/quran/surah/12"
+  },
+  {
+    "id": "quran-14-35",
+    "type": "quran",
+    "name": "Surah 14:35",
+    "href": "/quran/surah/14"
+  },
+  {
+    "id": "quran-14-40",
+    "type": "quran",
+    "name": "Surah 14:40",
+    "href": "/quran/surah/14"
+  },
+  {
+    "id": "quran-15-51",
+    "type": "quran",
+    "name": "Surah 15:51",
+    "href": "/quran/surah/15"
+  },
+  {
+    "id": "quran-16-120",
+    "type": "quran",
+    "name": "Surah 16:120",
+    "href": "/quran/surah/16"
+  },
+  {
+    "id": "quran-16-123",
+    "type": "quran",
+    "name": "Surah 16:123",
+    "href": "/quran/surah/16"
+  },
+  {
+    "id": "quran-19-41",
+    "type": "quran",
+    "name": "Surah 19:41",
+    "href": "/quran/surah/19"
+  },
+  {
+    "id": "quran-19-46",
+    "type": "quran",
+    "name": "Surah 19:46",
+    "href": "/quran/surah/19"
+  },
+  {
+    "id": "quran-21-51",
+    "type": "quran",
+    "name": "Surah 21:51",
+    "href": "/quran/surah/21"
+  },
+  {
+    "id": "quran-21-60",
+    "type": "quran",
+    "name": "Surah 21:60",
+    "href": "/quran/surah/21"
+  },
+  {
+    "id": "quran-21-62",
+    "type": "quran",
+    "name": "Surah 21:62",
+    "href": "/quran/surah/21"
+  },
+  {
+    "id": "quran-21-69",
+    "type": "quran",
+    "name": "Surah 21:69",
+    "href": "/quran/surah/21"
+  },
+  {
+    "id": "quran-22-26",
+    "type": "quran",
+    "name": "Surah 22:26",
+    "href": "/quran/surah/22"
+  },
+  {
+    "id": "quran-22-43",
+    "type": "quran",
+    "name": "Surah 22:43",
+    "href": "/quran/surah/22"
+  },
+  {
+    "id": "quran-22-78",
+    "type": "quran",
+    "name": "Surah 22:78",
+    "href": "/quran/surah/22"
+  },
+  {
+    "id": "quran-26-69",
+    "type": "quran",
+    "name": "Surah 26:69",
+    "href": "/quran/surah/26"
+  },
+  {
+    "id": "quran-29-16",
+    "type": "quran",
+    "name": "Surah 29:16",
+    "href": "/quran/surah/29"
+  },
+  {
+    "id": "quran-29-25",
+    "type": "quran",
+    "name": "Surah 29:25",
+    "href": "/quran/surah/29"
+  },
+  {
+    "id": "quran-37-83",
+    "type": "quran",
+    "name": "Surah 37:83",
+    "href": "/quran/surah/37"
+  },
+  {
+    "id": "quran-38-45",
+    "type": "quran",
+    "name": "Surah 38:45",
+    "href": "/quran/surah/38"
+  },
+  {
+    "id": "quran-43-26",
+    "type": "quran",
+    "name": "Surah 43:26",
+    "href": "/quran/surah/43"
+  },
+  {
+    "id": "quran-51-24",
+    "type": "quran",
+    "name": "Surah 51:24",
+    "href": "/quran/surah/51"
+  },
+  {
+    "id": "quran-53-37",
+    "type": "quran",
+    "name": "Surah 53:37",
+    "href": "/quran/surah/53"
+  },
+  {
+    "id": "quran-60-4",
+    "type": "quran",
+    "name": "Surah 60:4",
+    "href": "/quran/surah/60"
+  },
+  {
+    "id": "quran-87-19",
+    "type": "quran",
+    "name": "Surah 87:19",
+    "href": "/quran/surah/87"
+  },
+  {
+    "id": "quran-6-86",
+    "type": "quran",
+    "name": "Surah 6:86",
+    "href": "/quran/surah/6"
+  },
+  {
+    "id": "quran-7-80",
+    "type": "quran",
+    "name": "Surah 7:80",
+    "href": "/quran/surah/7"
+  },
+  {
+    "id": "quran-11-70",
+    "type": "quran",
+    "name": "Surah 11:70",
+    "href": "/quran/surah/11"
+  },
+  {
+    "id": "quran-11-77",
+    "type": "quran",
+    "name": "Surah 11:77",
+    "href": "/quran/surah/11"
+  },
+  {
+    "id": "quran-11-81",
+    "type": "quran",
+    "name": "Surah 11:81",
+    "href": "/quran/surah/11"
+  },
+  {
+    "id": "quran-15-59",
+    "type": "quran",
+    "name": "Surah 15:59",
+    "href": "/quran/surah/15"
+  },
+  {
+    "id": "quran-15-61",
+    "type": "quran",
+    "name": "Surah 15:61",
+    "href": "/quran/surah/15"
+  },
+  {
+    "id": "quran-21-71",
+    "type": "quran",
+    "name": "Surah 21:71",
+    "href": "/quran/surah/21"
+  },
+  {
+    "id": "quran-21-74",
+    "type": "quran",
+    "name": "Surah 21:74",
+    "href": "/quran/surah/21"
+  },
+  {
+    "id": "quran-26-160",
+    "type": "quran",
+    "name": "Surah 26:160",
+    "href": "/quran/surah/26"
+  },
+  {
+    "id": "quran-27-54",
+    "type": "quran",
+    "name": "Surah 27:54",
+    "href": "/quran/surah/27"
+  },
+  {
+    "id": "quran-29-26",
+    "type": "quran",
+    "name": "Surah 29:26",
+    "href": "/quran/surah/29"
+  },
+  {
+    "id": "quran-29-28",
+    "type": "quran",
+    "name": "Surah 29:28",
+    "href": "/quran/surah/29"
+  },
+  {
+    "id": "quran-29-33",
+    "type": "quran",
+    "name": "Surah 29:33",
+    "href": "/quran/surah/29"
+  },
+  {
+    "id": "quran-37-133",
+    "type": "quran",
+    "name": "Surah 37:133",
+    "href": "/quran/surah/37"
+  },
+  {
+    "id": "quran-38-13",
+    "type": "quran",
+    "name": "Surah 38:13",
+    "href": "/quran/surah/38"
+  },
+  {
+    "id": "quran-50-13",
+    "type": "quran",
+    "name": "Surah 50:13",
+    "href": "/quran/surah/50"
+  },
+  {
+    "id": "quran-54-33",
+    "type": "quran",
+    "name": "Surah 54:33",
+    "href": "/quran/surah/54"
+  },
+  {
+    "id": "quran-14-39",
+    "type": "quran",
+    "name": "Surah 14:39",
+    "href": "/quran/surah/14"
+  },
+  {
+    "id": "quran-19-54",
+    "type": "quran",
+    "name": "Surah 19:54",
+    "href": "/quran/surah/19"
+  },
+  {
+    "id": "quran-19-55",
+    "type": "quran",
+    "name": "Surah 19:55",
+    "href": "/quran/surah/19"
+  },
+  {
+    "id": "quran-37-101",
+    "type": "quran",
+    "name": "Surah 37:101",
+    "href": "/quran/surah/37"
+  },
+  {
+    "id": "quran-37-112",
+    "type": "quran",
+    "name": "Surah 37:112",
+    "href": "/quran/surah/37"
+  },
+  {
+    "id": "quran-11-71",
+    "type": "quran",
+    "name": "Surah 11:71",
+    "href": "/quran/surah/11"
+  },
+  {
+    "id": "quran-19-49",
+    "type": "quran",
+    "name": "Surah 19:49",
+    "href": "/quran/surah/19"
+  },
+  {
+    "id": "quran-21-72",
+    "type": "quran",
+    "name": "Surah 21:72",
+    "href": "/quran/surah/21"
+  },
+  {
+    "id": "quran-29-27",
+    "type": "quran",
+    "name": "Surah 29:27",
+    "href": "/quran/surah/29"
+  },
+  {
+    "id": "quran-12-68",
+    "type": "quran",
+    "name": "Surah 12:68",
+    "href": "/quran/surah/12"
+  },
+  {
+    "id": "quran-19-6",
+    "type": "quran",
+    "name": "Surah 19:6",
+    "href": "/quran/surah/19"
+  },
+  {
+    "id": "quran-12-4",
+    "type": "quran",
+    "name": "Surah 12:4",
+    "href": "/quran/surah/12"
+  },
+  {
+    "id": "quran-12-7",
+    "type": "quran",
+    "name": "Surah 12:7",
+    "href": "/quran/surah/12"
+  },
+  {
+    "id": "quran-12-8",
+    "type": "quran",
+    "name": "Surah 12:8",
+    "href": "/quran/surah/12"
+  },
+  {
+    "id": "quran-12-9",
+    "type": "quran",
+    "name": "Surah 12:9",
+    "href": "/quran/surah/12"
+  },
+  {
+    "id": "quran-12-10",
+    "type": "quran",
+    "name": "Surah 12:10",
+    "href": "/quran/surah/12"
+  },
+  {
+    "id": "quran-12-11",
+    "type": "quran",
+    "name": "Surah 12:11",
+    "href": "/quran/surah/12"
+  },
+  {
+    "id": "quran-12-17",
+    "type": "quran",
+    "name": "Surah 12:17",
+    "href": "/quran/surah/12"
+  },
+  {
+    "id": "quran-12-18",
+    "type": "quran",
+    "name": "Surah 12:18",
+    "href": "/quran/surah/12"
+  },
+  {
+    "id": "quran-12-20",
+    "type": "quran",
+    "name": "Surah 12:20",
+    "href": "/quran/surah/12"
+  },
+  {
+    "id": "quran-12-21",
+    "type": "quran",
+    "name": "Surah 12:21",
+    "href": "/quran/surah/12"
+  },
+  {
+    "id": "quran-12-29",
+    "type": "quran",
+    "name": "Surah 12:29",
+    "href": "/quran/surah/12"
+  },
+  {
+    "id": "quran-12-36",
+    "type": "quran",
+    "name": "Surah 12:36",
+    "href": "/quran/surah/12"
+  },
+  {
+    "id": "quran-12-46",
+    "type": "quran",
+    "name": "Surah 12:46",
+    "href": "/quran/surah/12"
+  },
+  {
+    "id": "quran-12-50",
+    "type": "quran",
+    "name": "Surah 12:50",
+    "href": "/quran/surah/12"
+  },
+  {
+    "id": "quran-12-51",
+    "type": "quran",
+    "name": "Surah 12:51",
+    "href": "/quran/surah/12"
+  },
+  {
+    "id": "quran-12-58",
+    "type": "quran",
+    "name": "Surah 12:58",
+    "href": "/quran/surah/12"
+  },
+  {
+    "id": "quran-12-69",
+    "type": "quran",
+    "name": "Surah 12:69",
+    "href": "/quran/surah/12"
+  },
+  {
+    "id": "quran-12-77",
+    "type": "quran",
+    "name": "Surah 12:77",
+    "href": "/quran/surah/12"
+  },
+  {
+    "id": "quran-12-84",
+    "type": "quran",
+    "name": "Surah 12:84",
+    "href": "/quran/surah/12"
+  },
+  {
+    "id": "quran-12-85",
+    "type": "quran",
+    "name": "Surah 12:85",
+    "href": "/quran/surah/12"
+  },
+  {
+    "id": "quran-12-87",
+    "type": "quran",
+    "name": "Surah 12:87",
+    "href": "/quran/surah/12"
+  },
+  {
+    "id": "quran-12-89",
+    "type": "quran",
+    "name": "Surah 12:89",
+    "href": "/quran/surah/12"
+  },
+  {
+    "id": "quran-12-94",
+    "type": "quran",
+    "name": "Surah 12:94",
+    "href": "/quran/surah/12"
+  },
+  {
+    "id": "quran-12-99",
+    "type": "quran",
+    "name": "Surah 12:99",
+    "href": "/quran/surah/12"
+  },
+  {
+    "id": "quran-40-34",
+    "type": "quran",
+    "name": "Surah 40:34",
+    "href": "/quran/surah/40"
+  },
+  {
+    "id": "quran-21-83",
+    "type": "quran",
+    "name": "Surah 21:83",
+    "href": "/quran/surah/21"
+  },
+  {
+    "id": "quran-21-84",
+    "type": "quran",
+    "name": "Surah 21:84",
+    "href": "/quran/surah/21"
+  },
+  {
+    "id": "quran-38-41",
+    "type": "quran",
+    "name": "Surah 38:41",
+    "href": "/quran/surah/38"
+  },
+  {
+    "id": "quran-38-44",
+    "type": "quran",
+    "name": "Surah 38:44",
+    "href": "/quran/surah/38"
+  },
+  {
+    "id": "quran-7-85",
+    "type": "quran",
+    "name": "Surah 7:85",
+    "href": "/quran/surah/7"
+  },
+  {
+    "id": "quran-7-88",
+    "type": "quran",
+    "name": "Surah 7:88",
+    "href": "/quran/surah/7"
+  },
+  {
+    "id": "quran-7-90",
+    "type": "quran",
+    "name": "Surah 7:90",
+    "href": "/quran/surah/7"
+  },
+  {
+    "id": "quran-7-92",
+    "type": "quran",
+    "name": "Surah 7:92",
+    "href": "/quran/surah/7"
+  },
+  {
+    "id": "quran-11-84",
+    "type": "quran",
+    "name": "Surah 11:84",
+    "href": "/quran/surah/11"
+  },
+  {
+    "id": "quran-11-87",
+    "type": "quran",
+    "name": "Surah 11:87",
+    "href": "/quran/surah/11"
+  },
+  {
+    "id": "quran-11-91",
+    "type": "quran",
+    "name": "Surah 11:91",
+    "href": "/quran/surah/11"
+  },
+  {
+    "id": "quran-11-94",
+    "type": "quran",
+    "name": "Surah 11:94",
+    "href": "/quran/surah/11"
+  },
+  {
+    "id": "quran-11-95",
+    "type": "quran",
+    "name": "Surah 11:95",
+    "href": "/quran/surah/11"
+  },
+  {
+    "id": "quran-26-177",
+    "type": "quran",
+    "name": "Surah 26:177",
+    "href": "/quran/surah/26"
+  },
+  {
+    "id": "quran-29-36",
+    "type": "quran",
+    "name": "Surah 29:36",
+    "href": "/quran/surah/29"
+  },
+  {
+    "id": "quran-2-51",
+    "type": "quran",
+    "name": "Surah 2:51",
+    "href": "/quran/surah/2"
+  },
+  {
+    "id": "quran-2-53",
+    "type": "quran",
+    "name": "Surah 2:53",
+    "href": "/quran/surah/2"
+  },
+  {
+    "id": "quran-2-54",
+    "type": "quran",
+    "name": "Surah 2:54",
+    "href": "/quran/surah/2"
+  },
+  {
+    "id": "quran-2-55",
+    "type": "quran",
+    "name": "Surah 2:55",
+    "href": "/quran/surah/2"
+  },
+  {
+    "id": "quran-2-60",
+    "type": "quran",
+    "name": "Surah 2:60",
+    "href": "/quran/surah/2"
+  },
+  {
+    "id": "quran-2-61",
+    "type": "quran",
+    "name": "Surah 2:61",
+    "href": "/quran/surah/2"
+  },
+  {
+    "id": "quran-2-67",
+    "type": "quran",
+    "name": "Surah 2:67",
+    "href": "/quran/surah/2"
+  },
+  {
+    "id": "quran-2-87",
+    "type": "quran",
+    "name": "Surah 2:87",
+    "href": "/quran/surah/2"
+  },
+  {
+    "id": "quran-2-92",
+    "type": "quran",
+    "name": "Surah 2:92",
+    "href": "/quran/surah/2"
+  },
+  {
+    "id": "quran-2-108",
+    "type": "quran",
+    "name": "Surah 2:108",
+    "href": "/quran/surah/2"
+  },
+  {
+    "id": "quran-2-248",
+    "type": "quran",
+    "name": "Surah 2:248",
+    "href": "/quran/surah/2"
+  },
+  {
+    "id": "quran-4-153",
+    "type": "quran",
+    "name": "Surah 4:153",
+    "href": "/quran/surah/4"
+  },
+  {
+    "id": "quran-4-164",
+    "type": "quran",
+    "name": "Surah 4:164",
+    "href": "/quran/surah/4"
+  },
+  {
+    "id": "quran-5-20",
+    "type": "quran",
+    "name": "Surah 5:20",
+    "href": "/quran/surah/5"
+  },
+  {
+    "id": "quran-5-22",
+    "type": "quran",
+    "name": "Surah 5:22",
+    "href": "/quran/surah/5"
+  },
+  {
+    "id": "quran-5-24",
+    "type": "quran",
+    "name": "Surah 5:24",
+    "href": "/quran/surah/5"
+  },
+  {
+    "id": "quran-6-91",
+    "type": "quran",
+    "name": "Surah 6:91",
+    "href": "/quran/surah/6"
+  },
+  {
+    "id": "quran-6-154",
+    "type": "quran",
+    "name": "Surah 6:154",
+    "href": "/quran/surah/6"
+  },
+  {
+    "id": "quran-7-103",
+    "type": "quran",
+    "name": "Surah 7:103",
+    "href": "/quran/surah/7"
+  },
+  {
+    "id": "quran-7-104",
+    "type": "quran",
+    "name": "Surah 7:104",
+    "href": "/quran/surah/7"
+  },
+  {
+    "id": "quran-7-114",
+    "type": "quran",
+    "name": "Surah 7:114",
+    "href": "/quran/surah/7"
+  },
+  {
+    "id": "quran-7-115",
+    "type": "quran",
+    "name": "Surah 7:115",
+    "href": "/quran/surah/7"
+  },
+  {
+    "id": "quran-7-117",
+    "type": "quran",
+    "name": "Surah 7:117",
+    "href": "/quran/surah/7"
+  },
+  {
+    "id": "quran-7-120",
+    "type": "quran",
+    "name": "Surah 7:120",
+    "href": "/quran/surah/7"
+  },
+  {
+    "id": "quran-7-122",
+    "type": "quran",
+    "name": "Surah 7:122",
+    "href": "/quran/surah/7"
+  },
+  {
+    "id": "quran-7-127",
+    "type": "quran",
+    "name": "Surah 7:127",
+    "href": "/quran/surah/7"
+  },
+  {
+    "id": "quran-7-128",
+    "type": "quran",
+    "name": "Surah 7:128",
+    "href": "/quran/surah/7"
+  },
+  {
+    "id": "quran-7-130",
+    "type": "quran",
+    "name": "Surah 7:130",
+    "href": "/quran/surah/7"
+  },
+  {
+    "id": "quran-7-131",
+    "type": "quran",
+    "name": "Surah 7:131",
+    "href": "/quran/surah/7"
+  },
+  {
+    "id": "quran-7-134",
+    "type": "quran",
+    "name": "Surah 7:134",
+    "href": "/quran/surah/7"
+  },
+  {
+    "id": "quran-7-135",
+    "type": "quran",
+    "name": "Surah 7:135",
+    "href": "/quran/surah/7"
+  },
+  {
+    "id": "quran-7-136",
+    "type": "quran",
+    "name": "Surah 7:136",
+    "href": "/quran/surah/7"
+  },
+  {
+    "id": "quran-7-138",
+    "type": "quran",
+    "name": "Surah 7:138",
+    "href": "/quran/surah/7"
+  },
+  {
+    "id": "quran-7-140",
+    "type": "quran",
+    "name": "Surah 7:140",
+    "href": "/quran/surah/7"
+  },
+  {
+    "id": "quran-7-142",
+    "type": "quran",
+    "name": "Surah 7:142",
+    "href": "/quran/surah/7"
+  },
+  {
+    "id": "quran-7-143",
+    "type": "quran",
+    "name": "Surah 7:143",
+    "href": "/quran/surah/7"
+  },
+  {
+    "id": "quran-7-144",
+    "type": "quran",
+    "name": "Surah 7:144",
+    "href": "/quran/surah/7"
+  },
+  {
+    "id": "quran-7-148",
+    "type": "quran",
+    "name": "Surah 7:148",
+    "href": "/quran/surah/7"
+  },
+  {
+    "id": "quran-7-150",
+    "type": "quran",
+    "name": "Surah 7:150",
+    "href": "/quran/surah/7"
+  },
+  {
+    "id": "quran-7-152",
+    "type": "quran",
+    "name": "Surah 7:152",
+    "href": "/quran/surah/7"
+  },
+  {
+    "id": "quran-7-154",
+    "type": "quran",
+    "name": "Surah 7:154",
+    "href": "/quran/surah/7"
+  },
+  {
+    "id": "quran-7-155",
+    "type": "quran",
+    "name": "Surah 7:155",
+    "href": "/quran/surah/7"
+  },
+  {
+    "id": "quran-7-160",
+    "type": "quran",
+    "name": "Surah 7:160",
+    "href": "/quran/surah/7"
+  },
+  {
+    "id": "quran-10-75",
+    "type": "quran",
+    "name": "Surah 10:75",
+    "href": "/quran/surah/10"
+  },
+  {
+    "id": "quran-10-77",
+    "type": "quran",
+    "name": "Surah 10:77",
+    "href": "/quran/surah/10"
+  },
+  {
+    "id": "quran-10-80",
+    "type": "quran",
+    "name": "Surah 10:80",
+    "href": "/quran/surah/10"
+  },
+  {
+    "id": "quran-10-81",
+    "type": "quran",
+    "name": "Surah 10:81",
+    "href": "/quran/surah/10"
+  },
+  {
+    "id": "quran-10-83",
+    "type": "quran",
+    "name": "Surah 10:83",
+    "href": "/quran/surah/10"
+  },
+  {
+    "id": "quran-10-84",
+    "type": "quran",
+    "name": "Surah 10:84",
+    "href": "/quran/surah/10"
+  },
+  {
+    "id": "quran-10-86",
+    "type": "quran",
+    "name": "Surah 10:86",
+    "href": "/quran/surah/10"
+  },
+  {
+    "id": "quran-10-87",
+    "type": "quran",
+    "name": "Surah 10:87",
+    "href": "/quran/surah/10"
+  },
+  {
+    "id": "quran-10-88",
+    "type": "quran",
+    "name": "Surah 10:88",
+    "href": "/quran/surah/10"
+  },
+  {
+    "id": "quran-11-96",
+    "type": "quran",
+    "name": "Surah 11:96",
+    "href": "/quran/surah/11"
+  },
+  {
+    "id": "quran-11-97",
+    "type": "quran",
+    "name": "Surah 11:97",
+    "href": "/quran/surah/11"
+  },
+  {
+    "id": "quran-14-5",
+    "type": "quran",
+    "name": "Surah 14:5",
+    "href": "/quran/surah/14"
+  },
+  {
+    "id": "quran-14-6",
+    "type": "quran",
+    "name": "Surah 14:6",
+    "href": "/quran/surah/14"
+  },
+  {
+    "id": "quran-17-2",
+    "type": "quran",
+    "name": "Surah 17:2",
+    "href": "/quran/surah/17"
+  },
+  {
+    "id": "quran-17-101",
+    "type": "quran",
+    "name": "Surah 17:101",
+    "href": "/quran/surah/17"
+  },
+  {
+    "id": "quran-18-60",
+    "type": "quran",
+    "name": "Surah 18:60",
+    "href": "/quran/surah/18"
+  },
+  {
+    "id": "quran-19-51",
+    "type": "quran",
+    "name": "Surah 19:51",
+    "href": "/quran/surah/19"
+  },
+  {
+    "id": "quran-19-53",
+    "type": "quran",
+    "name": "Surah 19:53",
+    "href": "/quran/surah/19"
+  },
+  {
+    "id": "quran-20-9",
+    "type": "quran",
+    "name": "Surah 20:9",
+    "href": "/quran/surah/20"
+  },
+  {
+    "id": "quran-20-11",
+    "type": "quran",
+    "name": "Surah 20:11",
+    "href": "/quran/surah/20"
+  },
+  {
+    "id": "quran-20-17",
+    "type": "quran",
+    "name": "Surah 20:17",
+    "href": "/quran/surah/20"
+  },
+  {
+    "id": "quran-20-19",
+    "type": "quran",
+    "name": "Surah 20:19",
+    "href": "/quran/surah/20"
+  },
+  {
+    "id": "quran-20-36",
+    "type": "quran",
+    "name": "Surah 20:36",
+    "href": "/quran/surah/20"
+  },
+  {
+    "id": "quran-20-40",
+    "type": "quran",
+    "name": "Surah 20:40",
+    "href": "/quran/surah/20"
+  },
+  {
+    "id": "quran-20-49",
+    "type": "quran",
+    "name": "Surah 20:49",
+    "href": "/quran/surah/20"
+  },
+  {
+    "id": "quran-20-57",
+    "type": "quran",
+    "name": "Surah 20:57",
+    "href": "/quran/surah/20"
+  },
+  {
+    "id": "quran-20-65",
+    "type": "quran",
+    "name": "Surah 20:65",
+    "href": "/quran/surah/20"
+  },
+  {
+    "id": "quran-20-70",
+    "type": "quran",
+    "name": "Surah 20:70",
+    "href": "/quran/surah/20"
+  },
+  {
+    "id": "quran-20-77",
+    "type": "quran",
+    "name": "Surah 20:77",
+    "href": "/quran/surah/20"
+  },
+  {
+    "id": "quran-20-80",
+    "type": "quran",
+    "name": "Surah 20:80",
+    "href": "/quran/surah/20"
+  },
+  {
+    "id": "quran-20-83",
+    "type": "quran",
+    "name": "Surah 20:83",
+    "href": "/quran/surah/20"
+  },
+  {
+    "id": "quran-20-86",
+    "type": "quran",
+    "name": "Surah 20:86",
+    "href": "/quran/surah/20"
+  },
+  {
+    "id": "quran-20-88",
+    "type": "quran",
+    "name": "Surah 20:88",
+    "href": "/quran/surah/20"
+  },
+  {
+    "id": "quran-20-91",
+    "type": "quran",
+    "name": "Surah 20:91",
+    "href": "/quran/surah/20"
+  },
+  {
+    "id": "quran-20-94",
+    "type": "quran",
+    "name": "Surah 20:94",
+    "href": "/quran/surah/20"
+  },
+  {
+    "id": "quran-23-45",
+    "type": "quran",
+    "name": "Surah 23:45",
+    "href": "/quran/surah/23"
+  },
+  {
+    "id": "quran-25-35",
+    "type": "quran",
+    "name": "Surah 25:35",
+    "href": "/quran/surah/25"
+  },
+  {
+    "id": "quran-26-10",
+    "type": "quran",
+    "name": "Surah 26:10",
+    "href": "/quran/surah/26"
+  },
+  {
+    "id": "quran-26-43",
+    "type": "quran",
+    "name": "Surah 26:43",
+    "href": "/quran/surah/26"
+  },
+  {
+    "id": "quran-26-48",
+    "type": "quran",
+    "name": "Surah 26:48",
+    "href": "/quran/surah/26"
+  },
+  {
+    "id": "quran-27-7",
+    "type": "quran",
+    "name": "Surah 27:7",
+    "href": "/quran/surah/27"
+  },
+  {
+    "id": "quran-27-9",
+    "type": "quran",
+    "name": "Surah 27:9",
+    "href": "/quran/surah/27"
+  },
+  {
+    "id": "quran-28-3",
+    "type": "quran",
+    "name": "Surah 28:3",
+    "href": "/quran/surah/28"
+  },
+  {
+    "id": "quran-28-7",
+    "type": "quran",
+    "name": "Surah 28:7",
+    "href": "/quran/surah/28"
+  },
+  {
+    "id": "quran-28-10",
+    "type": "quran",
+    "name": "Surah 28:10",
+    "href": "/quran/surah/28"
+  },
+  {
+    "id": "quran-28-15",
+    "type": "quran",
+    "name": "Surah 28:15",
+    "href": "/quran/surah/28"
+  },
+  {
+    "id": "quran-28-18",
+    "type": "quran",
+    "name": "Surah 28:18",
+    "href": "/quran/surah/28"
+  },
+  {
+    "id": "quran-28-19",
+    "type": "quran",
+    "name": "Surah 28:19",
+    "href": "/quran/surah/28"
+  },
+  {
+    "id": "quran-28-20",
+    "type": "quran",
+    "name": "Surah 28:20",
+    "href": "/quran/surah/28"
+  },
+  {
+    "id": "quran-28-21",
+    "type": "quran",
+    "name": "Surah 28:21",
+    "href": "/quran/surah/28"
+  },
+  {
+    "id": "quran-28-25",
+    "type": "quran",
+    "name": "Surah 28:25",
+    "href": "/quran/surah/28"
+  },
+  {
+    "id": "quran-28-29",
+    "type": "quran",
+    "name": "Surah 28:29",
+    "href": "/quran/surah/28"
+  },
+  {
+    "id": "quran-28-30",
+    "type": "quran",
+    "name": "Surah 28:30",
+    "href": "/quran/surah/28"
+  },
+  {
+    "id": "quran-28-31",
+    "type": "quran",
+    "name": "Surah 28:31",
+    "href": "/quran/surah/28"
+  },
+  {
+    "id": "quran-28-33",
+    "type": "quran",
+    "name": "Surah 28:33",
+    "href": "/quran/surah/28"
+  },
+  {
+    "id": "quran-28-34",
+    "type": "quran",
+    "name": "Surah 28:34",
+    "href": "/quran/surah/28"
+  },
+  {
+    "id": "quran-28-36",
+    "type": "quran",
+    "name": "Surah 28:36",
+    "href": "/quran/surah/28"
+  },
+  {
+    "id": "quran-28-37",
+    "type": "quran",
+    "name": "Surah 28:37",
+    "href": "/quran/surah/28"
+  },
+  {
+    "id": "quran-28-38",
+    "type": "quran",
+    "name": "Surah 28:38",
+    "href": "/quran/surah/28"
+  },
+  {
+    "id": "quran-28-43",
+    "type": "quran",
+    "name": "Surah 28:43",
+    "href": "/quran/surah/28"
+  },
+  {
+    "id": "quran-28-44",
+    "type": "quran",
+    "name": "Surah 28:44",
+    "href": "/quran/surah/28"
+  },
+  {
+    "id": "quran-28-48",
+    "type": "quran",
+    "name": "Surah 28:48",
+    "href": "/quran/surah/28"
+  },
+  {
+    "id": "quran-29-39",
+    "type": "quran",
+    "name": "Surah 29:39",
+    "href": "/quran/surah/29"
+  },
+  {
+    "id": "quran-32-23",
+    "type": "quran",
+    "name": "Surah 32:23",
+    "href": "/quran/surah/32"
+  },
+  {
+    "id": "quran-37-114",
+    "type": "quran",
+    "name": "Surah 37:114",
+    "href": "/quran/surah/37"
+  },
+  {
+    "id": "quran-40-23",
+    "type": "quran",
+    "name": "Surah 40:23",
+    "href": "/quran/surah/40"
+  },
+  {
+    "id": "quran-40-26",
+    "type": "quran",
+    "name": "Surah 40:26",
+    "href": "/quran/surah/40"
+  },
+  {
+    "id": "quran-40-27",
+    "type": "quran",
+    "name": "Surah 40:27",
+    "href": "/quran/surah/40"
+  },
+  {
+    "id": "quran-41-45",
+    "type": "quran",
+    "name": "Surah 41:45",
+    "href": "/quran/surah/41"
+  },
+  {
+    "id": "quran-43-46",
+    "type": "quran",
+    "name": "Surah 43:46",
+    "href": "/quran/surah/43"
+  },
+  {
+    "id": "quran-44-17",
+    "type": "quran",
+    "name": "Surah 44:17",
+    "href": "/quran/surah/44"
+  },
+  {
+    "id": "quran-46-12",
+    "type": "quran",
+    "name": "Surah 46:12",
+    "href": "/quran/surah/46"
+  },
+  {
+    "id": "quran-51-38",
+    "type": "quran",
+    "name": "Surah 51:38",
+    "href": "/quran/surah/51"
+  },
+  {
+    "id": "quran-53-36",
+    "type": "quran",
+    "name": "Surah 53:36",
+    "href": "/quran/surah/53"
+  },
+  {
+    "id": "quran-61-5",
+    "type": "quran",
+    "name": "Surah 61:5",
+    "href": "/quran/surah/61"
+  },
+  {
+    "id": "quran-73-15",
+    "type": "quran",
+    "name": "Surah 73:15",
+    "href": "/quran/surah/73"
+  },
+  {
+    "id": "quran-79-15",
+    "type": "quran",
+    "name": "Surah 79:15",
+    "href": "/quran/surah/79"
+  },
+  {
+    "id": "quran-7-151",
+    "type": "quran",
+    "name": "Surah 7:151",
+    "href": "/quran/surah/7"
+  },
+  {
+    "id": "quran-20-30",
+    "type": "quran",
+    "name": "Surah 20:30",
+    "href": "/quran/surah/20"
+  },
+  {
+    "id": "quran-20-90",
+    "type": "quran",
+    "name": "Surah 20:90",
+    "href": "/quran/surah/20"
+  },
+  {
+    "id": "quran-20-92",
+    "type": "quran",
+    "name": "Surah 20:92",
+    "href": "/quran/surah/20"
+  },
+  {
+    "id": "quran-21-48",
+    "type": "quran",
+    "name": "Surah 21:48",
+    "href": "/quran/surah/21"
+  },
+  {
+    "id": "quran-26-13",
+    "type": "quran",
+    "name": "Surah 26:13",
+    "href": "/quran/surah/26"
+  },
+  {
+    "id": "quran-28-35",
+    "type": "quran",
+    "name": "Surah 28:35",
+    "href": "/quran/surah/28"
+  },
+  {
+    "id": "quran-37-120",
+    "type": "quran",
+    "name": "Surah 37:120",
+    "href": "/quran/surah/37"
+  },
+  {
+    "id": "quran-38-48",
+    "type": "quran",
+    "name": "Surah 38:48",
+    "href": "/quran/surah/38"
+  },
+  {
+    "id": "quran-2-251",
+    "type": "quran",
+    "name": "Surah 2:251",
+    "href": "/quran/surah/2"
+  },
+  {
+    "id": "quran-5-78",
+    "type": "quran",
+    "name": "Surah 5:78",
+    "href": "/quran/surah/5"
+  },
+  {
+    "id": "quran-17-55",
+    "type": "quran",
+    "name": "Surah 17:55",
+    "href": "/quran/surah/17"
+  },
+  {
+    "id": "quran-21-78",
+    "type": "quran",
+    "name": "Surah 21:78",
+    "href": "/quran/surah/21"
+  },
+  {
+    "id": "quran-21-79",
+    "type": "quran",
+    "name": "Surah 21:79",
+    "href": "/quran/surah/21"
+  },
+  {
+    "id": "quran-27-15",
+    "type": "quran",
+    "name": "Surah 27:15",
+    "href": "/quran/surah/27"
+  },
+  {
+    "id": "quran-27-16",
+    "type": "quran",
+    "name": "Surah 27:16",
+    "href": "/quran/surah/27"
+  },
+  {
+    "id": "quran-34-10",
+    "type": "quran",
+    "name": "Surah 34:10",
+    "href": "/quran/surah/34"
+  },
+  {
+    "id": "quran-34-13",
+    "type": "quran",
+    "name": "Surah 34:13",
+    "href": "/quran/surah/34"
+  },
+  {
+    "id": "quran-38-17",
+    "type": "quran",
+    "name": "Surah 38:17",
+    "href": "/quran/surah/38"
+  },
+  {
+    "id": "quran-38-20",
+    "type": "quran",
+    "name": "Surah 38:20",
+    "href": "/quran/surah/38"
+  },
+  {
+    "id": "quran-38-22",
+    "type": "quran",
+    "name": "Surah 38:22",
+    "href": "/quran/surah/38"
+  },
+  {
+    "id": "quran-38-24",
+    "type": "quran",
+    "name": "Surah 38:24",
+    "href": "/quran/surah/38"
+  },
+  {
+    "id": "quran-38-26",
+    "type": "quran",
+    "name": "Surah 38:26",
+    "href": "/quran/surah/38"
+  },
+  {
+    "id": "quran-2-102",
+    "type": "quran",
+    "name": "Surah 2:102",
+    "href": "/quran/surah/2"
+  },
+  {
+    "id": "quran-21-81",
+    "type": "quran",
+    "name": "Surah 21:81",
+    "href": "/quran/surah/21"
+  },
+  {
+    "id": "quran-21-82",
+    "type": "quran",
+    "name": "Surah 21:82",
+    "href": "/quran/surah/21"
+  },
+  {
+    "id": "quran-27-17",
+    "type": "quran",
+    "name": "Surah 27:17",
+    "href": "/quran/surah/27"
+  },
+  {
+    "id": "quran-27-18",
+    "type": "quran",
+    "name": "Surah 27:18",
+    "href": "/quran/surah/27"
+  },
+  {
+    "id": "quran-27-19",
+    "type": "quran",
+    "name": "Surah 27:19",
+    "href": "/quran/surah/27"
+  },
+  {
+    "id": "quran-27-20",
+    "type": "quran",
+    "name": "Surah 27:20",
+    "href": "/quran/surah/27"
+  },
+  {
+    "id": "quran-27-21",
+    "type": "quran",
+    "name": "Surah 27:21",
+    "href": "/quran/surah/27"
+  },
+  {
+    "id": "quran-27-22",
+    "type": "quran",
+    "name": "Surah 27:22",
+    "href": "/quran/surah/27"
+  },
+  {
+    "id": "quran-27-23",
+    "type": "quran",
+    "name": "Surah 27:23",
+    "href": "/quran/surah/27"
+  },
+  {
+    "id": "quran-27-24",
+    "type": "quran",
+    "name": "Surah 27:24",
+    "href": "/quran/surah/27"
+  },
+  {
+    "id": "quran-27-27",
+    "type": "quran",
+    "name": "Surah 27:27",
+    "href": "/quran/surah/27"
+  },
+  {
+    "id": "quran-27-28",
+    "type": "quran",
+    "name": "Surah 27:28",
+    "href": "/quran/surah/27"
+  },
+  {
+    "id": "quran-27-29",
+    "type": "quran",
+    "name": "Surah 27:29",
+    "href": "/quran/surah/27"
+  },
+  {
+    "id": "quran-27-30",
+    "type": "quran",
+    "name": "Surah 27:30",
+    "href": "/quran/surah/27"
+  },
+  {
+    "id": "quran-27-36",
+    "type": "quran",
+    "name": "Surah 27:36",
+    "href": "/quran/surah/27"
+  },
+  {
+    "id": "quran-27-44",
+    "type": "quran",
+    "name": "Surah 27:44",
+    "href": "/quran/surah/27"
+  },
+  {
+    "id": "quran-34-12",
+    "type": "quran",
+    "name": "Surah 34:12",
+    "href": "/quran/surah/34"
+  },
+  {
+    "id": "quran-38-30",
+    "type": "quran",
+    "name": "Surah 38:30",
+    "href": "/quran/surah/38"
+  },
+  {
+    "id": "quran-38-34",
+    "type": "quran",
+    "name": "Surah 38:34",
+    "href": "/quran/surah/38"
+  },
+  {
+    "id": "quran-38-35",
+    "type": "quran",
+    "name": "Surah 38:35",
+    "href": "/quran/surah/38"
+  },
+  {
+    "id": "quran-38-40",
+    "type": "quran",
+    "name": "Surah 38:40",
+    "href": "/quran/surah/38"
+  },
+  {
+    "id": "quran-6-85",
+    "type": "quran",
+    "name": "Surah 6:85",
+    "href": "/quran/surah/6"
+  },
+  {
+    "id": "quran-37-123",
+    "type": "quran",
+    "name": "Surah 37:123",
+    "href": "/quran/surah/37"
+  },
+  {
+    "id": "quran-37-124",
+    "type": "quran",
+    "name": "Surah 37:124",
+    "href": "/quran/surah/37"
+  },
+  {
+    "id": "quran-37-125",
+    "type": "quran",
+    "name": "Surah 37:125",
+    "href": "/quran/surah/37"
+  },
+  {
+    "id": "quran-37-126",
+    "type": "quran",
+    "name": "Surah 37:126",
+    "href": "/quran/surah/37"
+  },
+  {
+    "id": "quran-37-127",
+    "type": "quran",
+    "name": "Surah 37:127",
+    "href": "/quran/surah/37"
+  },
+  {
+    "id": "quran-37-128",
+    "type": "quran",
+    "name": "Surah 37:128",
+    "href": "/quran/surah/37"
+  },
+  {
+    "id": "quran-37-129",
+    "type": "quran",
+    "name": "Surah 37:129",
+    "href": "/quran/surah/37"
+  },
+  {
+    "id": "quran-37-130",
+    "type": "quran",
+    "name": "Surah 37:130",
+    "href": "/quran/surah/37"
+  },
+  {
+    "id": "quran-10-98",
+    "type": "quran",
+    "name": "Surah 10:98",
+    "href": "/quran/surah/10"
+  },
+  {
+    "id": "quran-21-87",
+    "type": "quran",
+    "name": "Surah 21:87",
+    "href": "/quran/surah/21"
+  },
+  {
+    "id": "quran-21-88",
+    "type": "quran",
+    "name": "Surah 21:88",
+    "href": "/quran/surah/21"
+  },
+  {
+    "id": "quran-37-139",
+    "type": "quran",
+    "name": "Surah 37:139",
+    "href": "/quran/surah/37"
+  },
+  {
+    "id": "quran-37-140",
+    "type": "quran",
+    "name": "Surah 37:140",
+    "href": "/quran/surah/37"
+  },
+  {
+    "id": "quran-37-142",
+    "type": "quran",
+    "name": "Surah 37:142",
+    "href": "/quran/surah/37"
+  },
+  {
+    "id": "quran-37-143",
+    "type": "quran",
+    "name": "Surah 37:143",
+    "href": "/quran/surah/37"
+  },
+  {
+    "id": "quran-37-144",
+    "type": "quran",
+    "name": "Surah 37:144",
+    "href": "/quran/surah/37"
+  },
+  {
+    "id": "quran-37-145",
+    "type": "quran",
+    "name": "Surah 37:145",
+    "href": "/quran/surah/37"
+  },
+  {
+    "id": "quran-68-48",
+    "type": "quran",
+    "name": "Surah 68:48",
+    "href": "/quran/surah/68"
+  },
+  {
+    "id": "quran-3-37",
+    "type": "quran",
+    "name": "Surah 3:37",
+    "href": "/quran/surah/3"
+  },
+  {
+    "id": "quran-3-38",
+    "type": "quran",
+    "name": "Surah 3:38",
+    "href": "/quran/surah/3"
+  },
+  {
+    "id": "quran-19-2",
+    "type": "quran",
+    "name": "Surah 19:2",
+    "href": "/quran/surah/19"
+  },
+  {
+    "id": "quran-19-7",
+    "type": "quran",
+    "name": "Surah 19:7",
+    "href": "/quran/surah/19"
+  },
+  {
+    "id": "quran-19-8",
+    "type": "quran",
+    "name": "Surah 19:8",
+    "href": "/quran/surah/19"
+  },
+  {
+    "id": "quran-19-9",
+    "type": "quran",
+    "name": "Surah 19:9",
+    "href": "/quran/surah/19"
+  },
+  {
+    "id": "quran-19-10",
+    "type": "quran",
+    "name": "Surah 19:10",
+    "href": "/quran/surah/19"
+  },
+  {
+    "id": "quran-19-11",
+    "type": "quran",
+    "name": "Surah 19:11",
+    "href": "/quran/surah/19"
+  },
+  {
+    "id": "quran-21-89",
+    "type": "quran",
+    "name": "Surah 21:89",
+    "href": "/quran/surah/21"
+  },
+  {
+    "id": "quran-21-90",
+    "type": "quran",
+    "name": "Surah 21:90",
+    "href": "/quran/surah/21"
+  },
+  {
+    "id": "quran-3-39",
+    "type": "quran",
+    "name": "Surah 3:39",
+    "href": "/quran/surah/3"
+  },
+  {
+    "id": "quran-19-12",
+    "type": "quran",
+    "name": "Surah 19:12",
+    "href": "/quran/surah/19"
+  },
+  {
+    "id": "quran-19-13",
+    "type": "quran",
+    "name": "Surah 19:13",
+    "href": "/quran/surah/19"
+  },
+  {
+    "id": "quran-19-15",
+    "type": "quran",
+    "name": "Surah 19:15",
+    "href": "/quran/surah/19"
+  },
+  {
+    "id": "quran-2-253",
+    "type": "quran",
+    "name": "Surah 2:253",
+    "href": "/quran/surah/2"
+  },
+  {
+    "id": "quran-3-45",
+    "type": "quran",
+    "name": "Surah 3:45",
+    "href": "/quran/surah/3"
+  },
+  {
+    "id": "quran-3-52",
+    "type": "quran",
+    "name": "Surah 3:52",
+    "href": "/quran/surah/3"
+  },
+  {
+    "id": "quran-3-55",
+    "type": "quran",
+    "name": "Surah 3:55",
+    "href": "/quran/surah/3"
+  },
+  {
+    "id": "quran-4-157",
+    "type": "quran",
+    "name": "Surah 4:157",
+    "href": "/quran/surah/4"
+  },
+  {
+    "id": "quran-4-171",
+    "type": "quran",
+    "name": "Surah 4:171",
+    "href": "/quran/surah/4"
+  },
+  {
+    "id": "quran-5-17",
+    "type": "quran",
+    "name": "Surah 5:17",
+    "href": "/quran/surah/5"
+  },
+  {
+    "id": "quran-5-46",
+    "type": "quran",
+    "name": "Surah 5:46",
+    "href": "/quran/surah/5"
+  },
+  {
+    "id": "quran-5-72",
+    "type": "quran",
+    "name": "Surah 5:72",
+    "href": "/quran/surah/5"
+  },
+  {
+    "id": "quran-5-75",
+    "type": "quran",
+    "name": "Surah 5:75",
+    "href": "/quran/surah/5"
+  },
+  {
+    "id": "quran-5-110",
+    "type": "quran",
+    "name": "Surah 5:110",
+    "href": "/quran/surah/5"
+  },
+  {
+    "id": "quran-5-112",
+    "type": "quran",
+    "name": "Surah 5:112",
+    "href": "/quran/surah/5"
+  },
+  {
+    "id": "quran-5-114",
+    "type": "quran",
+    "name": "Surah 5:114",
+    "href": "/quran/surah/5"
+  },
+  {
+    "id": "quran-5-116",
+    "type": "quran",
+    "name": "Surah 5:116",
+    "href": "/quran/surah/5"
+  },
+  {
+    "id": "quran-9-31",
+    "type": "quran",
+    "name": "Surah 9:31",
+    "href": "/quran/surah/9"
+  },
+  {
+    "id": "quran-19-34",
+    "type": "quran",
+    "name": "Surah 19:34",
+    "href": "/quran/surah/19"
+  },
+  {
+    "id": "quran-23-50",
+    "type": "quran",
+    "name": "Surah 23:50",
+    "href": "/quran/surah/23"
+  },
+  {
+    "id": "quran-43-63",
+    "type": "quran",
+    "name": "Surah 43:63",
+    "href": "/quran/surah/43"
+  },
+  {
+    "id": "quran-57-27",
+    "type": "quran",
+    "name": "Surah 57:27",
+    "href": "/quran/surah/57"
+  },
+  {
+    "id": "quran-61-6",
+    "type": "quran",
+    "name": "Surah 61:6",
+    "href": "/quran/surah/61"
+  },
+  {
+    "id": "quran-61-14",
+    "type": "quran",
+    "name": "Surah 61:14",
+    "href": "/quran/surah/61"
+  },
+  {
+    "id": "quran-3-144",
+    "type": "quran",
+    "name": "Surah 3:144",
+    "href": "/quran/surah/3"
+  },
+  {
+    "id": "quran-33-40",
+    "type": "quran",
+    "name": "Surah 33:40",
+    "href": "/quran/surah/33"
+  },
+  {
+    "id": "quran-47-2",
+    "type": "quran",
+    "name": "Surah 47:2",
+    "href": "/quran/surah/47"
+  },
+  {
+    "id": "quran-48-29",
+    "type": "quran",
+    "name": "Surah 48:29",
+    "href": "/quran/surah/48"
+  },
+  {
+    "id": "qawm-first-human",
+    "type": "topic",
+    "name": "first human"
+  },
+  {
+    "id": "location-paradise",
+    "type": "location",
+    "name": "paradise"
+  },
+  {
+    "id": "location-earth",
+    "type": "location",
+    "name": "earth"
+  },
+  {
+    "id": "qawm-early-generations",
+    "type": "topic",
+    "name": "early generations"
+  },
+  {
+    "id": "qawm-people-of-nuh",
+    "type": "topic",
+    "name": "people of nuh"
+  },
+  {
+    "id": "location-mesopotamia",
+    "type": "location",
+    "name": "mesopotamia"
+  },
+  {
+    "id": "qawm-ad",
+    "type": "topic",
+    "name": "ad"
+  },
+  {
+    "id": "location-yemen",
+    "type": "location",
+    "name": "yemen"
+  },
+  {
+    "id": "location-al-ahqaf",
+    "type": "location",
+    "name": "al ahqaf"
+  },
+  {
+    "id": "qawm-thamud",
+    "type": "topic",
+    "name": "thamud"
+  },
+  {
+    "id": "location-al-hijr",
+    "type": "location",
+    "name": "al hijr"
+  },
+  {
+    "id": "location-madain-salih",
+    "type": "location",
+    "name": "madain salih"
+  },
+  {
+    "id": "qawm-people-of-nimrod",
+    "type": "topic",
+    "name": "people of nimrod"
+  },
+  {
+    "id": "location-iraq",
+    "type": "location",
+    "name": "iraq"
+  },
+  {
+    "id": "location-palestine",
+    "type": "location",
+    "name": "palestine"
+  },
+  {
+    "id": "location-makkah",
+    "type": "location",
+    "name": "makkah"
+  },
+  {
+    "id": "qawm-people-of-lut",
+    "type": "topic",
+    "name": "people of lut"
+  },
+  {
+    "id": "location-sodom",
+    "type": "location",
+    "name": "sodom"
+  },
+  {
+    "id": "qawm-early-arabs",
+    "type": "topic",
+    "name": "early arabs"
+  },
+  {
+    "id": "location-egypt",
+    "type": "location",
+    "name": "egypt"
+  },
+  {
+    "id": "qawm-madyan",
+    "type": "topic",
+    "name": "madyan"
+  },
+  {
+    "id": "location-madyan",
+    "type": "location",
+    "name": "madyan"
+  },
+  {
+    "id": "qawm-bani-israel",
+    "type": "topic",
+    "name": "bani israel"
+  },
+  {
+    "id": "location-sinai",
+    "type": "location",
+    "name": "sinai"
+  },
+  {
+    "id": "qawm-people-of-ilyas",
+    "type": "topic",
+    "name": "people of ilyas"
+  },
+  {
+    "id": "qawm-people-of-nineveh",
+    "type": "topic",
+    "name": "people of nineveh"
+  },
+  {
+    "id": "location-nineveh",
+    "type": "location",
+    "name": "nineveh"
+  },
+  {
+    "id": "qawm-all-mankind",
+    "type": "topic",
+    "name": "all mankind"
+  },
+  {
+    "id": "location-madinah",
+    "type": "location",
+    "name": "madinah"
+  },
+  {
+    "id": "miracle-adam-creation",
+    "type": "miracle",
+    "name": "Creation from clay",
+    "href": "/entity/adam?tab=miracles"
+  },
+  {
+    "id": "quran-2-30",
+    "type": "quran",
+    "name": "Surah 2:30",
+    "href": "/quran/surah/2"
+  },
+  {
+    "id": "miracle-adam-names",
+    "type": "miracle",
+    "name": "Knowledge of all names",
+    "href": "/entity/adam?tab=miracles"
+  },
+  {
+    "id": "miracle-adam-prostration",
+    "type": "miracle",
+    "name": "Prostration of angels",
+    "href": "/entity/adam?tab=miracles"
+  },
+  {
+    "id": "miracle-adam-speech",
+    "type": "miracle",
+    "name": "Direct speech with Allah",
+    "href": "/entity/adam?tab=miracles"
+  },
+  {
+    "id": "miracle-idris-elevation",
+    "type": "miracle",
+    "name": "Elevation to heaven",
+    "href": "/entity/idris?tab=miracles"
+  },
+  {
+    "id": "miracle-idris-knowledge",
+    "type": "miracle",
+    "name": "Gift of wisdom and knowledge",
+    "href": "/entity/idris?tab=miracles"
+  },
+  {
+    "id": "miracle-nuh-ark",
+    "type": "miracle",
+    "name": "The Ark (Safina)",
+    "href": "/entity/nuh?tab=miracles"
+  },
+  {
+    "id": "quran-11-37",
+    "type": "quran",
+    "name": "Surah 11:37",
+    "href": "/quran/surah/11"
+  },
+  {
+    "id": "miracle-nuh-flood",
+    "type": "miracle",
+    "name": "The Great Flood",
+    "href": "/entity/nuh?tab=miracles"
+  },
+  {
+    "id": "quran-11-40",
+    "type": "quran",
+    "name": "Surah 11:40",
+    "href": "/quran/surah/11"
+  },
+  {
+    "id": "miracle-nuh-longevity",
+    "type": "miracle",
+    "name": "Extraordinary longevity",
+    "href": "/entity/nuh?tab=miracles"
+  },
+  {
+    "id": "miracle-hud-survival",
+    "type": "miracle",
+    "name": "Survival of believers",
+    "href": "/entity/hud?tab=miracles"
+  },
+  {
+    "id": "quran-41-16",
+    "type": "quran",
+    "name": "Surah 41:16",
+    "href": "/quran/surah/41"
+  },
+  {
+    "id": "miracle-salih-camel",
+    "type": "miracle",
+    "name": "The She-Camel (Naqat Allah)",
+    "href": "/entity/salih?tab=miracles"
+  },
+  {
+    "id": "miracle-salih-rock",
+    "type": "miracle",
+    "name": "Camel from the rock",
+    "href": "/entity/salih?tab=miracles"
+  },
+  {
+    "id": "miracle-lut-escape",
+    "type": "miracle",
+    "name": "Escape of Lut and believers",
+    "href": "/entity/lut?tab=miracles"
+  },
+  {
+    "id": "miracle-lut-blindness",
+    "type": "miracle",
+    "name": "Blinding of the transgressors",
+    "href": "/entity/lut?tab=miracles"
+  },
+  {
+    "id": "quran-15-72",
+    "type": "quran",
+    "name": "Surah 15:72",
+    "href": "/quran/surah/15"
+  },
+  {
+    "id": "miracle-ibrahim-fire",
+    "type": "miracle",
+    "name": "Fire did not burn him",
+    "href": "/entity/ibrahim?tab=miracles"
+  },
+  {
+    "id": "miracle-ibrahim-birds",
+    "type": "miracle",
+    "name": "Birds brought to life",
+    "href": "/entity/ibrahim?tab=miracles"
+  },
+  {
+    "id": "miracle-ibrahim-guests",
+    "type": "miracle",
+    "name": "Angels as guests",
+    "href": "/entity/ibrahim?tab=miracles"
+  },
+  {
+    "id": "miracle-ibrahim-ram",
+    "type": "miracle",
+    "name": "Ram in place of sacrifice",
+    "href": "/entity/ibrahim?tab=miracles"
+  },
+  {
+    "id": "quran-37-102",
+    "type": "quran",
+    "name": "Surah 37:102",
+    "href": "/quran/surah/37"
+  },
+  {
+    "id": "miracle-ismail-water",
+    "type": "miracle",
+    "name": "Zamzam spring",
+    "href": "/entity/ismail?tab=miracles"
+  },
+  {
+    "id": "miracle-ismail-kaaba",
+    "type": "miracle",
+    "name": "Building the Kaaba",
+    "href": "/entity/ismail?tab=miracles"
+  },
+  {
+    "id": "miracle-ishaq-birth",
+    "type": "miracle",
+    "name": "Birth in old age",
+    "href": "/entity/ishaq?tab=miracles"
+  },
+  {
+    "id": "miracle-yaqub-vision",
+    "type": "miracle",
+    "name": "Prophecy and visions",
+    "href": "/entity/yaqub?tab=miracles"
+  },
+  {
+    "id": "miracle-yusuf-dream",
+    "type": "miracle",
+    "name": "True dreams",
+    "href": "/entity/yusuf?tab=miracles"
+  },
+  {
+    "id": "miracle-yusuf-interpretation",
+    "type": "miracle",
+    "name": "Interpretation of dreams",
+    "href": "/entity/yusuf?tab=miracles"
+  },
+  {
+    "id": "quran-12-43",
+    "type": "quran",
+    "name": "Surah 12:43",
+    "href": "/quran/surah/12"
+  },
+  {
+    "id": "miracle-yusuf-shirt",
+    "type": "miracle",
+    "name": "Shirt that restored sight",
+    "href": "/entity/yusuf?tab=miracles"
+  },
+  {
+    "id": "quran-12-96",
+    "type": "quran",
+    "name": "Surah 12:96",
+    "href": "/quran/surah/12"
+  },
+  {
+    "id": "miracle-shuayb-punishment",
+    "type": "miracle",
+    "name": "Day of the Canopy",
+    "href": "/entity/shuayb?tab=miracles"
+  },
+  {
+    "id": "quran-7-91",
+    "type": "quran",
+    "name": "Surah 7:91",
+    "href": "/quran/surah/7"
+  },
+  {
+    "id": "miracle-ayyub-healing",
+    "type": "miracle",
+    "name": "Healing from severe illness",
+    "href": "/entity/ayyub?tab=miracles"
+  },
+  {
+    "id": "miracle-ayyub-spring",
+    "type": "miracle",
+    "name": "Spring of water",
+    "href": "/entity/ayyub?tab=miracles"
+  },
+  {
+    "id": "quran-38-42",
+    "type": "quran",
+    "name": "Surah 38:42",
+    "href": "/quran/surah/38"
+  },
+  {
+    "id": "miracle-dhul-kifl-patience",
+    "type": "miracle",
+    "name": "Exemplary patience",
+    "href": "/entity/dhul-kifl?tab=miracles"
+  },
+  {
+    "id": "miracle-musa-staff",
+    "type": "miracle",
+    "name": "Staff turning into serpent",
+    "href": "/entity/musa?tab=miracles"
+  },
+  {
+    "id": "quran-7-107",
+    "type": "quran",
+    "name": "Surah 7:107",
+    "href": "/quran/surah/7"
+  },
+  {
+    "id": "miracle-musa-hand",
+    "type": "miracle",
+    "name": "White hand (Yad al-Bayda)",
+    "href": "/entity/musa?tab=miracles"
+  },
+  {
+    "id": "quran-7-108",
+    "type": "quran",
+    "name": "Surah 7:108",
+    "href": "/quran/surah/7"
+  },
+  {
+    "id": "miracle-musa-sea",
+    "type": "miracle",
+    "name": "Parting of the Red Sea",
+    "href": "/entity/musa?tab=miracles"
+  },
+  {
+    "id": "miracle-musa-rock",
+    "type": "miracle",
+    "name": "Water from the rock",
+    "href": "/entity/musa?tab=miracles"
+  },
+  {
+    "id": "miracle-musa-speech",
+    "type": "miracle",
+    "name": "Direct speech with Allah",
+    "href": "/entity/musa?tab=miracles"
+  },
+  {
+    "id": "miracle-musa-tawrat",
+    "type": "miracle",
+    "name": "Receiving the Tawrat",
+    "href": "/entity/musa?tab=miracles"
+  },
+  {
+    "id": "miracle-harun-partnership",
+    "type": "miracle",
+    "name": "Partnership in prophethood",
+    "href": "/entity/harun?tab=miracles"
+  },
+  {
+    "id": "quran-20-29",
+    "type": "quran",
+    "name": "Surah 20:29",
+    "href": "/quran/surah/20"
+  },
+  {
+    "id": "miracle-dawud-mountains",
+    "type": "miracle",
+    "name": "Mountains and birds glorifying with him",
+    "href": "/entity/dawud?tab=miracles"
+  },
+  {
+    "id": "miracle-dawud-iron",
+    "type": "miracle",
+    "name": "Softening of iron",
+    "href": "/entity/dawud?tab=miracles"
+  },
+  {
+    "id": "miracle-dawud-jalut",
+    "type": "miracle",
+    "name": "Victory over Jalut (Goliath)",
+    "href": "/entity/dawud?tab=miracles"
+  },
+  {
+    "id": "miracle-dawud-zabur",
+    "type": "miracle",
+    "name": "Receiving the Zabur",
+    "href": "/entity/dawud?tab=miracles"
+  },
+  {
+    "id": "miracle-sulayman-wind",
+    "type": "miracle",
+    "name": "Control of the wind",
+    "href": "/entity/sulayman?tab=miracles"
+  },
+  {
+    "id": "miracle-sulayman-jinn",
+    "type": "miracle",
+    "name": "Control of the jinn",
+    "href": "/entity/sulayman?tab=miracles"
+  },
+  {
+    "id": "miracle-sulayman-birds",
+    "type": "miracle",
+    "name": "Understanding the speech of birds",
+    "href": "/entity/sulayman?tab=miracles"
+  },
+  {
+    "id": "miracle-sulayman-ant",
+    "type": "miracle",
+    "name": "Conversation with the ant",
+    "href": "/entity/sulayman?tab=miracles"
+  },
+  {
+    "id": "miracle-sulayman-hudhud",
+    "type": "miracle",
+    "name": "The hoopoe (Hudhud)",
+    "href": "/entity/sulayman?tab=miracles"
+  },
+  {
+    "id": "miracle-sulayman-throne",
+    "type": "miracle",
+    "name": "Throne of Bilqis",
+    "href": "/entity/sulayman?tab=miracles"
+  },
+  {
+    "id": "quran-27-38",
+    "type": "quran",
+    "name": "Surah 27:38",
+    "href": "/quran/surah/27"
+  },
+  {
+    "id": "miracle-ilyas-rain",
+    "type": "miracle",
+    "name": "Withholding and sending rain",
+    "href": "/entity/ilyas?tab=miracles"
+  },
+  {
+    "id": "miracle-ilyas-fire",
+    "type": "miracle",
+    "name": "Fire from heaven",
+    "href": "/entity/ilyas?tab=miracles"
+  },
+  {
+    "id": "miracle-alyasa-healing",
+    "type": "miracle",
+    "name": "Healing the sick",
+    "href": "/entity/alyasa?tab=miracles"
+  },
+  {
+    "id": "miracle-yunus-whale",
+    "type": "miracle",
+    "name": "In the belly of the whale",
+    "href": "/entity/yunus?tab=miracles"
+  },
+  {
+    "id": "miracle-yunus-deliverance",
+    "type": "miracle",
+    "name": "Deliverance and repentance of his people",
+    "href": "/entity/yunus?tab=miracles"
+  },
+  {
+    "id": "miracle-zakariya-yahya",
+    "type": "miracle",
+    "name": "Birth of Yahya in old age",
+    "href": "/entity/zakariya?tab=miracles"
+  },
+  {
+    "id": "miracle-zakariya-sign",
+    "type": "miracle",
+    "name": "Sign of silence",
+    "href": "/entity/zakariya?tab=miracles"
+  },
+  {
+    "id": "quran-3-41",
+    "type": "quran",
+    "name": "Surah 3:41",
+    "href": "/quran/surah/3"
+  },
+  {
+    "id": "miracle-yahya-wisdom",
+    "type": "miracle",
+    "name": "Wisdom in childhood",
+    "href": "/entity/yahya?tab=miracles"
+  },
+  {
+    "id": "miracle-yahya-purity",
+    "type": "miracle",
+    "name": "Confirmation of Isa",
+    "href": "/entity/yahya?tab=miracles"
+  },
+  {
+    "id": "miracle-isa-birth",
+    "type": "miracle",
+    "name": "Born without a father",
+    "href": "/entity/isa?tab=miracles"
+  },
+  {
+    "id": "miracle-isa-infant",
+    "type": "miracle",
+    "name": "Spoke as an infant",
+    "href": "/entity/isa?tab=miracles"
+  },
+  {
+    "id": "quran-3-46",
+    "type": "quran",
+    "name": "Surah 3:46",
+    "href": "/quran/surah/3"
+  },
+  {
+    "id": "miracle-isa-blind",
+    "type": "miracle",
+    "name": "Healing the blind",
+    "href": "/entity/isa?tab=miracles"
+  },
+  {
+    "id": "quran-3-49",
+    "type": "quran",
+    "name": "Surah 3:49",
+    "href": "/quran/surah/3"
+  },
+  {
+    "id": "miracle-isa-lepers",
+    "type": "miracle",
+    "name": "Healing the lepers",
+    "href": "/entity/isa?tab=miracles"
+  },
+  {
+    "id": "miracle-isa-dead",
+    "type": "miracle",
+    "name": "Raising the dead",
+    "href": "/entity/isa?tab=miracles"
+  },
+  {
+    "id": "miracle-isa-birds",
+    "type": "miracle",
+    "name": "Creating birds from clay",
+    "href": "/entity/isa?tab=miracles"
+  },
+  {
+    "id": "miracle-isa-injil",
+    "type": "miracle",
+    "name": "Receiving the Injil",
+    "href": "/entity/isa?tab=miracles"
+  },
+  {
+    "id": "miracle-muhammad-split-moon",
+    "type": "miracle",
+    "name": "Splitting of the Moon",
+    "href": "/entity/prophet-muhammad?tab=miracles"
+  },
+  {
+    "id": "quran-54-1",
+    "type": "quran",
+    "name": "Surah 54:1",
+    "href": "/quran/surah/54"
+  },
+  {
+    "id": "miracle-muhammad-isra-miraj",
+    "type": "miracle",
+    "name": "Isra and Mi'raj",
+    "href": "/entity/prophet-muhammad?tab=miracles"
+  },
+  {
+    "id": "quran-17-1",
+    "type": "quran",
+    "name": "Surah 17:1",
+    "href": "/quran/surah/17"
+  },
+  {
+    "id": "miracle-muhammad-water",
+    "type": "miracle",
+    "name": "Water flowing from fingers",
+    "href": "/entity/prophet-muhammad?tab=miracles"
+  },
+  {
+    "id": "miracle-muhammad-food",
+    "type": "miracle",
+    "name": "Multiplication of food",
+    "href": "/entity/prophet-muhammad?tab=miracles"
+  },
+  {
+    "id": "miracle-muhammad-quran",
+    "type": "miracle",
+    "name": "The Quran",
+    "href": "/entity/prophet-muhammad?tab=miracles"
+  },
+  {
+    "id": "quran-2-23",
+    "type": "quran",
+    "name": "Surah 2:23",
+    "href": "/quran/surah/2"
+  },
+  {
+    "id": "miracle-muhammad-tree",
+    "type": "miracle",
+    "name": "Tree trunk weeping",
+    "href": "/entity/prophet-muhammad?tab=miracles"
+  },
+  {
+    "id": "miracle-muhammad-healing",
+    "type": "miracle",
+    "name": "Healing by his blessing",
+    "href": "/entity/prophet-muhammad?tab=miracles"
+  },
+  {
+    "id": "fatimah-al-zahra",
+    "type": "ahl_al_bayt",
+    "name": "Fatimah al-Zahra",
+    "arabic": "فاطمة الزهراء",
+    "href": "/ahl-al-bayt/fatimah-al-zahra"
+  },
+  {
+    "id": "ali-ibn-abi-talib",
+    "type": "ahl_al_bayt",
+    "name": "Ali ibn Abi Talib",
+    "arabic": "علي بن أبي طالب",
+    "href": "/ahl-al-bayt/ali-ibn-abi-talib"
+  },
+  {
+    "id": "hasan-ibn-ali",
+    "type": "ahl_al_bayt",
+    "name": "Hasan ibn Ali",
+    "arabic": "الحسن بن علي",
+    "href": "/ahl-al-bayt/hasan-ibn-ali"
+  },
+  {
+    "id": "husayn-ibn-ali",
+    "type": "ahl_al_bayt",
+    "name": "Husayn ibn Ali",
+    "arabic": "الحسين بن علي",
+    "href": "/ahl-al-bayt/husayn-ibn-ali"
+  },
+  {
+    "id": "ali-ibn-husayn",
+    "type": "ahl_al_bayt",
+    "name": "Ali ibn Husayn",
+    "arabic": "علي بن الحسين",
+    "href": "/ahl-al-bayt/ali-ibn-husayn"
+  },
+  {
+    "id": "muhammad-al-baqir",
+    "type": "ahl_al_bayt",
+    "name": "Muhammad al-Baqir",
+    "arabic": "محمد الباقر",
+    "href": "/ahl-al-bayt/muhammad-al-baqir"
+  },
+  {
+    "id": "jafar-al-sadiq",
+    "type": "ahl_al_bayt",
+    "name": "Ja'far al-Sadiq",
+    "arabic": "جعفر الصادق",
+    "href": "/ahl-al-bayt/jafar-al-sadiq"
+  },
+  {
+    "id": "musa-al-kadhim",
+    "type": "ahl_al_bayt",
+    "name": "Musa al-Kadhim",
+    "arabic": "موسى الكاظم",
+    "href": "/ahl-al-bayt/musa-al-kadhim"
+  },
+  {
+    "id": "ali-al-rida",
+    "type": "ahl_al_bayt",
+    "name": "Ali al-Rida",
+    "arabic": "علي الرضا",
+    "href": "/ahl-al-bayt/ali-al-rida"
+  },
+  {
+    "id": "muhammad-al-jawad",
+    "type": "ahl_al_bayt",
+    "name": "Muhammad al-Jawad",
+    "arabic": "محمد الجواد",
+    "href": "/ahl-al-bayt/muhammad-al-jawad"
+  },
+  {
+    "id": "ali-al-hadi",
+    "type": "ahl_al_bayt",
+    "name": "Ali al-Hadi",
+    "arabic": "علي الهادي",
+    "href": "/ahl-al-bayt/ali-al-hadi"
+  },
+  {
+    "id": "hasan-al-askari",
+    "type": "ahl_al_bayt",
+    "name": "Hasan al-Askari",
+    "arabic": "الحسن العسكري",
+    "href": "/ahl-al-bayt/hasan-al-askari"
+  },
+  {
+    "id": "muhammad-al-mahdi",
+    "type": "ahl_al_bayt",
+    "name": "Muhammad al-Mahdi",
+    "arabic": "محمد المهدي",
+    "href": "/ahl-al-bayt/muhammad-al-mahdi"
+  },
+  {
+    "id": "zaynab-bint-ali",
+    "type": "ahl_al_bayt",
+    "name": "Zaynab bint Ali",
+    "arabic": "زينب بنت علي",
+    "href": "/ahl-al-bayt/zaynab-bint-ali"
+  },
+  {
+    "id": "abbas-ibn-ali",
+    "type": "ahl_al_bayt",
+    "name": "Abbas ibn Ali",
+    "arabic": "العباس بن علي",
+    "href": "/ahl-al-bayt/abbas-ibn-ali"
+  },
+  {
+    "id": "abdullah-ibn-abdul-mutallib",
+    "type": "ahl_al_bayt",
+    "name": "Abdullah ibn Abdul Mutallib"
+  },
+  {
+    "id": "amina-bint-wahhab",
+    "type": "ahl_al_bayt",
+    "name": "Amina bint Wahhab"
+  },
+  {
+    "id": "quran-33-33",
+    "type": "quran",
+    "name": "Surah 33:33",
+    "href": "/quran/surah/33"
+  },
+  {
+    "id": "quran-96-1",
+    "type": "quran",
+    "name": "Surah 96:1",
+    "href": "/quran/surah/96"
+  },
+  {
+    "id": "quran-12-92",
+    "type": "quran",
+    "name": "Surah 12:92",
+    "href": "/quran/surah/12"
+  },
+  {
+    "id": "quran-81-26",
+    "type": "quran",
+    "name": "Surah 81:26",
+    "href": "/quran/surah/81"
+  },
+  {
+    "id": "muhammad-ibn-abdullah-prophet",
+    "type": "ahl_al_bayt",
+    "name": "Muhammad ibn Abdullah (Prophet)"
+  },
+  {
+    "id": "khadijah-bint-khuwaylid",
+    "type": "ahl_al_bayt",
+    "name": "Khadijah bint Khuwaylid"
+  },
+  {
+    "id": "imam-ali-ibn-abi-talib",
+    "type": "ahl_al_bayt",
+    "name": "Imam Ali ibn Abi Talib"
+  },
+  {
+    "id": "imam-hasan",
+    "type": "ahl_al_bayt",
+    "name": "Imam Hasan"
+  },
+  {
+    "id": "imam-husayn",
+    "type": "ahl_al_bayt",
+    "name": "Imam Husayn"
+  },
+  {
+    "id": "zaynab",
+    "type": "ahl_al_bayt",
+    "name": "Zaynab"
+  },
+  {
+    "id": "umm-kulthum",
+    "type": "ahl_al_bayt",
+    "name": "Umm Kulthum"
+  },
+  {
+    "id": "quran-108-1",
+    "type": "quran",
+    "name": "Surah 108:1",
+    "href": "/quran/surah/108"
+  },
+  {
+    "id": "quran-10-34",
+    "type": "quran",
+    "name": "Surah 10:34",
+    "href": "/quran/surah/10"
+  },
+  {
+    "id": "quran-3-85",
+    "type": "quran",
+    "name": "Surah 3:85",
+    "href": "/quran/surah/3"
+  },
+  {
+    "id": "abu-talib",
+    "type": "ahl_al_bayt",
+    "name": "Abu Talib"
+  },
+  {
+    "id": "fatimah-bint-asad",
+    "type": "ahl_al_bayt",
+    "name": "Fatimah bint Asad"
+  },
+  {
+    "id": "hasan",
+    "type": "ahl_al_bayt",
+    "name": "Hasan"
+  },
+  {
+    "id": "husayn",
+    "type": "ahl_al_bayt",
+    "name": "Husayn"
+  },
+  {
+    "id": "and-others",
+    "type": "ahl_al_bayt",
+    "name": "and others"
+  },
+  {
+    "id": "quran-5-55",
+    "type": "quran",
+    "name": "Surah 5:55",
+    "href": "/quran/surah/5"
+  },
+  {
+    "id": "imam-ali",
+    "type": "ahl_al_bayt",
+    "name": "Imam Ali"
+  },
+  {
+    "id": "quran-49-10",
+    "type": "quran",
+    "name": "Surah 49:10",
+    "href": "/quran/surah/49"
+  },
+  {
+    "id": "quran-3-103",
+    "type": "quran",
+    "name": "Surah 3:103",
+    "href": "/quran/surah/3"
+  },
+  {
+    "id": "quran-22-39",
+    "type": "quran",
+    "name": "Surah 22:39",
+    "href": "/quran/surah/22"
+  },
+  {
+    "id": "quran-4-75",
+    "type": "quran",
+    "name": "Surah 4:75",
+    "href": "/quran/surah/4"
+  },
+  {
+    "id": "shahrbanu-also-called-ghazalah-salafah-shahzanan",
+    "type": "ahl_al_bayt",
+    "name": "Shahrbanu (also called Ghazalah, Salafah, Shahzanan)"
+  },
+  {
+    "id": "quran-49-13",
+    "type": "quran",
+    "name": "Surah 49:13",
+    "href": "/quran/surah/49"
+  },
+  {
+    "id": "imam-ali-ibn-husayn-zayn-al-abidin",
+    "type": "ahl_al_bayt",
+    "name": "Imam Ali ibn Husayn (Zayn al-Abidin)"
+  },
+  {
+    "id": "fatimah-bint-al-hasan",
+    "type": "ahl_al_bayt",
+    "name": "Fatimah bint al-Hasan"
+  },
+  {
+    "id": "quran-5-3",
+    "type": "quran",
+    "name": "Surah 5:3",
+    "href": "/quran/surah/5"
+  },
+  {
+    "id": "imam-muhammad-al-baqir",
+    "type": "ahl_al_bayt",
+    "name": "Imam Muhammad al-Baqir"
+  },
+  {
+    "id": "umm-al-farwa",
+    "type": "ahl_al_bayt",
+    "name": "Umm al-Farwa"
+  },
+  {
+    "id": "quran-18-65",
+    "type": "quran",
+    "name": "Surah 18:65",
+    "href": "/quran/surah/18"
+  },
+  {
+    "id": "quran-39-9",
+    "type": "quran",
+    "name": "Surah 39:9",
+    "href": "/quran/surah/39"
+  },
+  {
+    "id": "imam-jafar-al-sadiq",
+    "type": "ahl_al_bayt",
+    "name": "Imam Ja'far al-Sadiq"
+  },
+  {
+    "id": "hamidah-al-barbariyyah",
+    "type": "ahl_al_bayt",
+    "name": "Hamidah al-Barbariyyah"
+  },
+  {
+    "id": "quran-2-153",
+    "type": "quran",
+    "name": "Surah 2:153",
+    "href": "/quran/surah/2"
+  },
+  {
+    "id": "quran-39-10",
+    "type": "quran",
+    "name": "Surah 39:10",
+    "href": "/quran/surah/39"
+  },
+  {
+    "id": "imam-musa-al-kadhim",
+    "type": "ahl_al_bayt",
+    "name": "Imam Musa al-Kadhim"
+  },
+  {
+    "id": "najmah",
+    "type": "ahl_al_bayt",
+    "name": "Najmah"
+  },
+  {
+    "id": "quran-3-18",
+    "type": "quran",
+    "name": "Surah 3:18",
+    "href": "/quran/surah/3"
+  },
+  {
+    "id": "quran-58-11",
+    "type": "quran",
+    "name": "Surah 58:11",
+    "href": "/quran/surah/58"
+  },
+  {
+    "id": "imam-ali-al-rida",
+    "type": "ahl_al_bayt",
+    "name": "Imam Ali al-Rida"
+  },
+  {
+    "id": "sabika",
+    "type": "ahl_al_bayt",
+    "name": "Sabika"
+  },
+  {
+    "id": "quran-21-107",
+    "type": "quran",
+    "name": "Surah 21:107",
+    "href": "/quran/surah/21"
+  },
+  {
+    "id": "quran-76-8",
+    "type": "quran",
+    "name": "Surah 76:8",
+    "href": "/quran/surah/76"
+  },
+  {
+    "id": "imam-muhammad-al-jawad",
+    "type": "ahl_al_bayt",
+    "name": "Imam Muhammad al-Jawad"
+  },
+  {
+    "id": "samanah",
+    "type": "ahl_al_bayt",
+    "name": "Samanah"
+  },
+  {
+    "id": "quran-13-28",
+    "type": "quran",
+    "name": "Surah 13:28",
+    "href": "/quran/surah/13"
+  },
+  {
+    "id": "quran-2-177",
+    "type": "quran",
+    "name": "Surah 2:177",
+    "href": "/quran/surah/2"
+  },
+  {
+    "id": "imam-ali-al-hadi",
+    "type": "ahl_al_bayt",
+    "name": "Imam Ali al-Hadi"
+  },
+  {
+    "id": "hudayth",
+    "type": "ahl_al_bayt",
+    "name": "Hudayth"
+  },
+  {
+    "id": "quran-24-55",
+    "type": "quran",
+    "name": "Surah 24:55",
+    "href": "/quran/surah/24"
+  },
+  {
+    "id": "quran-21-105",
+    "type": "quran",
+    "name": "Surah 21:105",
+    "href": "/quran/surah/21"
+  },
+  {
+    "id": "imam-hasan-al-askari",
+    "type": "ahl_al_bayt",
+    "name": "Imam Hasan al-Askari"
+  },
+  {
+    "id": "narjis",
+    "type": "ahl_al_bayt",
+    "name": "Narjis"
+  },
+  {
+    "id": "sayyida-fatimah-bint-muhammad",
+    "type": "ahl_al_bayt",
+    "name": "Sayyida Fatimah bint Muhammad"
+  },
+  {
+    "id": "abdullah-ibn-jafar-al-tayyar",
+    "type": "ahl_al_bayt",
+    "name": "Abdullah ibn Ja'far al-Tayyar"
+  },
+  {
+    "id": "ali",
+    "type": "ahl_al_bayt",
+    "name": "Ali"
+  },
+  {
+    "id": "aun",
+    "type": "ahl_al_bayt",
+    "name": "Aun"
+  },
+  {
+    "id": "abbas",
+    "type": "ahl_al_bayt",
+    "name": "Abbas"
+  },
+  {
+    "id": "quran-42-23",
+    "type": "quran",
+    "name": "Surah 42:23",
+    "href": "/quran/surah/42"
+  },
+  {
+    "id": "fatimah-bint-hizam-al-qilabiyyah-umm-al-banin",
+    "type": "ahl_al_bayt",
+    "name": "Fatimah bint Hizam al-Qilabiyyah (Umm al-Banin)"
+  },
+  {
+    "id": "quran-33-23",
+    "type": "quran",
+    "name": "Surah 33:23",
+    "href": "/quran/surah/33"
+  },
+  {
+    "id": "abu-bakr",
+    "type": "sahabi",
+    "name": "Abu Bakr as-Siddiq",
+    "arabic": "أبو بكر الصديق",
+    "href": "/sahaba/abu-bakr"
+  },
+  {
+    "id": "umar-ibn-khattab",
+    "type": "sahabi",
+    "name": "Umar ibn al-Khattab",
+    "arabic": "عمر بن الخطاب",
+    "href": "/sahaba/umar-ibn-khattab"
+  },
+  {
+    "id": "uthman-ibn-affan",
+    "type": "sahabi",
+    "name": "Uthman ibn Affan",
+    "arabic": "عثمان بن عفان",
+    "href": "/sahaba/uthman-ibn-affan"
+  },
+  {
+    "id": "talha-ibn-ubaydullah",
+    "type": "sahabi",
+    "name": "Talha ibn Ubaydullah",
+    "arabic": "طلحة بن عبيد الله",
+    "href": "/sahaba/talha-ibn-ubaydullah"
+  },
+  {
+    "id": "zubayr-ibn-al-awwam",
+    "type": "sahabi",
+    "name": "Zubayr ibn al-Awwam",
+    "arabic": "الزبير بن العوام",
+    "href": "/sahaba/zubayr-ibn-al-awwam"
+  },
+  {
+    "id": "abdur-rahman-ibn-awf",
+    "type": "sahabi",
+    "name": "Abdur Rahman ibn Awf",
+    "arabic": "عبد الرحمن بن عوف",
+    "href": "/sahaba/abdur-rahman-ibn-awf"
+  },
+  {
+    "id": "sad-ibn-abi-waqqas",
+    "type": "sahabi",
+    "name": "Sa'd ibn Abi Waqqas",
+    "arabic": "سعد بن أبي وقاص",
+    "href": "/sahaba/sad-ibn-abi-waqqas"
+  },
+  {
+    "id": "abu-ubaidah-ibn-al-jarrah",
+    "type": "sahabi",
+    "name": "Abu Ubaidah ibn al-Jarrah",
+    "arabic": "أبو عبيدة بن الجراح",
+    "href": "/sahaba/abu-ubaidah-ibn-al-jarrah"
+  },
+  {
+    "id": "said-ibn-zayd",
+    "type": "sahabi",
+    "name": "Sa'id ibn Zayd",
+    "arabic": "سعيد بن زيد",
+    "href": "/sahaba/said-ibn-zayd"
+  },
+  {
+    "id": "abu-huraira",
+    "type": "sahabi",
+    "name": "Abu Huraira",
+    "arabic": "أبو هريرة",
+    "href": "/sahaba/abu-huraira"
+  },
+  {
+    "id": "abdullah-ibn-abbas",
+    "type": "sahabi",
+    "name": "Abdullah ibn Abbas",
+    "arabic": "عبد الله بن عباس",
+    "href": "/sahaba/abdullah-ibn-abbas"
+  },
+  {
+    "id": "aisha-bint-abi-bakr",
+    "type": "sahabi",
+    "name": "Aisha bint Abi Bakr",
+    "arabic": "عائشة بنت أبي بكر",
+    "href": "/sahaba/aisha-bint-abi-bakr"
+  },
+  {
+    "id": "abdullah-ibn-umar",
+    "type": "sahabi",
+    "name": "Abdullah ibn Umar",
+    "arabic": "عبد الله بن عمر",
+    "href": "/sahaba/abdullah-ibn-umar"
+  },
+  {
+    "id": "anas-ibn-malik",
+    "type": "sahabi",
+    "name": "Anas ibn Malik",
+    "arabic": "أنس بن مالك",
+    "href": "/sahaba/anas-ibn-malik"
+  },
+  {
+    "id": "salman-al-farsi",
+    "type": "sahabi",
+    "name": "Salman al-Farsi",
+    "arabic": "سلمان الفارسي",
+    "href": "/sahaba/salman-al-farsi"
+  },
+  {
+    "id": "bilal-ibn-rabah",
+    "type": "sahabi",
+    "name": "Bilal ibn Rabah",
+    "arabic": "بلال بن رباح",
+    "href": "/sahaba/bilal-ibn-rabah"
+  },
+  {
+    "id": "khalid-ibn-al-walid",
+    "type": "sahabi",
+    "name": "Khalid ibn al-Walid",
+    "arabic": "خالد بن الوليد",
+    "href": "/sahaba/khalid-ibn-al-walid"
+  },
+  {
+    "id": "hamza-ibn-abdul-muttalib",
+    "type": "sahabi",
+    "name": "Hamza ibn Abdul-Muttalib",
+    "arabic": "حمزة بن عبد المطلب",
+    "href": "/sahaba/hamza-ibn-abdul-muttalib"
+  },
+  {
+    "id": "khadija-bint-khuwaylid",
+    "type": "sahabi",
+    "name": "Khadija bint Khuwaylid",
+    "arabic": "خديجة بنت خويلد",
+    "href": "/sahaba/khadija-bint-khuwaylid"
+  },
+  {
+    "id": "fatima-bint-muhammad",
+    "type": "sahabi",
+    "name": "Fatima bint Muhammad",
+    "arabic": "فاطمة بنت محمد",
+    "href": "/sahaba/fatima-bint-muhammad"
+  },
+  {
+    "id": "musab-ibn-umayr",
+    "type": "sahabi",
+    "name": "Mus'ab ibn Umayr",
+    "arabic": "مصعب بن عمير",
+    "href": "/sahaba/musab-ibn-umayr"
+  },
+  {
+    "id": "abdullah-ibn-masud",
+    "type": "sahabi",
+    "name": "Abdullah ibn Masud",
+    "arabic": "عبد الله بن مسعود",
+    "href": "/sahaba/abdullah-ibn-masud"
+  },
+  {
+    "id": "ubayy-ibn-kab",
+    "type": "sahabi",
+    "name": "Ubayy ibn Ka'b",
+    "arabic": "أبي بن كعب",
+    "href": "/sahaba/ubayy-ibn-kab"
+  },
+  {
+    "id": "zayd-ibn-thabit",
+    "type": "sahabi",
+    "name": "Zayd ibn Thabit",
+    "arabic": "زيد بن ثابت",
+    "href": "/sahaba/zayd-ibn-thabit"
+  },
+  {
+    "id": "ammar-ibn-yasir",
+    "type": "sahabi",
+    "name": "Ammar ibn Yasir",
+    "arabic": "عمار بن ياسر",
+    "href": "/sahaba/ammar-ibn-yasir"
+  },
+  {
+    "id": "sumayya",
+    "type": "sahabi",
+    "name": "Sumayya bint Khayyat",
+    "arabic": "سمية بنت خياط",
+    "href": "/sahaba/sumayya"
+  },
+  {
+    "id": "abu-dharr-al-ghifari",
+    "type": "sahabi",
+    "name": "Abu Dharr al-Ghifari",
+    "arabic": "أبو ذر الغفاري",
+    "href": "/sahaba/abu-dharr-al-ghifari"
+  },
+  {
+    "id": "muadh-ibn-jabal",
+    "type": "sahabi",
+    "name": "Muadh ibn Jabal",
+    "arabic": "معاذ بن جبل",
+    "href": "/sahaba/muadh-ibn-jabal"
+  },
+  {
+    "id": "abu-ayyub-al-ansari",
+    "type": "sahabi",
+    "name": "Abu Ayyub al-Ansari",
+    "arabic": "أبو أيوب الأنصاري",
+    "href": "/sahaba/abu-ayyub-al-ansari"
+  },
+  {
+    "id": "hudhayfah-ibn-al-yaman",
+    "type": "sahabi",
+    "name": "Hudhayfah ibn al-Yaman",
+    "arabic": "حذيفة بن اليمان",
+    "href": "/sahaba/hudhayfah-ibn-al-yaman"
+  },
+  {
+    "id": "jabir-ibn-abdullah",
+    "type": "sahabi",
+    "name": "Jabir ibn Abdullah",
+    "arabic": "جابر بن عبد الله",
+    "href": "/sahaba/jabir-ibn-abdullah"
+  },
+  {
+    "id": "hafsa-bint-umar",
+    "type": "sahabi",
+    "name": "Hafsa bint Umar",
+    "arabic": "حفصة بنت عمر",
+    "href": "/sahaba/hafsa-bint-umar"
+  },
+  {
+    "id": "umm-salama",
+    "type": "sahabi",
+    "name": "Hind bint Abi Umayya (Umm Salama)",
+    "arabic": "أم سلمة هند بنت أبي أمية",
+    "href": "/sahaba/umm-salama"
+  },
+  {
+    "id": "al-bara-ibn-malik",
+    "type": "sahabi",
+    "name": "Al-Bara' ibn Malik",
+    "arabic": "البراء بن مالك",
+    "href": "/sahaba/al-bara-ibn-malik"
+  },
+  {
+    "id": "abdullah-ibn-rawahah",
+    "type": "sahabi",
+    "name": "Abdullah ibn Rawahah",
+    "arabic": "عبد الله بن رواحة",
+    "href": "/sahaba/abdullah-ibn-rawahah"
+  },
+  {
+    "id": "miqdad-ibn-amr",
+    "type": "sahabi",
+    "name": "Miqdad ibn Amr (al-Aswad)",
+    "arabic": "المقداد بن عمرو",
+    "href": "/sahaba/miqdad-ibn-amr"
+  },
+  {
+    "id": "abu-talha-al-ansari",
+    "type": "sahabi",
+    "name": "Abu Talha al-Ansari",
+    "arabic": "أبو طلحة الأنصاري",
+    "href": "/sahaba/abu-talha-al-ansari"
+  },
+  {
+    "id": "abdullah-ibn-amr-ibn-al-as",
+    "type": "sahabi",
+    "name": "Abdullah ibn Amr ibn al-As",
+    "arabic": "عبد الله بن عمرو بن العاص",
+    "href": "/sahaba/abdullah-ibn-amr-ibn-al-as"
+  },
+  {
+    "id": "abu-musa-al-ashari",
+    "type": "sahabi",
+    "name": "Abu Musa al-Ash'ari",
+    "arabic": "أبو موسى الأشعري",
+    "href": "/sahaba/abu-musa-al-ashari"
+  },
+  {
+    "id": "safiyya-bint-huyayy",
+    "type": "sahabi",
+    "name": "Safiyya bint Huyayy",
+    "arabic": "صفية بنت حيي",
+    "href": "/sahaba/safiyya-bint-huyayy"
+  },
+  {
+    "id": "jafar-ibn-abi-talib",
+    "type": "sahabi",
+    "name": "Ja'far ibn Abi Talib",
+    "arabic": "جعفر بن أبي طالب",
+    "href": "/sahaba/jafar-ibn-abi-talib"
+  },
+  {
+    "id": "amr-ibn-al-as",
+    "type": "sahabi",
+    "name": "Amr ibn al-As",
+    "arabic": "عمرو بن العاص",
+    "href": "/sahaba/amr-ibn-al-as"
+  },
+  {
+    "id": "asma-bint-abi-bakr",
+    "type": "sahabi",
+    "name": "Asma bint Abi Bakr",
+    "arabic": "أسماء بنت أبي بكر",
+    "href": "/sahaba/asma-bint-abi-bakr"
+  },
+  {
+    "id": "muawiyah-ibn-abi-sufyan",
+    "type": "sahabi",
+    "name": "Muawiyah ibn Abi Sufyan",
+    "arabic": "معاوية بن أبي سفيان",
+    "href": "/sahaba/muawiyah-ibn-abi-sufyan"
+  },
+  {
+    "id": "abbad-ibn-bishr",
+    "type": "sahabi",
+    "name": "Abbad ibn Bishr",
+    "arabic": "عباد بن بشر",
+    "href": "/sahaba/abbad-ibn-bishr"
+  },
+  {
+    "id": "abdullah-ibn-salam",
+    "type": "sahabi",
+    "name": "Abdullah ibn Salam",
+    "arabic": "عبد الله بن سلام",
+    "href": "/sahaba/abdullah-ibn-salam"
+  },
+  {
+    "id": "abu-said-al-khudri",
+    "type": "sahabi",
+    "name": "Abu Sa'id al-Khudri",
+    "arabic": "أبو سعيد الخدري",
+    "href": "/sahaba/abu-said-al-khudri"
+  },
+  {
+    "id": "abu-darda",
+    "type": "sahabi",
+    "name": "Uwaymir ibn Zayd (Abu al-Darda)",
+    "arabic": "أبو الدرداء",
+    "href": "/sahaba/abu-darda"
+  },
+  {
+    "id": "umm-ayman",
+    "type": "sahabi",
+    "name": "Barakah (Umm Ayman)",
+    "arabic": "أم أيمن بركة",
+    "href": "/sahaba/umm-ayman"
+  },
+  {
+    "id": "usama-ibn-zayd",
+    "type": "sahabi",
+    "name": "Usama ibn Zayd",
+    "arabic": "أسامة بن زيد",
+    "href": "/sahaba/usama-ibn-zayd"
+  },
+  {
+    "id": "zayd-ibn-harithah",
+    "type": "sahabi",
+    "name": "Zayd ibn Harithah",
+    "arabic": "زيد بن حارثة",
+    "href": "/sahaba/zayd-ibn-harithah"
+  },
+  {
+    "id": "al-bara-ibn-azib",
+    "type": "sahabi",
+    "name": "Al-Bara' ibn Azib",
+    "arabic": "البراء بن عازب",
+    "href": "/sahaba/al-bara-ibn-azib"
+  },
+  {
+    "id": "sahl-ibn-saad",
+    "type": "sahabi",
+    "name": "Sahl ibn Sa'd",
+    "arabic": "سهل بن سعد",
+    "href": "/sahaba/sahl-ibn-saad"
+  },
+  {
+    "id": "abdullah-ibn-umm-maktum",
+    "type": "sahabi",
+    "name": "Abdullah ibn Umm Maktum",
+    "arabic": "عبد الله بن أم مكتوم",
+    "href": "/sahaba/abdullah-ibn-umm-maktum"
+  },
+  {
+    "id": "abbas-ibn-abdul-muttalib",
+    "type": "sahabi",
+    "name": "Abbas ibn Abdul-Muttalib",
+    "arabic": "العباس بن عبد المطلب",
+    "href": "/sahaba/abbas-ibn-abdul-muttalib"
+  },
+  {
+    "id": "abu-sufyan-ibn-harb",
+    "type": "sahabi",
+    "name": "Abu Sufyan ibn Harb",
+    "arabic": "أبو سفيان بن حرب",
+    "href": "/sahaba/abu-sufyan-ibn-harb"
+  },
+  {
+    "id": "khabbab-ibn-al-aratt",
+    "type": "sahabi",
+    "name": "Khabbab ibn al-Aratt",
+    "arabic": "خباب بن الأرت",
+    "href": "/sahaba/khabbab-ibn-al-aratt"
+  },
+  {
+    "id": "suhayb-ar-rumi",
+    "type": "sahabi",
+    "name": "Suhayb ar-Rumi",
+    "arabic": "صهيب الرومي",
+    "href": "/sahaba/suhayb-ar-rumi"
+  },
+  {
+    "id": "abu-hudhayfa-ibn-utba",
+    "type": "sahabi",
+    "name": "Abu Hudhayfa ibn Utba",
+    "arabic": "أبو حذيفة بن عتبة",
+    "href": "/sahaba/abu-hudhayfa-ibn-utba"
+  },
+  {
+    "id": "adiyy-ibn-hatim",
+    "type": "sahabi",
+    "name": "Adiyy ibn Hatim at-Ta'i",
+    "arabic": "عدي بن حاتم الطائي",
+    "href": "/sahaba/adiyy-ibn-hatim"
+  },
+  {
+    "id": "at-tufayl-ibn-amr",
+    "type": "sahabi",
+    "name": "At-Tufayl ibn Amr ad-Dawsi",
+    "arabic": "الطفيل بن عمرو الدوسي",
+    "href": "/sahaba/at-tufayl-ibn-amr"
+  },
+  {
+    "id": "umm-haram",
+    "type": "sahabi",
+    "name": "Umm Haram bint Milhan",
+    "arabic": "أم حرام بنت ملحان",
+    "href": "/sahaba/umm-haram"
+  },
+  {
+    "id": "bashir-ibn-sad",
+    "type": "sahabi",
+    "name": "Bashir ibn Sa'd",
+    "arabic": "بشير بن سعد",
+    "href": "/sahaba/bashir-ibn-sad"
+  },
+  {
+    "id": "sad-ibn-muadh",
+    "type": "sahabi",
+    "name": "Sa'd ibn Mu'adh",
+    "arabic": "سعد بن معاذ",
+    "href": "/sahaba/sad-ibn-muadh"
+  },
+  {
+    "id": "sad-ibn-ubada",
+    "type": "sahabi",
+    "name": "Sa'd ibn Ubadah",
+    "arabic": "سعد بن عبادة",
+    "href": "/sahaba/sad-ibn-ubada"
+  },
+  {
+    "id": "abdullah-ibn-jahsh",
+    "type": "sahabi",
+    "name": "Abdullah ibn Jahsh",
+    "arabic": "عبد الله بن جحش",
+    "href": "/sahaba/abdullah-ibn-jahsh"
+  },
+  {
+    "id": "uthman-ibn-mazun",
+    "type": "sahabi",
+    "name": "Uthman ibn Maz'un",
+    "arabic": "عثمان بن مظعون",
+    "href": "/sahaba/uthman-ibn-mazun"
+  },
+  {
+    "id": "arqam-ibn-abd-arqam",
+    "type": "sahabi",
+    "name": "Al-Arqam ibn Abi al-Arqam",
+    "arabic": "الأرقم بن أبي الأرقم",
+    "href": "/sahaba/arqam-ibn-abd-arqam"
+  },
+  {
+    "id": "shurahbil-ibn-hasana",
+    "type": "sahabi",
+    "name": "Shurahbil ibn Hasana",
+    "arabic": "شرحبيل بن حسنة",
+    "href": "/sahaba/shurahbil-ibn-hasana"
+  },
+  {
+    "id": "yazid-ibn-abi-sufyan",
+    "type": "sahabi",
+    "name": "Yazid ibn Abi Sufyan",
+    "arabic": "يزيد بن أبي سفيان",
+    "href": "/sahaba/yazid-ibn-abi-sufyan"
+  },
+  {
+    "id": "nuayman-ibn-amr",
+    "type": "sahabi",
+    "name": "An-Nu'ayman ibn Amr",
+    "arabic": "النعيمان بن عمرو",
+    "href": "/sahaba/nuayman-ibn-amr"
+  },
+  {
+    "id": "imran-ibn-husayn",
+    "type": "sahabi",
+    "name": "Imran ibn Husayn",
+    "arabic": "عمران بن حصين",
+    "href": "/sahaba/imran-ibn-husayn"
+  },
+  {
+    "id": "samura-ibn-jundub",
+    "type": "sahabi",
+    "name": "Samura ibn Jundub",
+    "arabic": "سمرة بن جندب",
+    "href": "/sahaba/samura-ibn-jundub"
+  },
+  {
+    "id": "abu-lubaba-ibn-abd-mundhir",
+    "type": "sahabi",
+    "name": "Abu Lubaba ibn Abd al-Mundhir",
+    "arabic": "أبو لبابة بن عبد المنذر",
+    "href": "/sahaba/abu-lubaba-ibn-abd-mundhir"
+  },
+  {
+    "id": "ruwayfi-ibn-thabit",
+    "type": "sahabi",
+    "name": "Ruwayfi' ibn Thabit",
+    "arabic": "رفيع بن ثابت",
+    "href": "/sahaba/ruwayfi-ibn-thabit"
+  },
+  {
+    "id": "fadl-ibn-abbas",
+    "type": "sahabi",
+    "name": "Fadl ibn Abbas",
+    "arabic": "الفضل بن العباس",
+    "href": "/sahaba/fadl-ibn-abbas"
+  },
+  {
+    "id": "kaab-ibn-zuhayr",
+    "type": "sahabi",
+    "name": "Ka'b ibn Zuhayr",
+    "arabic": "كعب بن زهير",
+    "href": "/sahaba/kaab-ibn-zuhayr"
+  },
+  {
+    "id": "hassan-ibn-thabit",
+    "type": "sahabi",
+    "name": "Hassan ibn Thabit",
+    "arabic": "حسان بن ثابت",
+    "href": "/sahaba/hassan-ibn-thabit"
+  },
+  {
+    "id": "abdullah-ibn-zubayr",
+    "type": "sahabi",
+    "name": "Abdullah ibn al-Zubayr",
+    "arabic": "عبد الله بن الزبير",
+    "href": "/sahaba/abdullah-ibn-zubayr"
+  },
+  {
+    "id": "al-ala-al-hadhrami",
+    "type": "sahabi",
+    "name": "Al-Ala ibn al-Hadhrami",
+    "arabic": "العلاء بن الحضرمي",
+    "href": "/sahaba/al-ala-al-hadhrami"
+  },
+  {
+    "id": "abu-quhafa",
+    "type": "sahabi",
+    "name": "Abu Quhafa (Uthman ibn Amir)",
+    "arabic": "أبو قحافة",
+    "href": "/sahaba/abu-quhafa"
+  },
+  {
+    "id": "zayd-ibn-ammr",
+    "type": "sahabi",
+    "name": "Zayd ibn Amr ibn Nufayl",
+    "arabic": "زيد بن عمرو بن نفيل",
+    "href": "/sahaba/zayd-ibn-ammr"
+  },
+  {
+    "id": "umm-kulthum-bint-abi-bakr",
+    "type": "sahabi",
+    "name": "Umm Kulthum bint Abi Bakr",
+    "arabic": "أم كلثوم بنت أبي بكر",
+    "href": "/sahaba/umm-kulthum-bint-abi-bakr"
+  },
+  {
+    "id": "abu-jandal-ibn-suhayl",
+    "type": "sahabi",
+    "name": "Abu Jandal ibn Suhayl",
+    "arabic": "أبو جندل بن سهيل",
+    "href": "/sahaba/abu-jandal-ibn-suhayl"
+  },
+  {
+    "id": "amir-ibn-fuhayra",
+    "type": "sahabi",
+    "name": "Amir ibn Fuhayra",
+    "arabic": "عامر بن فهيرة",
+    "href": "/sahaba/amir-ibn-fuhayra"
+  },
+  {
+    "id": "abu-dujana",
+    "type": "sahabi",
+    "name": "Abu Dujana Simak ibn Kharasha",
+    "arabic": "أبو دجانة سماك بن خرشة",
+    "href": "/sahaba/abu-dujana"
+  },
+  {
+    "id": "salim-mawla-abu-hudhayfa",
+    "type": "sahabi",
+    "name": "Salim (freed slave of Abu Hudhayfa)",
+    "arabic": "سالم مولى أبي حذيفة",
+    "href": "/sahaba/salim-mawla-abu-hudhayfa"
+  },
+  {
+    "id": "abban-ibn-uthman",
+    "type": "sahabi",
+    "name": "Abban ibn Uthman",
+    "arabic": "أبان بن عثمان",
+    "href": "/sahaba/abban-ibn-uthman"
+  },
+  {
+    "id": "asid-ibn-hudhayr",
+    "type": "sahabi",
+    "name": "Asid ibn Hudhayr",
+    "arabic": "أسيد بن حضير",
+    "href": "/sahaba/asid-ibn-hudhayr"
+  },
+  {
+    "id": "nuaym-ibn-masud",
+    "type": "sahabi",
+    "name": "Nuaym ibn Masud",
+    "arabic": "نعيم بن مسعود",
+    "href": "/sahaba/nuaym-ibn-masud"
+  },
+  {
+    "id": "safwan-ibn-umayya",
+    "type": "sahabi",
+    "name": "Safwan ibn Umayya",
+    "arabic": "صفوان بن أمية",
+    "href": "/sahaba/safwan-ibn-umayya"
+  },
+  {
+    "id": "wathila-ibn-al-asqa",
+    "type": "sahabi",
+    "name": "Wathila ibn al-Asqa",
+    "arabic": "واثلة بن الأسقع",
+    "href": "/sahaba/wathila-ibn-al-asqa"
+  },
+  {
+    "id": "abu-tufayl-amir-ibn-wathila",
+    "type": "sahabi",
+    "name": "Abu al-Tufayl Amir ibn Wathila",
+    "arabic": "أبو الطفيل عامر بن واثلة",
+    "href": "/sahaba/abu-tufayl-amir-ibn-wathila"
+  },
+  {
+    "id": "umm-habiba",
+    "type": "sahabi",
+    "name": "Ramla bint Abi Sufyan (Umm Habiba)",
+    "arabic": "أم حبيبة رملة بنت أبي سفيان",
+    "href": "/sahaba/umm-habiba"
+  },
+  {
+    "id": "zaynab-bint-jahsh",
+    "type": "sahabi",
+    "name": "Zaynab bint Jahsh",
+    "arabic": "زينب بنت جحش",
+    "href": "/sahaba/zaynab-bint-jahsh"
+  },
+  {
+    "id": "juwayriyya-bint-al-harith",
+    "type": "sahabi",
+    "name": "Juwayriyya bint al-Harith",
+    "arabic": "جويرية بنت الحارث",
+    "href": "/sahaba/juwayriyya-bint-al-harith"
+  },
+  {
+    "id": "maymuna-bint-al-harith",
+    "type": "sahabi",
+    "name": "Maymuna bint al-Harith",
+    "arabic": "ميمونة بنت الحارث",
+    "href": "/sahaba/maymuna-bint-al-harith"
+  },
+  {
+    "id": "abdullah-ibn-abi-awfa",
+    "type": "sahabi",
+    "name": "Abdullah ibn Abi Awfa",
+    "arabic": "عبد الله بن أبي أوفى",
+    "href": "/sahaba/abdullah-ibn-abi-awfa"
+  },
+  {
+    "id": "battle-badr",
+    "type": "battle",
+    "name": "Badr"
+  },
+  {
+    "id": "battle-uhud",
+    "type": "battle",
+    "name": "Uhud"
+  },
+  {
+    "id": "battle-khandaq",
+    "type": "battle",
+    "name": "Khandaq"
+  },
+  {
+    "id": "battle-hunayn",
+    "type": "battle",
+    "name": "Hunayn"
+  },
+  {
+    "id": "battle-conquest-of-mecca",
+    "type": "battle",
+    "name": "Conquest of Mecca"
+  },
+  {
+    "id": "ruqayyah-bint-muhammad",
+    "type": "sahabi",
+    "name": "Ruqayyah bint Muhammad"
+  },
+  {
+    "id": "umm-kulthum-bint-muhammad",
+    "type": "sahabi",
+    "name": "Umm Kulthum bint Muhammad"
+  },
+  {
+    "id": "battle-battle-of-the-camel",
+    "type": "battle",
+    "name": "Battle of the Camel"
+  },
+  {
+    "id": "battle-battle-of-siffin",
+    "type": "battle",
+    "name": "Battle of Siffin"
+  },
+  {
+    "id": "safiyya-bint-abdul-muttalib",
+    "type": "sahabi",
+    "name": "Safiyya bint Abdul-Muttalib"
+  },
+  {
+    "id": "battle-qadisiyyah",
+    "type": "battle",
+    "name": "Qadisiyyah"
+  },
+  {
+    "id": "battle-conquest-of-syria",
+    "type": "battle",
+    "name": "Conquest of Syria"
+  },
+  {
+    "id": "fatima-bint-al-khattab",
+    "type": "sahabi",
+    "name": "Fatima bint al-Khattab"
+  },
+  {
+    "id": "battle-khaybar",
+    "type": "battle",
+    "name": "Khaybar"
+  },
+  {
+    "id": "battle-mutah",
+    "type": "battle",
+    "name": "Mu'tah"
+  },
+  {
+    "id": "battle-tabuk",
+    "type": "battle",
+    "name": "Tabuk"
+  },
+  {
+    "id": "abd-al-rahman-ibn-sakhr",
+    "type": "sahabi",
+    "name": "Abd al-Rahman ibn Sakhr"
+  },
+  {
+    "id": "battle-conquest-of-persia",
+    "type": "battle",
+    "name": "Conquest of Persia"
+  },
+  {
+    "id": "umm-sulaym",
+    "type": "sahabi",
+    "name": "Umm Sulaym"
+  },
+  {
+    "id": "battle-ridda-wars",
+    "type": "battle",
+    "name": "Ridda wars"
+  },
+  {
+    "id": "battle-siffin",
+    "type": "battle",
+    "name": "Siffin"
+  },
+  {
+    "id": "yasir",
+    "type": "sahabi",
+    "name": "Yasir"
+  },
+  {
+    "id": "battle-siege-of-constantinople",
+    "type": "battle",
+    "name": "Siege of Constantinople"
+  },
+  {
+    "id": "battle-yamama",
+    "type": "battle",
+    "name": "Yamama"
+  },
+  {
+    "id": "battle-conquest-of-egypt",
+    "type": "battle",
+    "name": "Conquest of Egypt"
+  },
+  {
+    "id": "aisha",
+    "type": "sahabi",
+    "name": "Aisha"
+  },
+  {
+    "id": "battle-expedition-to-syria",
+    "type": "battle",
+    "name": "Expedition to Syria"
+  },
+  {
+    "id": "battle-cyprus-campaign",
+    "type": "battle",
+    "name": "Cyprus campaign"
+  },
+  {
+    "id": "battle-yarmouk",
+    "type": "battle",
+    "name": "Yarmouk"
+  },
+  {
+    "id": "battle-conquest-of-north-africa",
+    "type": "battle",
+    "name": "Conquest of North Africa"
+  },
+  {
+    "id": "battle-siege-of-mecca",
+    "type": "battle",
+    "name": "Siege of Mecca"
+  },
+  {
+    "id": "battle-conquest-of-bahrain",
+    "type": "battle",
+    "name": "Conquest of Bahrain"
+  },
+  {
+    "id": "suhayl-ibn-amr",
+    "type": "sahabi",
+    "name": "Suhayl ibn Amr"
+  },
+  {
+    "id": "battle-bir-mauna",
+    "type": "battle",
+    "name": "Bi'r Ma'una"
+  },
+  {
+    "id": "makkah",
+    "type": "location",
+    "name": "Makkah",
+    "arabic": "مكة"
+  },
+  {
+    "id": "madinah",
+    "type": "location",
+    "name": "Madinah",
+    "arabic": "المدينة"
+  },
+  {
+    "id": "kufa",
+    "type": "location",
+    "name": "Kufa",
+    "arabic": "الكوفة"
+  },
+  {
+    "id": "najaf",
+    "type": "location",
+    "name": "Najaf",
+    "arabic": "النجف"
+  },
+  {
+    "id": "ali-al-akbar-ibn-husayn",
+    "type": "ahl_al_bayt",
+    "name": "Ali al-Akbar ibn Husayn",
+    "arabic": "علي الأكبر بن الحسين"
+  },
+  {
+    "id": "ali-al-asghar-ibn-husayn",
+    "type": "ahl_al_bayt",
+    "name": "Ali al-Asghar (Abdullah) ibn Husayn",
+    "arabic": "علي الأصغر بن الحسين"
+  },
+  {
+    "id": "abdullah-ibn-ali-martyr-karbala",
+    "type": "ahl_al_bayt",
+    "name": "Abdullah ibn Ali (martyr at Karbala)",
+    "arabic": "عبد الله بن علي"
+  },
+  {
+    "id": "jaafar-ibn-ali-martyr-karbala",
+    "type": "ahl_al_bayt",
+    "name": "Ja'far ibn Ali (martyr at Karbala)",
+    "arabic": "جعفر بن علي"
+  },
+  {
+    "id": "uthman-ibn-ali-martyr-karbala",
+    "type": "ahl_al_bayt",
+    "name": "Uthman ibn Ali (martyr at Karbala)",
+    "arabic": "عثمان بن علي"
+  },
+  {
+    "id": "muhammad-ibn-ali-martyr-karbala",
+    "type": "ahl_al_bayt",
+    "name": "Muhammad ibn Ali (martyr at Karbala)",
+    "arabic": "محمد بن علي"
+  },
+  {
+    "id": "qasim-ibn-hasan-ibn-ali",
+    "type": "ahl_al_bayt",
+    "name": "Qasim ibn Hasan ibn Ali",
+    "arabic": "القاسم بن الحسن بن علي"
+  },
+  {
+    "id": "aun-ibn-abdullah-ibn-jafar-karbala",
+    "type": "ahl_al_bayt",
+    "name": "Awn ibn Abdullah ibn Ja'far (martyr at Karbala)",
+    "arabic": "عون بن عبد الله بن جعفر"
+  },
+  {
+    "id": "muhammad-ibn-abdullah-ibn-jafar-karbala",
+    "type": "ahl_al_bayt",
+    "name": "Muhammad ibn Abdullah ibn Ja'far (martyr at Karbala)",
+    "arabic": "محمد بن عبد الله بن جعفر"
+  },
+  {
+    "id": "habib-ibn-muzahir-al-asadi",
+    "type": "sahabi",
+    "name": "Habib ibn Muzahir al-Asadi",
+    "arabic": "حبيب بن مظاهر الأسدي"
+  },
+  {
+    "id": "hurr-ibn-yazid-al-riyahi",
+    "type": "sahabi",
+    "name": "Hurr ibn Yazid al-Riyahi",
+    "arabic": "حر بن يزيد الرياحي"
+  },
+  {
+    "id": "muslim-ibn-ausajah-al-asadi",
+    "type": "sahabi",
+    "name": "Muslim ibn Awsajah al-Asadi",
+    "arabic": "مسلم بن عوسجة الأسدي"
+  },
+  {
+    "id": "zuhair-ibn-al-qayn-al-bajali",
+    "type": "sahabi",
+    "name": "Zuhayr ibn al-Qayn al-Bajali",
+    "arabic": "زهير بن القين البجلي"
+  },
+  {
+    "id": "saeed-ibn-abdullah-al-hanafi-karbala",
+    "type": "sahabi",
+    "name": "Sa'id ibn Abdullah al-Hanafi (martyr at Karbala)",
+    "arabic": "سعيد بن عبد الله الحنفي"
+  },
+  {
+    "id": "battle-karbala",
+    "type": "battle",
+    "name": "Battle of Karbala",
+    "arabic": "كربلاء"
+  },
+  {
+    "id": "location-cave-hira",
+    "type": "location",
+    "name": "Cave Hira",
+    "arabic": "غار حراء"
+  },
+  {
+    "id": "treaty-hudaybiyyah",
+    "type": "location",
+    "name": "Treaty of Hudaybiyyah",
+    "arabic": "صلح الحديبية"
+  }
+]

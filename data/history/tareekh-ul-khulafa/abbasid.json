@@ -1,0 +1,86 @@
+{
+  "id": "abbasid",
+  "title": {
+    "urdu": "دور عباسی",
+    "english": "The Abbasid period"
+  },
+  "summary": {
+    "urdu": "بغداد و دیگر مراکز میں علم، فن، اور طویل غلبٴٕ سیاسی؛ ہارون الرشید اور المامون کے زمانے سے لے کر زوال و تجزی ریاست تک۔",
+    "english": "Baghdad-centred learning and politics across centuries—from Harun al-Rashid and al-Ma'mun's heyday toward fragmentation and regional powers."
+  },
+  "keywords": ["Abbasid", "Baghdad", "Harun al-Rashid", "al-Ma'mun", "translation movement", "decline"],
+  "era": "abbasid",
+  "caliphName": {
+    "urdu": "سلسلہٴ عباسی",
+    "english": "Abbasid caliphate / dynasty"
+  },
+  "timeline": [
+    {
+      "year": "762 CE",
+      "urdu": "بغداد کی تعمیر (روایت ِعامٴٕتقریبی)۔",
+      "english": "Founding of Baghdad (approximate standard dating)."
+    },
+    {
+      "year": "1258 CE",
+      "urdu": "منگول حملہ — بغداد پر ضرب (عام تاریخی بیان)۔",
+      "english": "Mongol sack of Baghdad (widely cited milestone)."
+    }
+  ],
+  "sections": [
+    {
+      "id": "ab2-h0",
+      "type": "heading",
+      "urdu": "تعارف",
+      "english": "Overview"
+    },
+    {
+      "id": "ab2-p0",
+      "type": "paragraph",
+      "urdu": "بغداد اور دیگر مراکز عباسی دور میں علم، فن، اور سیاست کے لیے مشہور ہیں۔ یہ خلاصہ تاریخی مطالعے کے لیے ہے۔",
+      "english": "Baghdad and other centres became famous for learning, art, and politics in the Abbasid age. This summary is for historical orientation."
+    },
+    {
+      "id": "ab2-sh1",
+      "type": "subheading",
+      "urdu": "ہارون الرشید",
+      "english": "Harun al-Rashid"
+    },
+    {
+      "id": "ab2-p1",
+      "type": "paragraph",
+      "urdu": "ہارون الرشید کا عہد (تقریباً 786 تا 809 عیسوی) دربار کی روایتوں میں مرکزی ہے۔ ماہر مآخذ سے افسانہ اور حقیقت جدا کریں۔",
+      "english": "Harun's reign (c. 786–809 CE) stands out in court narratives. Separate literary tales from evidence using critical histories."
+    },
+    {
+      "id": "ab2-h1",
+      "type": "heading",
+      "urdu": "المامون اور علم",
+      "english": "Al-Mamun and scholarship"
+    },
+    {
+      "id": "ab2-p2",
+      "type": "paragraph",
+      "urdu": "تراجم اور علوم طبیعی و فلکیات کے سلسلے میں عہد مامون کے بیانات موسوم ہیں۔ تفصیل کے لیے درسی کتابیں دیکھیں۔",
+      "english": "Translation and the sciences link tightly to al-Ma'mun's era in standard surveys; follow university texts for accuracy."
+    },
+    {
+      "id": "ab2-h2",
+      "type": "heading",
+      "urdu": "زوال اور تجزی ریاست",
+      "english": "Decline and fragmentation"
+    },
+    {
+      "id": "ab2-p3",
+      "type": "paragraph",
+      "urdu": "دیر میں علاقائی طاقتیں اور فوجی رہنما خلافت کے عملی معنی کو بدلتے رہے۔ علاقائی تاریخیں ضروری ہیں۔",
+      "english": "Over time regional powers and armies reshaped what caliphal authority meant in practice; regional histories matter."
+    },
+    {
+      "id": "ab2-q1",
+      "type": "quote",
+      "urdu": "ثقافتی ورثہ اور سیاست الگ الگ محور ہیں؛ دونوں ایک ساتھ نہ ملائیں۔",
+      "english": "Cultural legacy and political rule are related themes but not identical hold them apart when you read."
+    }
+  ]
+}
+

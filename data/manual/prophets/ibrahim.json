@@ -1,0 +1,15 @@
+{
+  "id": "ibrahim",
+  "summary": "Ibrahim (إبراهيم) is the Friend of Allah (Khalilullah). He rejected idol worship, was thrown into fire and saved, built the Kaaba with Isma'il, and was tested with the sacrifice of his son.",
+  "key_events": [
+    {"id":"ibrahim-idols","title":"Rejection of idol worship","description":"Ibrahim destroyed the idols of his people and called them to Tawhid.","type":"calling","location":"Iraq","relatedEntities":["Nimrod"],"quranRef":{"surah":21,"ayah":51}},
+    {"id":"ibrahim-fire","title":"Thrown into fire","description":"Ibrahim was thrown into fire by his people. Allah made the fire cool and safe for him.","type":"miracle","location":"Iraq","quranRef":{"surah":21,"ayah":69}},
+    {"id":"ibrahim-kaaba","title":"Building the Kaaba","description":"Ibrahim and Isma'il built the Kaaba in Makkah.","type":"revelation","location":"Makkah","relatedEntities":["ismail"],"quranRef":{"surah":2,"ayah":127}},
+    {"id":"ibrahim-sacrifice","title":"Sacrifice of Isma'il","description":"Allah tested Ibrahim with the command to sacrifice his son. A ram was provided instead.","type":"trial","location":"Makkah","relatedEntities":["ismail"],"quranRef":{"surah":37,"ayah":102}}
+  ],
+  "miracles": ["Fire did not burn him","Birds brought to life","Guests (angels) announced birth of Ishaq"],
+  "qawm": "People of Nimrod",
+  "locations": ["Iraq","Palestine","Makkah"],
+  "timeline": {"era": "After Nuh", "approximate": "~2000 BCE"},
+  "sources": {"quran": true, "hadith": "sahih", "tafsir": ["Tafsir Ibn Kathir"]}
+}

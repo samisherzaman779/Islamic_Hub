@@ -1,0 +1,199 @@
+{
+  "version": 1,
+  "bookId": "tareekh-ul-khulafa",
+  "title": "Tareekh al-Khulafa",
+  "titleUrdu": "تاریخ الخلفاء",
+  "sourceNote": "Narrative history for study; not revelation or hadith. Content is presented in a book-like order from the in-app compendium.",
+  "sourceNoteUrdu": "یہ مواد نثری تاریخی مطالعے کے لیے ہے؛ قرآن کی وحی یا حدیثِ متن نہیں۔ اندرونی کمپنڈیئم کے مطابق کِتابی ترتیب میں پیش کیا گیا ہے۔ حساس باتیں علمی مآخذ سے ملائی جائیں۔",
+  "nodes": [
+    {
+      "id": "intro",
+      "parentId": null,
+      "order": 0,
+      "title": "Welcome",
+      "titleUrdu": "آغاز",
+      "kind": "front_matter",
+      "segment": "front",
+      "isReadable": true,
+      "staticEn": "This reader presents topics from the *Tareekh al-Khulafa* study module in linear order, like turning pages. Use the table of contents or Next to move through sections. The material is historical narrative, not hadith: it is not assigned a hadith grade.",
+      "staticUrdu": "یہ ریڈر *تاریخ الخلفاء* کے مطالعے کے موضوعات کو تسلسل سے دکھاتا ہے۔ فہرست یا اگلا/پچھلا استعمال کریں۔ مواد تاریخی بیان ہے، حدیثِ نبویؐ نہیں: اسے حدیث کے درجے سے پیمائش نہ کریں۔",
+      "archivePageUrl": "https://archive.org/details/TareekhUlKhulafa/mode/2up"
+    },
+    {
+      "id": "part-rashidun",
+      "parentId": null,
+      "order": 1,
+      "title": "Rashidun",
+      "titleUrdu": "خلفائے راشدین",
+      "kind": "part",
+      "segment": "group",
+      "isReadable": false
+    },
+    {
+      "id": "chapter-abu-bakr",
+      "parentId": "part-rashidun",
+      "order": 0,
+      "title": "Abu Bakr al-Siddiq",
+      "titleUrdu": "حضرت ابو بکر صدیق",
+      "kind": "chapter",
+      "segment": "group",
+      "isReadable": false
+    },
+    {
+      "id": "abu-bakr--summary",
+      "parentId": "chapter-abu-bakr",
+      "order": 0,
+      "title": "Summary",
+      "titleUrdu": "خلاصہ",
+      "kind": "section",
+      "sourceEntryId": "abu-bakr",
+      "segment": "summary",
+      "isReadable": true
+    },
+    {
+      "id": "abu-bakr--timeline",
+      "parentId": "chapter-abu-bakr",
+      "order": 1,
+      "title": "Timeline",
+      "titleUrdu": "سلسلۂ اوقات",
+      "kind": "section",
+      "sourceEntryId": "abu-bakr",
+      "segment": "timeline",
+      "isReadable": true
+    },
+    {
+      "id": "abu-bakr--governance",
+      "parentId": "chapter-abu-bakr",
+      "order": 2,
+      "title": "Governance",
+      "titleUrdu": "سیاست",
+      "kind": "section",
+      "sourceEntryId": "abu-bakr",
+      "segment": "section",
+      "sectionIndex": 0,
+      "isReadable": true
+    },
+    {
+      "id": "abu-bakr--character",
+      "parentId": "chapter-abu-bakr",
+      "order": 3,
+      "title": "Character",
+      "titleUrdu": "سیرت",
+      "kind": "section",
+      "sourceEntryId": "abu-bakr",
+      "segment": "section",
+      "sectionIndex": 1,
+      "isReadable": true
+    },
+    {
+      "id": "chapter-umar-ibn-khattab",
+      "parentId": "part-rashidun",
+      "order": 1,
+      "title": "Umar ibn al-Khattab",
+      "titleUrdu": "حضرت عمرؓ",
+      "kind": "chapter",
+      "segment": "group",
+      "isReadable": false
+    },
+    {
+      "id": "umar-ibn-khattab--summary",
+      "parentId": "chapter-umar-ibn-khattab",
+      "order": 0,
+      "title": "Summary",
+      "titleUrdu": "خلاصہ",
+      "kind": "section",
+      "sourceEntryId": "umar-ibn-khattab",
+      "segment": "summary",
+      "isReadable": true
+    },
+    {
+      "id": "umar-ibn-khattab--timeline",
+      "parentId": "chapter-umar-ibn-khattab",
+      "order": 1,
+      "title": "Timeline",
+      "titleUrdu": "سلسلۂ اوقات",
+      "kind": "section",
+      "sourceEntryId": "umar-ibn-khattab",
+      "segment": "timeline",
+      "isReadable": true
+    },
+    {
+      "id": "umar-ibn-khattab--governance",
+      "parentId": "chapter-umar-ibn-khattab",
+      "order": 2,
+      "title": "Governance",
+      "titleUrdu": "سیاست",
+      "kind": "section",
+      "sourceEntryId": "umar-ibn-khattab",
+      "segment": "section",
+      "sectionIndex": 0,
+      "isReadable": true
+    },
+    {
+      "id": "umar-ibn-khattab--teachings",
+      "parentId": "chapter-umar-ibn-khattab",
+      "order": 3,
+      "title": "Teachings",
+      "titleUrdu": "تعلیمات",
+      "kind": "section",
+      "sourceEntryId": "umar-ibn-khattab",
+      "segment": "section",
+      "sectionIndex": 1,
+      "isReadable": true
+    },
+    {
+      "id": "part-abbasid",
+      "parentId": null,
+      "order": 2,
+      "title": "Abbasid",
+      "titleUrdu": "عباسی",
+      "kind": "part",
+      "segment": "group",
+      "isReadable": false
+    },
+    {
+      "id": "chapter-harun-al-rashid",
+      "parentId": "part-abbasid",
+      "order": 0,
+      "title": "Harun al-Rashid",
+      "titleUrdu": "ہارون الرشید",
+      "kind": "chapter",
+      "segment": "group",
+      "isReadable": false
+    },
+    {
+      "id": "harun-al-rashid--summary",
+      "parentId": "chapter-harun-al-rashid",
+      "order": 0,
+      "title": "Summary",
+      "titleUrdu": "خلاصہ",
+      "kind": "section",
+      "sourceEntryId": "harun-al-rashid",
+      "segment": "summary",
+      "isReadable": true
+    },
+    {
+      "id": "harun-al-rashid--timeline",
+      "parentId": "chapter-harun-al-rashid",
+      "order": 1,
+      "title": "Timeline",
+      "titleUrdu": "سلسلۂ اوقات",
+      "kind": "section",
+      "sourceEntryId": "harun-al-rashid",
+      "segment": "timeline",
+      "isReadable": true
+    },
+    {
+      "id": "harun-al-rashid--court-and-administration",
+      "parentId": "chapter-harun-al-rashid",
+      "order": 2,
+      "title": "Court and administration",
+      "titleUrdu": "دربار اور انتظام",
+      "kind": "section",
+      "sourceEntryId": "harun-al-rashid",
+      "segment": "section",
+      "sectionIndex": 0,
+      "isReadable": true
+    }
+  ]
+}

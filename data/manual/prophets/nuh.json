@@ -1,0 +1,38 @@
+{
+  "id": "nuh",
+  "summary": "Nuh (نوح), known as Noah, preached to his people for 950 years. When they rejected him, Allah commanded him to build the Ark. He and the believers were saved from the flood.",
+  "key_events": [
+    {
+      "id": "nuh-calling",
+      "title": "Calling his people",
+      "description": "Nuh called his people to worship Allah alone for many years.",
+      "type": "calling",
+      "location": "Mesopotamia",
+      "quranRef": { "surah": 11, "ayah": 25 }
+    },
+    {
+      "id": "nuh-ark",
+      "title": "Building the Ark",
+      "description": "Allah commanded Nuh to build an Ark. He built it with the believers.",
+      "type": "miracle",
+      "location": "Mesopotamia",
+      "quranRef": { "surah": 11, "ayah": 37 }
+    },
+    {
+      "id": "nuh-flood",
+      "title": "The Flood",
+      "description": "The flood came and destroyed the disbelievers. Nuh and believers were saved.",
+      "type": "trial",
+      "location": "Mesopotamia",
+      "quranRef": { "surah": 11, "ayah": 42 }
+    }
+  ],
+  "miracles": [
+    "The Ark",
+    "Survival through the flood"
+  ],
+  "qawm": "People of Nuh",
+  "locations": ["Mesopotamia"],
+  "timeline": { "era": "After Idris", "approximate": "~3000 BCE (scholarly estimate)" },
+  "sources": { "quran": true, "hadith": "sahih", "tafsir": ["Tafsir Ibn Kathir"] }
+}

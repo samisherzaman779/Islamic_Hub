@@ -1,0 +1,440 @@
+{
+  "fiqh": "hanafi",
+  "source": "Sahih al-Bukhari, Sahih Muslim, Abu Dawud; Hanafi fiqh",
+  "shared": {
+    "takbir": {
+      "arabic": "الله أكبر",
+      "urdu": "اللہ اکبر",
+      "english": "Allah is the Greatest",
+      "transliteration": "Allahu Akbar"
+    },
+    "thana": {
+      "arabic": "سُبْحَانَكَ اللَّهُمَّ وَبِحَمْدِكَ وَتَبَارَكَ اسْمُكَ وَتَعَالَى جَدُّكَ وَلاَ إِلَهَ غَيْرُكَ",
+      "urdu": "پاک ہے تو اے اللہ اور تیری تعریف، تیرا نام بابرکت ہے اور تیری شان بلند ہے، اور تیرے سوا کوئی معبود نہیں۔",
+      "english": "Glory be to You, O Allah, and praise be to You. Blessed is Your name and exalted is Your majesty. There is no god but You.",
+      "transliteration": "Subhanaka Allahumma wa bihamdika wa tabarakasmuka wa ta'ala jadduka wa la ilaha ghayruka"
+    },
+    "taawwuz": {
+      "arabic": "أَعُوذُ بِاللهِ مِنَ الشَّيْطَانِ الرَّجِيمِ",
+      "urdu": "میں شیطان مردود سے اللہ کی پناہ مانگتا ہوں۔",
+      "english": "I seek refuge in Allah from the accursed Satan.",
+      "transliteration": "A'udhu billahi minash shaytanir rajim"
+    },
+    "bismillah": {
+      "arabic": "بِسْمِ اللهِ الرَّحْمَنِ الرَّحِيمِ",
+      "urdu": "اللہ کے نام سے جو بڑا مہربان نہایت رحم والا ہے۔",
+      "english": "In the name of Allah, the Most Gracious, the Most Merciful.",
+      "transliteration": "Bismillahir Rahmanir Rahim"
+    },
+    "fatiha": {
+      "arabic": "الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ * مَالِكِ يَوْمِ الدِّينِ * إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ * اهْدِنَا الصِّرَاطَ الْمُسْتَقِيمَ * صِرَاطَ الَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ الْمَغْضُوبِ عَلَيْهِمْ وَلَا الضَّالِّينَ",
+      "urdu": "سب تعریفیں اللہ کے لیے ہیں جو تمام جہانوں کا رب ہے۔ روز جزا کا مالک۔ ہم تیری ہی عبادت کرتے ہیں اور تجھ سے ہی مدد مانگتے ہیں۔ ہمیں سیدھا راستہ دکھا۔ ان لوگوں کا راستہ جن پر تو نے انعام کیا، نہ ان کا جن پر غضب ہوا، نہ گمراہوں کا۔",
+      "english": "All praise is due to Allah, Lord of all the worlds. Master of the Day of Judgment. You alone we worship, and You alone we ask for help. Guide us to the straight path. The path of those upon whom You have bestowed favor, not of those who have earned anger or of those who went astray.",
+      "transliteration": "Alhamdu lillahi rabbil 'alamin * Maliki yawmid din * Iyyaka na'budu wa iyyaka nasta'in * Ihdinas siratal mustaqim * Siratal lazina an'amta 'alayhim ghayril maghdubi 'alayhim wa lad dallin"
+    },
+    "surah_ikhlas": {
+      "arabic": "قُلْ هُوَ اللَّهُ أَحَدٌ * اللَّهُ الصَّمَدُ * لَمْ يَلِدْ وَلَمْ يُولَدْ * وَلَمْ يَكُنْ لَهُ كُفُوًا أَحَدٌ",
+      "urdu": "کہو وہ اللہ ایک ہے، اللہ بے نیاز ہے، نہ اس نے کوئی پیدا کیا نہ وہ پیدا ہوا، اور نہ اس کا کوئی ہمسر ہے۔",
+      "english": "Say: He is Allah, the One. Allah, the Eternal. He begets not nor was He begotten. And there is none comparable to Him.",
+      "transliteration": "Qul huwa Allahu ahad * Allahus samad * Lam yalid wa lam yulad * Wa lam yakun lahu kufuwan ahad"
+    },
+    "ameen": {
+      "arabic": "آمين",
+      "urdu": "آمین",
+      "english": "Ameen",
+      "transliteration": "Ameen"
+    },
+    "ruku_tasbih": {
+      "arabic": "سُبْحَانَ رَبِّيَ الْعَظِيمِ",
+      "urdu": "میرا رب بڑا ہے، پاک ہے۔",
+      "english": "Glory to my Lord, the Most Great.",
+      "transliteration": "Subhana Rabbiyal Adheem"
+    },
+    "itidal_sami": {
+      "arabic": "سَمِعَ اللَّهُ لِمَنْ حَمِدَهُ",
+      "urdu": "اللہ نے اس کی سنی جو اس کی حمد کی۔",
+      "english": "Allah hears whoever praises Him.",
+      "transliteration": "Sami'a Allahu liman hamidah"
+    },
+    "itidal_rabbana": {
+      "arabic": "رَبَّنَا وَلَكَ الْحَمْدُ",
+      "urdu": "اے ہمارے رب، تیری ہی تعریف ہے۔",
+      "english": "Our Lord, to You is all praise.",
+      "transliteration": "Rabbana wa laka l-hamd"
+    },
+    "sajdah_tasbih": {
+      "arabic": "سُبْحَانَ رَبِّيَ الْأَعْلَى",
+      "urdu": "میرا رب بلندتر ہے، پاک ہے۔",
+      "english": "Glory to my Lord, the Most High.",
+      "transliteration": "Subhana Rabbiyal A'la"
+    },
+    "jalsa_dua": {
+      "arabic": "رَبِّ اغْفِرْ لِي",
+      "urdu": "اے رب، مجھے معاف فرما۔",
+      "english": "O Lord, forgive me.",
+      "transliteration": "Rabbighfir li"
+    },
+    "tashahhud_short": {
+      "arabic": "التَّحِيَّاتُ لِلَّهِ وَالصَّلَوَاتُ وَالطَّيِّبَاتُ",
+      "urdu": "تمام تحیتیں، دعائیں اور پاک باتیں اللہ کے لیے ہیں۔",
+      "english": "All greetings, prayers, and good words are for Allah.",
+      "transliteration": "At-tahiyyatu lillahi was-salawatu wat-tayyibatu"
+    },
+    "tashahhud_full_1": {
+      "arabic": "التَّحِيَّاتُ لِلَّهِ وَالصَّلَوَاتُ وَالطَّيِّبَاتُ * السَّلَامُ عَلَيْكَ أَيُّهَا النَّبِيُّ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ * السَّلَامُ عَلَيْنَا وَعَلَى عِبَادِ اللَّهِ الصَّالِحِينَ",
+      "urdu": "تمام تحیتیں، دعائیں اور پاک باتیں اللہ کے لیے ہیں۔ اے نبی! آپ پر سلام، اللہ کی رحمت اور برکتیں۔ ہم پر اور اللہ کے نیک بندوں پر سلام۔",
+      "english": "All greetings, prayers, and good words are for Allah. Peace be upon you, O Prophet, and the mercy of Allah and His blessings. Peace be upon us and upon the righteous servants of Allah.",
+      "transliteration": "At-tahiyyatu lillahi was-salawatu wat-tayyibatu * Assalamu 'alayka ayyuhan nabiyyu wa rahmatullahi wa barakatuhu * Assalamu 'alayna wa 'ala 'ibadillahis salihin"
+    },
+    "tashahhud_shahadah": {
+      "arabic": "أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا اللهُ وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ",
+      "urdu": "میں گواہی دیتا ہوں کہ اللہ کے سوا کوئی معبود نہیں، اور میں گواہی دیتا ہوں کہ محمد صلی اللہ علیہ وسلم اس کے بندے اور رسول ہیں۔",
+      "english": "I bear witness that there is no god but Allah, and I bear witness that Muhammad is His servant and Messenger.",
+      "transliteration": "Ashhadu an la ilaha illallah wa ashhadu anna Muhammadan 'abduhu wa rasuluhu"
+    },
+    "salawat": {
+      "arabic": "اللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ كَمَا صَلَّيْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ إِنَّكَ حَمِيدٌ مَجِيدٌ * اللَّهُمَّ بَارِكْ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ كَمَا بَارَكْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ إِنَّكَ حَمِيدٌ مَجِيدٌ",
+      "urdu": "اے اللہ! محمد صلی اللہ علیہ وسلم اور ان کی آل پر رحمت نازل فرما جیسے تو نے ابراہیم اور ان کی آل پر نازل کی، بے شک تو قابل تعریف اور بلند ہے۔ اے اللہ! محمد صلی اللہ علیہ وسلم اور ان کی آل پر برکت نازل فرما جیسے تو نے ابراہیم اور ان کی آل پر نازل کی، بے شک تو قابل تعریف اور بلند ہے۔",
+      "english": "O Allah, send blessings upon Muhammad and the family of Muhammad as You sent blessings upon Ibrahim and the family of Ibrahim. Indeed, You are Praiseworthy and Glorious. O Allah, bless Muhammad and the family of Muhammad as You blessed Ibrahim and the family of Ibrahim. Indeed, You are Praiseworthy and Glorious.",
+      "transliteration": "Allahumma salli 'ala Muhammadin wa 'ala ali Muhammadin kama sallayta 'ala Ibrahima wa 'ala ali Ibrahima innaka Hamidun Majid * Allahumma barik 'ala Muhammadin wa 'ala ali Muhammadin kama barakta 'ala Ibrahima wa 'ala ali Ibrahima innaka Hamidun Majid"
+    },
+    "final_dua": {
+      "arabic": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ عَذَابِ جَهَنَّمَ وَمِنْ عَذَابِ الْقَبْرِ وَمِنْ فِتْنَةِ الْمَحْيَا وَالْمَمَاتِ وَمِنْ شَرِّ فِتْنَةِ الْمَسِيحِ الدَّجَّالِ",
+      "urdu": "اے اللہ! میں جہنم کے عذاب، قبر کے عذاب، زندگی اور موت کی آزمائش، اور مسیح دجال کی آزمائش کے شر سے تیری پناہ مانگتا ہوں۔",
+      "english": "O Allah, I seek refuge in You from the punishment of Hell, from the punishment of the grave, from the trials of life and death, and from the evil of the trial of the False Messiah.",
+      "transliteration": "Allahumma inni a'udhu bika min 'adhabi jahannama wa min 'adhabil qabri wa min fitnatil mahya wal mamati wa min sharri fitnatil masihid dajjal"
+    },
+    "salam_right": {
+      "arabic": "السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ",
+      "urdu": "تم پر سلام، اللہ کی رحمت اور برکتیں۔",
+      "english": "Peace be upon you all, and the mercy of Allah and His blessings.",
+      "transliteration": "Assalamu 'alaykum wa rahmatullahi wa barakatuhu"
+    }
+  },
+  "prayers": [
+    {
+      "id": "fajr",
+      "name": "Fajr",
+      "nameUrdu": "فجر",
+      "nameEnglish": "Fajr",
+      "rakat": 2,
+      "madhab": "hanafi",
+      "rakatStructure": {
+        "totalRakatsAtThisPrayerTime": 4,
+        "guideCovers": "fard_only",
+        "guideExplanationEn": "This page shows only the 2 Fard rakats (prayed together as one prayer). The 2 Sunnah before Fard are separate and are not listed here.",
+        "guideExplanationUr": "یہ صفحہ صرف ۲ فرض رکعتیں دکھاتا ہے (ایک نماز میں لگاتار)۔ فرض سے پہلے کی ۲ سنت ِمؤکدہ الگ نماز ہے اور یہاں شامل نہیں۔",
+        "segments": [
+          { "order": 1, "type": "sunnah_muakkadah", "count": 2, "labelEn": "2 Sunnah before Fard (separate prayer)", "labelUr": "فرض سے پہلے ۲ سنت ِمؤکدہ (الگ نماز)" },
+          { "order": 2, "type": "fard", "count": 2, "labelEn": "2 Fard — together", "labelUr": "۲ فرض — ایک ساتھ" }
+        ]
+      },
+      "rakats": [
+        {
+          "rakatNumber": 1,
+          "phases": [
+            { "phase": "qiyam", "items": ["takbir", "thana", "taawwuz", "bismillah", "fatiha", "surah_ikhlas", "ameen"] },
+            { "phase": "takbir_move" },
+            { "phase": "ruku", "items": ["ruku_tasbih"], "repeat": 3 },
+            { "phase": "itidal", "items": ["itidal_sami", "itidal_rabbana"] },
+            { "phase": "takbir_move" },
+            { "phase": "sajdah", "count": 2, "items": ["sajdah_tasbih"], "jalsaItem": "jalsa_dua", "repeat": 3 },
+            { "phase": "takbir_move" }
+          ]
+        },
+        {
+          "rakatNumber": 2,
+          "phases": [
+            { "phase": "qiyam", "items": ["bismillah", "fatiha", "surah_ikhlas", "ameen"] },
+            { "phase": "takbir_move" },
+            { "phase": "ruku", "items": ["ruku_tasbih"], "repeat": 3 },
+            { "phase": "itidal", "items": ["itidal_sami", "itidal_rabbana"] },
+            { "phase": "takbir_move" },
+            { "phase": "sajdah", "count": 2, "items": ["sajdah_tasbih"], "jalsaItem": "jalsa_dua", "repeat": 3 },
+            { "phase": "takbir_move" }
+          ],
+          "tashahhud": "full"
+        }
+      ],
+      "salam": { "items": ["salam_right"] }
+    },
+    {
+      "id": "zuhr",
+      "name": "Zuhr",
+      "nameUrdu": "ظہر",
+      "nameEnglish": "Zuhr",
+      "rakat": 4,
+      "madhab": "hanafi",
+      "rakatStructure": {
+        "totalRakatsAtThisPrayerTime": 12,
+        "guideCovers": "fard_only",
+        "guideExplanationEn": "This page shows only the 4 Fard rakats (one continuous prayer). Sunnah and Nafl before/after are separate prayers and are not listed in detail here.",
+        "guideExplanationUr": "یہ صفحہ صرف ۴ فرض رکعتیں دکھاتا ہے (ایک نماز میں)۔ پہلے/بعد کی سنتیں اور نفل الگ نمازیں ہیں اور یہاں تفصیل میں نہیں۔",
+        "segments": [
+          { "order": 1, "type": "sunnah_muakkadah", "count": 4, "labelEn": "4 Sunnah before Fard", "labelUr": "فرض سے پہلے ۴ سنت" },
+          { "order": 2, "type": "fard", "count": 4, "labelEn": "4 Fard — together", "labelUr": "۴ فرض — ایک ساتھ" },
+          { "order": 3, "type": "sunnah_muakkadah", "count": 2, "labelEn": "2 Sunnah after Fard", "labelUr": "فرض کے بعد ۲ سنت" },
+          { "order": 4, "type": "nafl", "count": 2, "labelEn": "2 Nafl (optional)", "labelUr": "۲ نفل (اختیاری)" }
+        ]
+      },
+      "rakats": [
+        {
+          "rakatNumber": 1,
+          "phases": [
+            { "phase": "qiyam", "items": ["takbir", "thana", "taawwuz", "bismillah", "fatiha", "surah_ikhlas", "ameen"] },
+            { "phase": "takbir_move" },
+            { "phase": "ruku", "items": ["ruku_tasbih"], "repeat": 3 },
+            { "phase": "itidal", "items": ["itidal_sami", "itidal_rabbana"] },
+            { "phase": "takbir_move" },
+            { "phase": "sajdah", "count": 2, "items": ["sajdah_tasbih"], "jalsaItem": "jalsa_dua", "repeat": 3 },
+            { "phase": "takbir_move" }
+          ]
+        },
+        {
+          "rakatNumber": 2,
+          "phases": [
+            { "phase": "qiyam", "items": ["bismillah", "fatiha", "surah_ikhlas", "ameen"] },
+            { "phase": "takbir_move" },
+            { "phase": "ruku", "items": ["ruku_tasbih"], "repeat": 3 },
+            { "phase": "itidal", "items": ["itidal_sami", "itidal_rabbana"] },
+            { "phase": "takbir_move" },
+            { "phase": "sajdah", "count": 2, "items": ["sajdah_tasbih"], "jalsaItem": "jalsa_dua", "repeat": 3 },
+            { "phase": "takbir_move" }
+          ],
+          "tashahhud": "short"
+        },
+        {
+          "rakatNumber": 3,
+          "phases": [
+            { "phase": "qiyam", "items": ["takbir", "bismillah", "fatiha"] },
+            { "phase": "takbir_move" },
+            { "phase": "ruku", "items": ["ruku_tasbih"], "repeat": 3 },
+            { "phase": "itidal", "items": ["itidal_sami", "itidal_rabbana"] },
+            { "phase": "takbir_move" },
+            { "phase": "sajdah", "count": 2, "items": ["sajdah_tasbih"], "jalsaItem": "jalsa_dua", "repeat": 3 },
+            { "phase": "takbir_move" }
+          ]
+        },
+        {
+          "rakatNumber": 4,
+          "phases": [
+            { "phase": "qiyam", "items": ["bismillah", "fatiha"] },
+            { "phase": "takbir_move" },
+            { "phase": "ruku", "items": ["ruku_tasbih"], "repeat": 3 },
+            { "phase": "itidal", "items": ["itidal_sami", "itidal_rabbana"] },
+            { "phase": "takbir_move" },
+            { "phase": "sajdah", "count": 2, "items": ["sajdah_tasbih"], "jalsaItem": "jalsa_dua", "repeat": 3 },
+            { "phase": "takbir_move" }
+          ],
+          "tashahhud": "full"
+        }
+      ],
+      "salam": { "items": ["salam_right"] }
+    },
+    {
+      "id": "asr",
+      "name": "Asr",
+      "nameUrdu": "عصر",
+      "nameEnglish": "Asr",
+      "rakat": 4,
+      "madhab": "hanafi",
+      "rakatStructure": {
+        "totalRakatsAtThisPrayerTime": 8,
+        "guideCovers": "fard_only",
+        "guideExplanationEn": "This page shows only the 4 Fard rakats (one continuous prayer). The 4 Sunnah before Fard are a separate prayer.",
+        "guideExplanationUr": "یہ صفحہ صرف ۴ فرض دکھاتا ہے (ایک نماز)۔ فرض سے پہلے ۴ سنت الگ نماز ہے۔",
+        "segments": [
+          { "order": 1, "type": "sunnah_muakkadah", "count": 4, "labelEn": "4 Sunnah before Fard (separate)", "labelUr": "فرض سے پہلے ۴ سنت (الگ نماز)" },
+          { "order": 2, "type": "fard", "count": 4, "labelEn": "4 Fard — together", "labelUr": "۴ فرض — ایک ساتھ" }
+        ]
+      },
+      "rakats": [
+        {
+          "rakatNumber": 1,
+          "phases": [
+            { "phase": "qiyam", "items": ["takbir", "thana", "taawwuz", "bismillah", "fatiha", "surah_ikhlas", "ameen"] },
+            { "phase": "takbir_move" },
+            { "phase": "ruku", "items": ["ruku_tasbih"], "repeat": 3 },
+            { "phase": "itidal", "items": ["itidal_sami", "itidal_rabbana"] },
+            { "phase": "takbir_move" },
+            { "phase": "sajdah", "count": 2, "items": ["sajdah_tasbih"], "jalsaItem": "jalsa_dua", "repeat": 3 },
+            { "phase": "takbir_move" }
+          ]
+        },
+        {
+          "rakatNumber": 2,
+          "phases": [
+            { "phase": "qiyam", "items": ["bismillah", "fatiha", "surah_ikhlas", "ameen"] },
+            { "phase": "takbir_move" },
+            { "phase": "ruku", "items": ["ruku_tasbih"], "repeat": 3 },
+            { "phase": "itidal", "items": ["itidal_sami", "itidal_rabbana"] },
+            { "phase": "takbir_move" },
+            { "phase": "sajdah", "count": 2, "items": ["sajdah_tasbih"], "jalsaItem": "jalsa_dua", "repeat": 3 },
+            { "phase": "takbir_move" }
+          ],
+          "tashahhud": "short"
+        },
+        {
+          "rakatNumber": 3,
+          "phases": [
+            { "phase": "qiyam", "items": ["takbir", "bismillah", "fatiha"] },
+            { "phase": "takbir_move" },
+            { "phase": "ruku", "items": ["ruku_tasbih"], "repeat": 3 },
+            { "phase": "itidal", "items": ["itidal_sami", "itidal_rabbana"] },
+            { "phase": "takbir_move" },
+            { "phase": "sajdah", "count": 2, "items": ["sajdah_tasbih"], "jalsaItem": "jalsa_dua", "repeat": 3 },
+            { "phase": "takbir_move" }
+          ]
+        },
+        {
+          "rakatNumber": 4,
+          "phases": [
+            { "phase": "qiyam", "items": ["bismillah", "fatiha"] },
+            { "phase": "takbir_move" },
+            { "phase": "ruku", "items": ["ruku_tasbih"], "repeat": 3 },
+            { "phase": "itidal", "items": ["itidal_sami", "itidal_rabbana"] },
+            { "phase": "takbir_move" },
+            { "phase": "sajdah", "count": 2, "items": ["sajdah_tasbih"], "jalsaItem": "jalsa_dua", "repeat": 3 },
+            { "phase": "takbir_move" }
+          ],
+          "tashahhud": "full"
+        }
+      ],
+      "salam": { "items": ["salam_right"] }
+    },
+    {
+      "id": "maghrib",
+      "name": "Maghrib",
+      "nameUrdu": "مغرب",
+      "nameEnglish": "Maghrib",
+      "rakat": 3,
+      "madhab": "hanafi",
+      "rakatStructure": {
+        "totalRakatsAtThisPrayerTime": 7,
+        "guideCovers": "fard_only",
+        "guideExplanationEn": "This page shows only the 3 Fard rakats (one continuous prayer). After Fard, 2 Sunnah and 2 Nafl are separate prayers.",
+        "guideExplanationUr": "یہ صفحہ صرف ۳ فرض دکھاتا ہے (ایک نماز)۔ فرض کے بعد ۲ سنت اور ۲ نفل الگ نمازیں ہیں۔",
+        "segments": [
+          { "order": 1, "type": "fard", "count": 3, "labelEn": "3 Fard — together (first at Maghrib time)", "labelUr": "۳ فرض — ایک ساتھ (مغرب میں پہلے)" },
+          { "order": 2, "type": "sunnah_muakkadah", "count": 2, "labelEn": "2 Sunnah after Fard", "labelUr": "فرض کے بعد ۲ سنت" },
+          { "order": 3, "type": "nafl", "count": 2, "labelEn": "2 Nafl", "labelUr": "۲ نفل" }
+        ]
+      },
+      "rakats": [
+        {
+          "rakatNumber": 1,
+          "phases": [
+            { "phase": "qiyam", "items": ["takbir", "thana", "taawwuz", "bismillah", "fatiha", "surah_ikhlas", "ameen"] },
+            { "phase": "takbir_move" },
+            { "phase": "ruku", "items": ["ruku_tasbih"], "repeat": 3 },
+            { "phase": "itidal", "items": ["itidal_sami", "itidal_rabbana"] },
+            { "phase": "takbir_move" },
+            { "phase": "sajdah", "count": 2, "items": ["sajdah_tasbih"], "jalsaItem": "jalsa_dua", "repeat": 3 },
+            { "phase": "takbir_move" }
+          ]
+        },
+        {
+          "rakatNumber": 2,
+          "phases": [
+            { "phase": "qiyam", "items": ["bismillah", "fatiha", "surah_ikhlas", "ameen"] },
+            { "phase": "takbir_move" },
+            { "phase": "ruku", "items": ["ruku_tasbih"], "repeat": 3 },
+            { "phase": "itidal", "items": ["itidal_sami", "itidal_rabbana"] },
+            { "phase": "takbir_move" },
+            { "phase": "sajdah", "count": 2, "items": ["sajdah_tasbih"], "jalsaItem": "jalsa_dua", "repeat": 3 },
+            { "phase": "takbir_move" }
+          ]
+        },
+        {
+          "rakatNumber": 3,
+          "phases": [
+            { "phase": "qiyam", "items": ["takbir", "bismillah", "fatiha"] },
+            { "phase": "takbir_move" },
+            { "phase": "ruku", "items": ["ruku_tasbih"], "repeat": 3 },
+            { "phase": "itidal", "items": ["itidal_sami", "itidal_rabbana"] },
+            { "phase": "takbir_move" },
+            { "phase": "sajdah", "count": 2, "items": ["sajdah_tasbih"], "jalsaItem": "jalsa_dua", "repeat": 3 },
+            { "phase": "takbir_move" }
+          ],
+          "tashahhud": "full"
+        }
+      ],
+      "salam": { "items": ["salam_right"] }
+    },
+    {
+      "id": "isha",
+      "name": "Isha",
+      "nameUrdu": "عشاء",
+      "nameEnglish": "Isha",
+      "rakat": 4,
+      "madhab": "hanafi",
+      "rakatStructure": {
+        "totalRakatsAtThisPrayerTime": 17,
+        "guideCovers": "fard_only",
+        "guideExplanationEn": "This page shows only the 4 Fard rakats (one continuous prayer). Sunnah, Nafl, and Witr are separate prayers — often prayed after in order (confirm with your scholar).",
+        "guideExplanationUr": "یہ صفحہ صرف ۴ فرض دکھاتا ہے۔ سنت، نفل، وتر الگ نمازیں ہیں — عموماً اسی ترتیب میں (علماء سے تصدیق)۔",
+        "segments": [
+          { "order": 1, "type": "sunnah_muakkadah", "count": 4, "labelEn": "4 Sunnah before Fard", "labelUr": "فرض سے پہلے ۴ سنت" },
+          { "order": 2, "type": "fard", "count": 4, "labelEn": "4 Fard — together", "labelUr": "۴ فرض — ایک ساتھ" },
+          { "order": 3, "type": "sunnah_muakkadah", "count": 2, "labelEn": "2 Sunnah after Fard", "labelUr": "فرض کے بعد ۲ سنت" },
+          { "order": 4, "type": "nafl", "count": 2, "labelEn": "2 Nafl", "labelUr": "۲ نفل" },
+          { "order": 5, "type": "witr", "count": 3, "labelEn": "3 Witr (separate prayer)", "labelUr": "۳ وتر (الگ نماز)" },
+          { "order": 6, "type": "nafl", "count": 2, "labelEn": "2 Nafl", "labelUr": "۲ نفل" }
+        ]
+      },
+      "rakats": [
+        {
+          "rakatNumber": 1,
+          "phases": [
+            { "phase": "qiyam", "items": ["takbir", "thana", "taawwuz", "bismillah", "fatiha", "surah_ikhlas", "ameen"] },
+            { "phase": "takbir_move" },
+            { "phase": "ruku", "items": ["ruku_tasbih"], "repeat": 3 },
+            { "phase": "itidal", "items": ["itidal_sami", "itidal_rabbana"] },
+            { "phase": "takbir_move" },
+            { "phase": "sajdah", "count": 2, "items": ["sajdah_tasbih"], "jalsaItem": "jalsa_dua", "repeat": 3 },
+            { "phase": "takbir_move" }
+          ]
+        },
+        {
+          "rakatNumber": 2,
+          "phases": [
+            { "phase": "qiyam", "items": ["bismillah", "fatiha", "surah_ikhlas", "ameen"] },
+            { "phase": "takbir_move" },
+            { "phase": "ruku", "items": ["ruku_tasbih"], "repeat": 3 },
+            { "phase": "itidal", "items": ["itidal_sami", "itidal_rabbana"] },
+            { "phase": "takbir_move" },
+            { "phase": "sajdah", "count": 2, "items": ["sajdah_tasbih"], "jalsaItem": "jalsa_dua", "repeat": 3 },
+            { "phase": "takbir_move" }
+          ],
+          "tashahhud": "short"
+        },
+        {
+          "rakatNumber": 3,
+          "phases": [
+            { "phase": "qiyam", "items": ["takbir", "bismillah", "fatiha"] },
+            { "phase": "takbir_move" },
+            { "phase": "ruku", "items": ["ruku_tasbih"], "repeat": 3 },
+            { "phase": "itidal", "items": ["itidal_sami", "itidal_rabbana"] },
+            { "phase": "takbir_move" },
+            { "phase": "sajdah", "count": 2, "items": ["sajdah_tasbih"], "jalsaItem": "jalsa_dua", "repeat": 3 },
+            { "phase": "takbir_move" }
+          ]
+        },
+        {
+          "rakatNumber": 4,
+          "phases": [
+            { "phase": "qiyam", "items": ["bismillah", "fatiha"] },
+            { "phase": "takbir_move" },
+            { "phase": "ruku", "items": ["ruku_tasbih"], "repeat": 3 },
+            { "phase": "itidal", "items": ["itidal_sami", "itidal_rabbana"] },
+            { "phase": "takbir_move" },
+            { "phase": "sajdah", "count": 2, "items": ["sajdah_tasbih"], "jalsaItem": "jalsa_dua", "repeat": 3 },
+            { "phase": "takbir_move" }
+          ],
+          "tashahhud": "full"
+        }
+      ],
+      "salam": { "items": ["salam_right"] }
+    }
+  ]
+}

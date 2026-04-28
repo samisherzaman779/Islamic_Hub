@@ -1,0 +1,200 @@
+{
+  "ayats": [
+    {
+      "id": "ayat-fatiha",
+      "surah": 1,
+      "ayahStart": 1,
+      "ayahEnd": 7,
+      "title": "Surah Al-Fatiha",
+      "titleUrdu": "سورہ فاتحہ",
+      "category": "daily",
+      "topic": "Opening & Praise",
+      "explanation": "The opening chapter of the Quran, recited in every rakat of prayer. It establishes the relationship between the believer and Allah—praise, worship, and seeking guidance."
+    },
+    {
+      "id": "ayat-kursi",
+      "surah": 2,
+      "ayah": 255,
+      "title": "Ayat al-Kursi",
+      "titleUrdu": "آیت الکرسی",
+      "category": "protection",
+      "topic": "Allah's Sovereignty",
+      "explanation": "Describes Allah's absolute power, knowledge, and dominion. Recited for protection; the Prophet ﷺ said it is the greatest verse in the Quran."
+    },
+    {
+      "id": "ayat-baqarah-last2",
+      "surah": 2,
+      "ayahStart": 285,
+      "ayahEnd": 286,
+      "title": "Last Two Verses of Baqarah",
+      "titleUrdu": "آخری دو آیات سورہ بقرہ",
+      "category": "protection",
+      "topic": "Faith & Forgiveness",
+      "explanation": "Affirmation of belief in Allah and His Messenger, and a comprehensive dua for forgiveness and ease. Recited before sleep for protection."
+    },
+    {
+      "id": "ayat-ali-imran-18",
+      "surah": 3,
+      "ayah": 18,
+      "title": "Verse of Witness",
+      "titleUrdu": "آیت گواہی",
+      "category": "faith",
+      "topic": "Tawheed",
+      "explanation": "Allah, the angels, and those with knowledge bear witness to His oneness and justice. Establishes the foundation of Islamic belief."
+    },
+    {
+      "id": "ayat-ali-imran",
+      "surah": 3,
+      "ayah": 26,
+      "title": "Verse of Sovereignty",
+      "titleUrdu": "آیت بادشاہی",
+      "category": "daily",
+      "topic": "Kingship & Power",
+      "explanation": "Acknowledges that all sovereignty belongs to Allah. He gives and withholds as He wills. Often recited in Qunut and during hardship."
+    },
+    {
+      "id": "ayat-yusuf",
+      "surah": 12,
+      "ayah": 101,
+      "title": "Prophet Yusuf's Dua",
+      "titleUrdu": "حضرت یوسف کی دعا",
+      "category": "supplication",
+      "topic": "Gratitude & Steadfastness",
+      "explanation": "Prophet Yusuf's prayer of gratitude after being granted authority. Teaches thankfulness and seeking a good end as a Muslim."
+    },
+    {
+      "id": "ayat-ibrahim",
+      "surah": 14,
+      "ayah": 40,
+      "title": "Prophet Ibrahim's Dua",
+      "titleUrdu": "حضرت ابراہیم کی دعا",
+      "category": "daily",
+      "topic": "Prayer & Family",
+      "explanation": "Prophet Ibrahim's supplication to establish salah and keep his descendants upon it. Recited for guidance of family."
+    },
+    {
+      "id": "ayat-ibrahim-41",
+      "surah": 14,
+      "ayah": 41,
+      "title": "Dua for Parents",
+      "titleUrdu": "والدین کے لیے دعا",
+      "category": "supplication",
+      "topic": "Parental Forgiveness",
+      "explanation": "A dua to seek forgiveness for oneself and one's parents on the Day of Judgment. Reflects the importance of honoring parents."
+    },
+    {
+      "id": "ayat-taha",
+      "surah": 20,
+      "ayah": 114,
+      "title": "Verse of Knowledge",
+      "titleUrdu": "آیت علم",
+      "category": "supplication",
+      "topic": "Seeking Knowledge",
+      "explanation": "A prayer before studying the Quran, asking Allah to increase knowledge and understanding. Teaches humility in learning."
+    },
+    {
+      "id": "ayat-ankabut",
+      "surah": 29,
+      "ayah": 45,
+      "title": "Verse of Prayer",
+      "titleUrdu": "آیت نماز",
+      "category": "faith",
+      "topic": "Salah & Character",
+      "explanation": "Establishes that salah prevents immorality and wrongdoing. Emphasizes the spiritual and moral purpose of prayer."
+    },
+    {
+      "id": "ayat-ahzab",
+      "surah": 33,
+      "ayah": 56,
+      "title": "Ayat of Salawat",
+      "titleUrdu": "آیت درود",
+      "category": "daily",
+      "topic": "Blessings on the Prophet",
+      "explanation": "Allah and the angels send blessings upon the Prophet ﷺ. Muslims are commanded to send salawat—a means of drawing closer to Allah."
+    },
+    {
+      "id": "ayat-ghafir",
+      "surah": 40,
+      "ayah": 60,
+      "title": "Verse of Supplication",
+      "titleUrdu": "آیت دعا",
+      "category": "daily",
+      "topic": "Dua & Worship",
+      "explanation": "Allah commands believers to call upon Him and promises to respond. Dua is the essence of worship and a direct connection with the Creator."
+    },
+    {
+      "id": "ayat-hashr-last3",
+      "surah": 59,
+      "ayahStart": 22,
+      "ayahEnd": 24,
+      "title": "Last Three Verses of Hashr",
+      "titleUrdu": "آخری تین آیات سورہ حشر",
+      "category": "faith",
+      "topic": "Allah's Names & Attributes",
+      "explanation": "Beautiful description of Allah's names: the Knower, the King, the Holy, the Source of Peace. Recited for reflection on divine attributes."
+    },
+    {
+      "id": "ayat-mulk",
+      "surah": 67,
+      "ayah": 1,
+      "title": "Surah Mulk Opening",
+      "titleUrdu": "سورہ ملک کا آغاز",
+      "category": "protection",
+      "topic": "Dominion & Life",
+      "explanation": "Affirms Allah's absolute dominion over creation. The Prophet ﷺ encouraged reciting Surah Mulk before sleep for protection from the punishment of the grave."
+    },
+    {
+      "id": "ayat-rahman",
+      "surah": 55,
+      "ayah": 78,
+      "title": "Verse of Majesty",
+      "titleUrdu": "آیت جلال",
+      "category": "faith",
+      "topic": "Divine Majesty",
+      "explanation": "Closes Surah Ar-Rahman with the name of Allah—the Lord of Majesty and Honor. A reminder of His supreme greatness."
+    },
+    {
+      "id": "ayat-yunus",
+      "surah": 10,
+      "ayah": 10,
+      "title": "Verse of Paradise",
+      "titleUrdu": "آیت جنت",
+      "category": "faith",
+      "topic": "Paradise & Peace",
+      "explanation": "Describes the greeting of the people of Paradise—peace—and the eternal blessings awaiting the righteous."
+    },
+    {
+      "id": "ayat-ikhlas",
+      "surah": 112,
+      "ayahStart": 1,
+      "ayahEnd": 4,
+      "title": "Surah Al-Ikhlas",
+      "titleUrdu": "سورہ اخلاص",
+      "category": "protection",
+      "topic": "Pure Monotheism",
+      "explanation": "Pure declaration of Allah's oneness. Equal to one-third of the Quran in reward. Recited for protection and as a summary of Tawheed."
+    },
+    {
+      "id": "ayat-falaq",
+      "surah": 113,
+      "ayahStart": 1,
+      "ayahEnd": 5,
+      "title": "Surah Al-Falaq",
+      "titleUrdu": "سورہ فلق",
+      "category": "protection",
+      "topic": "Seeking Refuge",
+      "explanation": "Seeks refuge in Allah from external evils—envy, darkness, and those who practice magic. Part of the Mu'awwidhatayn."
+    },
+    {
+      "id": "ayat-nas",
+      "surah": 114,
+      "ayahStart": 1,
+      "ayahEnd": 6,
+      "title": "Surah An-Nas",
+      "titleUrdu": "سورہ الناس",
+      "category": "protection",
+      "topic": "Seeking Refuge",
+      "explanation": "Seeks refuge in Allah from internal evils—the whispers of jinn and mankind. Completes the Mu'awwidhatayn for comprehensive protection."
+    }
+  ]
+}

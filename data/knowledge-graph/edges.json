@@ -1,0 +1,6687 @@
+[
+  {
+    "source": "adam",
+    "relation": "mentioned_in",
+    "target": "quran-2-31"
+  },
+  {
+    "source": "adam",
+    "relation": "mentioned_in",
+    "target": "quran-2-33"
+  },
+  {
+    "source": "adam",
+    "relation": "mentioned_in",
+    "target": "quran-2-34"
+  },
+  {
+    "source": "adam",
+    "relation": "mentioned_in",
+    "target": "quran-2-35"
+  },
+  {
+    "source": "adam",
+    "relation": "mentioned_in",
+    "target": "quran-2-37"
+  },
+  {
+    "source": "adam",
+    "relation": "mentioned_in",
+    "target": "quran-3-33"
+  },
+  {
+    "source": "adam",
+    "relation": "mentioned_in",
+    "target": "quran-3-59"
+  },
+  {
+    "source": "adam",
+    "relation": "mentioned_in",
+    "target": "quran-5-27"
+  },
+  {
+    "source": "adam",
+    "relation": "mentioned_in",
+    "target": "quran-7-11"
+  },
+  {
+    "source": "adam",
+    "relation": "mentioned_in",
+    "target": "quran-7-19"
+  },
+  {
+    "source": "adam",
+    "relation": "mentioned_in",
+    "target": "quran-7-26"
+  },
+  {
+    "source": "adam",
+    "relation": "mentioned_in",
+    "target": "quran-7-27"
+  },
+  {
+    "source": "adam",
+    "relation": "mentioned_in",
+    "target": "quran-7-31"
+  },
+  {
+    "source": "adam",
+    "relation": "mentioned_in",
+    "target": "quran-7-35"
+  },
+  {
+    "source": "adam",
+    "relation": "mentioned_in",
+    "target": "quran-17-61"
+  },
+  {
+    "source": "adam",
+    "relation": "mentioned_in",
+    "target": "quran-17-70"
+  },
+  {
+    "source": "adam",
+    "relation": "mentioned_in",
+    "target": "quran-18-50"
+  },
+  {
+    "source": "adam",
+    "relation": "mentioned_in",
+    "target": "quran-19-58"
+  },
+  {
+    "source": "adam",
+    "relation": "mentioned_in",
+    "target": "quran-20-115"
+  },
+  {
+    "source": "adam",
+    "relation": "mentioned_in",
+    "target": "quran-20-116"
+  },
+  {
+    "source": "adam",
+    "relation": "mentioned_in",
+    "target": "quran-20-117"
+  },
+  {
+    "source": "adam",
+    "relation": "mentioned_in",
+    "target": "quran-20-120"
+  },
+  {
+    "source": "adam",
+    "relation": "mentioned_in",
+    "target": "quran-20-121"
+  },
+  {
+    "source": "adam",
+    "relation": "mentioned_in",
+    "target": "quran-36-60"
+  },
+  {
+    "source": "idris",
+    "relation": "mentioned_in",
+    "target": "quran-19-56"
+  },
+  {
+    "source": "idris",
+    "relation": "mentioned_in",
+    "target": "quran-19-57"
+  },
+  {
+    "source": "idris",
+    "relation": "mentioned_in",
+    "target": "quran-21-85"
+  },
+  {
+    "source": "nuh",
+    "relation": "mentioned_in",
+    "target": "quran-3-33"
+  },
+  {
+    "source": "nuh",
+    "relation": "mentioned_in",
+    "target": "quran-4-163"
+  },
+  {
+    "source": "nuh",
+    "relation": "mentioned_in",
+    "target": "quran-6-84"
+  },
+  {
+    "source": "nuh",
+    "relation": "mentioned_in",
+    "target": "quran-7-59"
+  },
+  {
+    "source": "nuh",
+    "relation": "mentioned_in",
+    "target": "quran-7-69"
+  },
+  {
+    "source": "nuh",
+    "relation": "mentioned_in",
+    "target": "quran-9-70"
+  },
+  {
+    "source": "nuh",
+    "relation": "mentioned_in",
+    "target": "quran-10-71"
+  },
+  {
+    "source": "nuh",
+    "relation": "mentioned_in",
+    "target": "quran-11-25"
+  },
+  {
+    "source": "nuh",
+    "relation": "mentioned_in",
+    "target": "quran-11-32"
+  },
+  {
+    "source": "nuh",
+    "relation": "mentioned_in",
+    "target": "quran-11-36"
+  },
+  {
+    "source": "nuh",
+    "relation": "mentioned_in",
+    "target": "quran-11-42"
+  },
+  {
+    "source": "nuh",
+    "relation": "mentioned_in",
+    "target": "quran-11-45"
+  },
+  {
+    "source": "nuh",
+    "relation": "mentioned_in",
+    "target": "quran-11-46"
+  },
+  {
+    "source": "nuh",
+    "relation": "mentioned_in",
+    "target": "quran-11-48"
+  },
+  {
+    "source": "nuh",
+    "relation": "mentioned_in",
+    "target": "quran-11-89"
+  },
+  {
+    "source": "nuh",
+    "relation": "mentioned_in",
+    "target": "quran-14-9"
+  },
+  {
+    "source": "nuh",
+    "relation": "mentioned_in",
+    "target": "quran-17-3"
+  },
+  {
+    "source": "nuh",
+    "relation": "mentioned_in",
+    "target": "quran-17-17"
+  },
+  {
+    "source": "nuh",
+    "relation": "mentioned_in",
+    "target": "quran-21-76"
+  },
+  {
+    "source": "nuh",
+    "relation": "mentioned_in",
+    "target": "quran-22-42"
+  },
+  {
+    "source": "nuh",
+    "relation": "mentioned_in",
+    "target": "quran-23-23"
+  },
+  {
+    "source": "nuh",
+    "relation": "mentioned_in",
+    "target": "quran-25-37"
+  },
+  {
+    "source": "nuh",
+    "relation": "mentioned_in",
+    "target": "quran-26-105"
+  },
+  {
+    "source": "nuh",
+    "relation": "mentioned_in",
+    "target": "quran-29-14"
+  },
+  {
+    "source": "nuh",
+    "relation": "mentioned_in",
+    "target": "quran-33-7"
+  },
+  {
+    "source": "nuh",
+    "relation": "mentioned_in",
+    "target": "quran-37-75"
+  },
+  {
+    "source": "nuh",
+    "relation": "mentioned_in",
+    "target": "quran-40-31"
+  },
+  {
+    "source": "nuh",
+    "relation": "mentioned_in",
+    "target": "quran-42-13"
+  },
+  {
+    "source": "nuh",
+    "relation": "mentioned_in",
+    "target": "quran-50-12"
+  },
+  {
+    "source": "nuh",
+    "relation": "mentioned_in",
+    "target": "quran-51-46"
+  },
+  {
+    "source": "nuh",
+    "relation": "mentioned_in",
+    "target": "quran-53-52"
+  },
+  {
+    "source": "nuh",
+    "relation": "mentioned_in",
+    "target": "quran-54-9"
+  },
+  {
+    "source": "nuh",
+    "relation": "mentioned_in",
+    "target": "quran-57-26"
+  },
+  {
+    "source": "nuh",
+    "relation": "mentioned_in",
+    "target": "quran-66-10"
+  },
+  {
+    "source": "hud",
+    "relation": "mentioned_in",
+    "target": "quran-7-65"
+  },
+  {
+    "source": "hud",
+    "relation": "mentioned_in",
+    "target": "quran-11-50"
+  },
+  {
+    "source": "hud",
+    "relation": "mentioned_in",
+    "target": "quran-11-53"
+  },
+  {
+    "source": "hud",
+    "relation": "mentioned_in",
+    "target": "quran-11-58"
+  },
+  {
+    "source": "hud",
+    "relation": "mentioned_in",
+    "target": "quran-11-60"
+  },
+  {
+    "source": "hud",
+    "relation": "mentioned_in",
+    "target": "quran-11-89"
+  },
+  {
+    "source": "hud",
+    "relation": "mentioned_in",
+    "target": "quran-26-124"
+  },
+  {
+    "source": "salih",
+    "relation": "mentioned_in",
+    "target": "quran-7-73"
+  },
+  {
+    "source": "salih",
+    "relation": "mentioned_in",
+    "target": "quran-7-75"
+  },
+  {
+    "source": "salih",
+    "relation": "mentioned_in",
+    "target": "quran-7-77"
+  },
+  {
+    "source": "salih",
+    "relation": "mentioned_in",
+    "target": "quran-9-70"
+  },
+  {
+    "source": "salih",
+    "relation": "mentioned_in",
+    "target": "quran-11-61"
+  },
+  {
+    "source": "salih",
+    "relation": "mentioned_in",
+    "target": "quran-11-62"
+  },
+  {
+    "source": "salih",
+    "relation": "mentioned_in",
+    "target": "quran-11-66"
+  },
+  {
+    "source": "salih",
+    "relation": "mentioned_in",
+    "target": "quran-11-89"
+  },
+  {
+    "source": "salih",
+    "relation": "mentioned_in",
+    "target": "quran-26-142"
+  },
+  {
+    "source": "salih",
+    "relation": "mentioned_in",
+    "target": "quran-27-45"
+  },
+  {
+    "source": "salih",
+    "relation": "mentioned_in",
+    "target": "quran-27-47"
+  },
+  {
+    "source": "salih",
+    "relation": "mentioned_in",
+    "target": "quran-27-48"
+  },
+  {
+    "source": "salih",
+    "relation": "mentioned_in",
+    "target": "quran-54-23"
+  },
+  {
+    "source": "salih",
+    "relation": "mentioned_in",
+    "target": "quran-54-27"
+  },
+  {
+    "source": "salih",
+    "relation": "mentioned_in",
+    "target": "quran-91-11"
+  },
+  {
+    "source": "ibrahim",
+    "relation": "mentioned_in",
+    "target": "quran-2-124"
+  },
+  {
+    "source": "ibrahim",
+    "relation": "mentioned_in",
+    "target": "quran-2-125"
+  },
+  {
+    "source": "ibrahim",
+    "relation": "mentioned_in",
+    "target": "quran-2-126"
+  },
+  {
+    "source": "ibrahim",
+    "relation": "mentioned_in",
+    "target": "quran-2-127"
+  },
+  {
+    "source": "ibrahim",
+    "relation": "mentioned_in",
+    "target": "quran-2-130"
+  },
+  {
+    "source": "ibrahim",
+    "relation": "mentioned_in",
+    "target": "quran-2-132"
+  },
+  {
+    "source": "ibrahim",
+    "relation": "mentioned_in",
+    "target": "quran-2-133"
+  },
+  {
+    "source": "ibrahim",
+    "relation": "mentioned_in",
+    "target": "quran-2-135"
+  },
+  {
+    "source": "ibrahim",
+    "relation": "mentioned_in",
+    "target": "quran-2-136"
+  },
+  {
+    "source": "ibrahim",
+    "relation": "mentioned_in",
+    "target": "quran-2-140"
+  },
+  {
+    "source": "ibrahim",
+    "relation": "mentioned_in",
+    "target": "quran-2-258"
+  },
+  {
+    "source": "ibrahim",
+    "relation": "mentioned_in",
+    "target": "quran-2-260"
+  },
+  {
+    "source": "ibrahim",
+    "relation": "mentioned_in",
+    "target": "quran-3-33"
+  },
+  {
+    "source": "ibrahim",
+    "relation": "mentioned_in",
+    "target": "quran-3-65"
+  },
+  {
+    "source": "ibrahim",
+    "relation": "mentioned_in",
+    "target": "quran-3-67"
+  },
+  {
+    "source": "ibrahim",
+    "relation": "mentioned_in",
+    "target": "quran-3-68"
+  },
+  {
+    "source": "ibrahim",
+    "relation": "mentioned_in",
+    "target": "quran-3-84"
+  },
+  {
+    "source": "ibrahim",
+    "relation": "mentioned_in",
+    "target": "quran-3-95"
+  },
+  {
+    "source": "ibrahim",
+    "relation": "mentioned_in",
+    "target": "quran-3-97"
+  },
+  {
+    "source": "ibrahim",
+    "relation": "mentioned_in",
+    "target": "quran-4-54"
+  },
+  {
+    "source": "ibrahim",
+    "relation": "mentioned_in",
+    "target": "quran-4-125"
+  },
+  {
+    "source": "ibrahim",
+    "relation": "mentioned_in",
+    "target": "quran-4-163"
+  },
+  {
+    "source": "ibrahim",
+    "relation": "mentioned_in",
+    "target": "quran-6-74"
+  },
+  {
+    "source": "ibrahim",
+    "relation": "mentioned_in",
+    "target": "quran-6-75"
+  },
+  {
+    "source": "ibrahim",
+    "relation": "mentioned_in",
+    "target": "quran-6-83"
+  },
+  {
+    "source": "ibrahim",
+    "relation": "mentioned_in",
+    "target": "quran-6-161"
+  },
+  {
+    "source": "ibrahim",
+    "relation": "mentioned_in",
+    "target": "quran-9-70"
+  },
+  {
+    "source": "ibrahim",
+    "relation": "mentioned_in",
+    "target": "quran-9-114"
+  },
+  {
+    "source": "ibrahim",
+    "relation": "mentioned_in",
+    "target": "quran-11-69"
+  },
+  {
+    "source": "ibrahim",
+    "relation": "mentioned_in",
+    "target": "quran-11-74"
+  },
+  {
+    "source": "ibrahim",
+    "relation": "mentioned_in",
+    "target": "quran-11-75"
+  },
+  {
+    "source": "ibrahim",
+    "relation": "mentioned_in",
+    "target": "quran-11-76"
+  },
+  {
+    "source": "ibrahim",
+    "relation": "mentioned_in",
+    "target": "quran-11-89"
+  },
+  {
+    "source": "ibrahim",
+    "relation": "mentioned_in",
+    "target": "quran-12-6"
+  },
+  {
+    "source": "ibrahim",
+    "relation": "mentioned_in",
+    "target": "quran-12-38"
+  },
+  {
+    "source": "ibrahim",
+    "relation": "mentioned_in",
+    "target": "quran-14-35"
+  },
+  {
+    "source": "ibrahim",
+    "relation": "mentioned_in",
+    "target": "quran-14-40"
+  },
+  {
+    "source": "ibrahim",
+    "relation": "mentioned_in",
+    "target": "quran-15-51"
+  },
+  {
+    "source": "ibrahim",
+    "relation": "mentioned_in",
+    "target": "quran-16-120"
+  },
+  {
+    "source": "ibrahim",
+    "relation": "mentioned_in",
+    "target": "quran-16-123"
+  },
+  {
+    "source": "ibrahim",
+    "relation": "mentioned_in",
+    "target": "quran-19-41"
+  },
+  {
+    "source": "ibrahim",
+    "relation": "mentioned_in",
+    "target": "quran-19-46"
+  },
+  {
+    "source": "ibrahim",
+    "relation": "mentioned_in",
+    "target": "quran-19-58"
+  },
+  {
+    "source": "ibrahim",
+    "relation": "mentioned_in",
+    "target": "quran-21-51"
+  },
+  {
+    "source": "ibrahim",
+    "relation": "mentioned_in",
+    "target": "quran-21-60"
+  },
+  {
+    "source": "ibrahim",
+    "relation": "mentioned_in",
+    "target": "quran-21-62"
+  },
+  {
+    "source": "ibrahim",
+    "relation": "mentioned_in",
+    "target": "quran-21-69"
+  },
+  {
+    "source": "ibrahim",
+    "relation": "mentioned_in",
+    "target": "quran-22-26"
+  },
+  {
+    "source": "ibrahim",
+    "relation": "mentioned_in",
+    "target": "quran-22-43"
+  },
+  {
+    "source": "ibrahim",
+    "relation": "mentioned_in",
+    "target": "quran-22-78"
+  },
+  {
+    "source": "ibrahim",
+    "relation": "mentioned_in",
+    "target": "quran-26-69"
+  },
+  {
+    "source": "ibrahim",
+    "relation": "mentioned_in",
+    "target": "quran-29-16"
+  },
+  {
+    "source": "ibrahim",
+    "relation": "mentioned_in",
+    "target": "quran-29-25"
+  },
+  {
+    "source": "ibrahim",
+    "relation": "mentioned_in",
+    "target": "quran-33-7"
+  },
+  {
+    "source": "ibrahim",
+    "relation": "mentioned_in",
+    "target": "quran-37-83"
+  },
+  {
+    "source": "ibrahim",
+    "relation": "mentioned_in",
+    "target": "quran-38-45"
+  },
+  {
+    "source": "ibrahim",
+    "relation": "mentioned_in",
+    "target": "quran-42-13"
+  },
+  {
+    "source": "ibrahim",
+    "relation": "mentioned_in",
+    "target": "quran-43-26"
+  },
+  {
+    "source": "ibrahim",
+    "relation": "mentioned_in",
+    "target": "quran-51-24"
+  },
+  {
+    "source": "ibrahim",
+    "relation": "mentioned_in",
+    "target": "quran-53-37"
+  },
+  {
+    "source": "ibrahim",
+    "relation": "mentioned_in",
+    "target": "quran-57-26"
+  },
+  {
+    "source": "ibrahim",
+    "relation": "mentioned_in",
+    "target": "quran-60-4"
+  },
+  {
+    "source": "ibrahim",
+    "relation": "mentioned_in",
+    "target": "quran-87-19"
+  },
+  {
+    "source": "lut",
+    "relation": "mentioned_in",
+    "target": "quran-6-86"
+  },
+  {
+    "source": "lut",
+    "relation": "mentioned_in",
+    "target": "quran-7-80"
+  },
+  {
+    "source": "lut",
+    "relation": "mentioned_in",
+    "target": "quran-11-70"
+  },
+  {
+    "source": "lut",
+    "relation": "mentioned_in",
+    "target": "quran-11-74"
+  },
+  {
+    "source": "lut",
+    "relation": "mentioned_in",
+    "target": "quran-11-77"
+  },
+  {
+    "source": "lut",
+    "relation": "mentioned_in",
+    "target": "quran-11-81"
+  },
+  {
+    "source": "lut",
+    "relation": "mentioned_in",
+    "target": "quran-11-89"
+  },
+  {
+    "source": "lut",
+    "relation": "mentioned_in",
+    "target": "quran-15-59"
+  },
+  {
+    "source": "lut",
+    "relation": "mentioned_in",
+    "target": "quran-15-61"
+  },
+  {
+    "source": "lut",
+    "relation": "mentioned_in",
+    "target": "quran-21-71"
+  },
+  {
+    "source": "lut",
+    "relation": "mentioned_in",
+    "target": "quran-21-74"
+  },
+  {
+    "source": "lut",
+    "relation": "mentioned_in",
+    "target": "quran-22-43"
+  },
+  {
+    "source": "lut",
+    "relation": "mentioned_in",
+    "target": "quran-26-160"
+  },
+  {
+    "source": "lut",
+    "relation": "mentioned_in",
+    "target": "quran-27-54"
+  },
+  {
+    "source": "lut",
+    "relation": "mentioned_in",
+    "target": "quran-29-26"
+  },
+  {
+    "source": "lut",
+    "relation": "mentioned_in",
+    "target": "quran-29-28"
+  },
+  {
+    "source": "lut",
+    "relation": "mentioned_in",
+    "target": "quran-29-33"
+  },
+  {
+    "source": "lut",
+    "relation": "mentioned_in",
+    "target": "quran-37-133"
+  },
+  {
+    "source": "lut",
+    "relation": "mentioned_in",
+    "target": "quran-38-13"
+  },
+  {
+    "source": "lut",
+    "relation": "mentioned_in",
+    "target": "quran-50-13"
+  },
+  {
+    "source": "lut",
+    "relation": "mentioned_in",
+    "target": "quran-54-33"
+  },
+  {
+    "source": "lut",
+    "relation": "mentioned_in",
+    "target": "quran-66-10"
+  },
+  {
+    "source": "ismail",
+    "relation": "mentioned_in",
+    "target": "quran-2-125"
+  },
+  {
+    "source": "ismail",
+    "relation": "mentioned_in",
+    "target": "quran-2-127"
+  },
+  {
+    "source": "ismail",
+    "relation": "mentioned_in",
+    "target": "quran-2-133"
+  },
+  {
+    "source": "ismail",
+    "relation": "mentioned_in",
+    "target": "quran-2-136"
+  },
+  {
+    "source": "ismail",
+    "relation": "mentioned_in",
+    "target": "quran-2-140"
+  },
+  {
+    "source": "ismail",
+    "relation": "mentioned_in",
+    "target": "quran-3-84"
+  },
+  {
+    "source": "ismail",
+    "relation": "mentioned_in",
+    "target": "quran-4-163"
+  },
+  {
+    "source": "ismail",
+    "relation": "mentioned_in",
+    "target": "quran-6-86"
+  },
+  {
+    "source": "ismail",
+    "relation": "mentioned_in",
+    "target": "quran-14-39"
+  },
+  {
+    "source": "ismail",
+    "relation": "mentioned_in",
+    "target": "quran-19-54"
+  },
+  {
+    "source": "ismail",
+    "relation": "mentioned_in",
+    "target": "quran-19-55"
+  },
+  {
+    "source": "ismail",
+    "relation": "mentioned_in",
+    "target": "quran-21-85"
+  },
+  {
+    "source": "ismail",
+    "relation": "mentioned_in",
+    "target": "quran-37-101"
+  },
+  {
+    "source": "ismail",
+    "relation": "mentioned_in",
+    "target": "quran-37-112"
+  },
+  {
+    "source": "ishaq",
+    "relation": "mentioned_in",
+    "target": "quran-2-133"
+  },
+  {
+    "source": "ishaq",
+    "relation": "mentioned_in",
+    "target": "quran-2-136"
+  },
+  {
+    "source": "ishaq",
+    "relation": "mentioned_in",
+    "target": "quran-2-140"
+  },
+  {
+    "source": "ishaq",
+    "relation": "mentioned_in",
+    "target": "quran-3-84"
+  },
+  {
+    "source": "ishaq",
+    "relation": "mentioned_in",
+    "target": "quran-4-163"
+  },
+  {
+    "source": "ishaq",
+    "relation": "mentioned_in",
+    "target": "quran-6-84"
+  },
+  {
+    "source": "ishaq",
+    "relation": "mentioned_in",
+    "target": "quran-11-71"
+  },
+  {
+    "source": "ishaq",
+    "relation": "mentioned_in",
+    "target": "quran-12-6"
+  },
+  {
+    "source": "ishaq",
+    "relation": "mentioned_in",
+    "target": "quran-12-38"
+  },
+  {
+    "source": "ishaq",
+    "relation": "mentioned_in",
+    "target": "quran-14-39"
+  },
+  {
+    "source": "ishaq",
+    "relation": "mentioned_in",
+    "target": "quran-19-49"
+  },
+  {
+    "source": "ishaq",
+    "relation": "mentioned_in",
+    "target": "quran-21-72"
+  },
+  {
+    "source": "ishaq",
+    "relation": "mentioned_in",
+    "target": "quran-29-27"
+  },
+  {
+    "source": "ishaq",
+    "relation": "mentioned_in",
+    "target": "quran-37-112"
+  },
+  {
+    "source": "ishaq",
+    "relation": "mentioned_in",
+    "target": "quran-38-45"
+  },
+  {
+    "source": "yaqub",
+    "relation": "mentioned_in",
+    "target": "quran-2-132"
+  },
+  {
+    "source": "yaqub",
+    "relation": "mentioned_in",
+    "target": "quran-2-133"
+  },
+  {
+    "source": "yaqub",
+    "relation": "mentioned_in",
+    "target": "quran-2-136"
+  },
+  {
+    "source": "yaqub",
+    "relation": "mentioned_in",
+    "target": "quran-2-140"
+  },
+  {
+    "source": "yaqub",
+    "relation": "mentioned_in",
+    "target": "quran-3-84"
+  },
+  {
+    "source": "yaqub",
+    "relation": "mentioned_in",
+    "target": "quran-4-163"
+  },
+  {
+    "source": "yaqub",
+    "relation": "mentioned_in",
+    "target": "quran-6-84"
+  },
+  {
+    "source": "yaqub",
+    "relation": "mentioned_in",
+    "target": "quran-11-71"
+  },
+  {
+    "source": "yaqub",
+    "relation": "mentioned_in",
+    "target": "quran-12-6"
+  },
+  {
+    "source": "yaqub",
+    "relation": "mentioned_in",
+    "target": "quran-12-38"
+  },
+  {
+    "source": "yaqub",
+    "relation": "mentioned_in",
+    "target": "quran-12-68"
+  },
+  {
+    "source": "yaqub",
+    "relation": "mentioned_in",
+    "target": "quran-19-6"
+  },
+  {
+    "source": "yaqub",
+    "relation": "mentioned_in",
+    "target": "quran-19-49"
+  },
+  {
+    "source": "yaqub",
+    "relation": "mentioned_in",
+    "target": "quran-21-72"
+  },
+  {
+    "source": "yaqub",
+    "relation": "mentioned_in",
+    "target": "quran-29-27"
+  },
+  {
+    "source": "yaqub",
+    "relation": "mentioned_in",
+    "target": "quran-38-45"
+  },
+  {
+    "source": "yusuf",
+    "relation": "mentioned_in",
+    "target": "quran-6-84"
+  },
+  {
+    "source": "yusuf",
+    "relation": "mentioned_in",
+    "target": "quran-12-4"
+  },
+  {
+    "source": "yusuf",
+    "relation": "mentioned_in",
+    "target": "quran-12-7"
+  },
+  {
+    "source": "yusuf",
+    "relation": "mentioned_in",
+    "target": "quran-12-8"
+  },
+  {
+    "source": "yusuf",
+    "relation": "mentioned_in",
+    "target": "quran-12-9"
+  },
+  {
+    "source": "yusuf",
+    "relation": "mentioned_in",
+    "target": "quran-12-10"
+  },
+  {
+    "source": "yusuf",
+    "relation": "mentioned_in",
+    "target": "quran-12-11"
+  },
+  {
+    "source": "yusuf",
+    "relation": "mentioned_in",
+    "target": "quran-12-17"
+  },
+  {
+    "source": "yusuf",
+    "relation": "mentioned_in",
+    "target": "quran-12-18"
+  },
+  {
+    "source": "yusuf",
+    "relation": "mentioned_in",
+    "target": "quran-12-20"
+  },
+  {
+    "source": "yusuf",
+    "relation": "mentioned_in",
+    "target": "quran-12-21"
+  },
+  {
+    "source": "yusuf",
+    "relation": "mentioned_in",
+    "target": "quran-12-29"
+  },
+  {
+    "source": "yusuf",
+    "relation": "mentioned_in",
+    "target": "quran-12-36"
+  },
+  {
+    "source": "yusuf",
+    "relation": "mentioned_in",
+    "target": "quran-12-46"
+  },
+  {
+    "source": "yusuf",
+    "relation": "mentioned_in",
+    "target": "quran-12-50"
+  },
+  {
+    "source": "yusuf",
+    "relation": "mentioned_in",
+    "target": "quran-12-51"
+  },
+  {
+    "source": "yusuf",
+    "relation": "mentioned_in",
+    "target": "quran-12-58"
+  },
+  {
+    "source": "yusuf",
+    "relation": "mentioned_in",
+    "target": "quran-12-69"
+  },
+  {
+    "source": "yusuf",
+    "relation": "mentioned_in",
+    "target": "quran-12-77"
+  },
+  {
+    "source": "yusuf",
+    "relation": "mentioned_in",
+    "target": "quran-12-84"
+  },
+  {
+    "source": "yusuf",
+    "relation": "mentioned_in",
+    "target": "quran-12-85"
+  },
+  {
+    "source": "yusuf",
+    "relation": "mentioned_in",
+    "target": "quran-12-87"
+  },
+  {
+    "source": "yusuf",
+    "relation": "mentioned_in",
+    "target": "quran-12-89"
+  },
+  {
+    "source": "yusuf",
+    "relation": "mentioned_in",
+    "target": "quran-12-94"
+  },
+  {
+    "source": "yusuf",
+    "relation": "mentioned_in",
+    "target": "quran-12-99"
+  },
+  {
+    "source": "yusuf",
+    "relation": "mentioned_in",
+    "target": "quran-40-34"
+  },
+  {
+    "source": "ayyub",
+    "relation": "mentioned_in",
+    "target": "quran-4-163"
+  },
+  {
+    "source": "ayyub",
+    "relation": "mentioned_in",
+    "target": "quran-6-84"
+  },
+  {
+    "source": "ayyub",
+    "relation": "mentioned_in",
+    "target": "quran-21-83"
+  },
+  {
+    "source": "ayyub",
+    "relation": "mentioned_in",
+    "target": "quran-21-84"
+  },
+  {
+    "source": "ayyub",
+    "relation": "mentioned_in",
+    "target": "quran-38-41"
+  },
+  {
+    "source": "ayyub",
+    "relation": "mentioned_in",
+    "target": "quran-38-44"
+  },
+  {
+    "source": "shuayb",
+    "relation": "mentioned_in",
+    "target": "quran-7-85"
+  },
+  {
+    "source": "shuayb",
+    "relation": "mentioned_in",
+    "target": "quran-7-88"
+  },
+  {
+    "source": "shuayb",
+    "relation": "mentioned_in",
+    "target": "quran-7-90"
+  },
+  {
+    "source": "shuayb",
+    "relation": "mentioned_in",
+    "target": "quran-7-92"
+  },
+  {
+    "source": "shuayb",
+    "relation": "mentioned_in",
+    "target": "quran-11-84"
+  },
+  {
+    "source": "shuayb",
+    "relation": "mentioned_in",
+    "target": "quran-11-87"
+  },
+  {
+    "source": "shuayb",
+    "relation": "mentioned_in",
+    "target": "quran-11-91"
+  },
+  {
+    "source": "shuayb",
+    "relation": "mentioned_in",
+    "target": "quran-11-94"
+  },
+  {
+    "source": "shuayb",
+    "relation": "mentioned_in",
+    "target": "quran-11-95"
+  },
+  {
+    "source": "shuayb",
+    "relation": "mentioned_in",
+    "target": "quran-26-177"
+  },
+  {
+    "source": "shuayb",
+    "relation": "mentioned_in",
+    "target": "quran-29-36"
+  },
+  {
+    "source": "musa",
+    "relation": "mentioned_in",
+    "target": "quran-2-51"
+  },
+  {
+    "source": "musa",
+    "relation": "mentioned_in",
+    "target": "quran-2-53"
+  },
+  {
+    "source": "musa",
+    "relation": "mentioned_in",
+    "target": "quran-2-54"
+  },
+  {
+    "source": "musa",
+    "relation": "mentioned_in",
+    "target": "quran-2-55"
+  },
+  {
+    "source": "musa",
+    "relation": "mentioned_in",
+    "target": "quran-2-60"
+  },
+  {
+    "source": "musa",
+    "relation": "mentioned_in",
+    "target": "quran-2-61"
+  },
+  {
+    "source": "musa",
+    "relation": "mentioned_in",
+    "target": "quran-2-67"
+  },
+  {
+    "source": "musa",
+    "relation": "mentioned_in",
+    "target": "quran-2-87"
+  },
+  {
+    "source": "musa",
+    "relation": "mentioned_in",
+    "target": "quran-2-92"
+  },
+  {
+    "source": "musa",
+    "relation": "mentioned_in",
+    "target": "quran-2-108"
+  },
+  {
+    "source": "musa",
+    "relation": "mentioned_in",
+    "target": "quran-2-136"
+  },
+  {
+    "source": "musa",
+    "relation": "mentioned_in",
+    "target": "quran-2-248"
+  },
+  {
+    "source": "musa",
+    "relation": "mentioned_in",
+    "target": "quran-3-84"
+  },
+  {
+    "source": "musa",
+    "relation": "mentioned_in",
+    "target": "quran-4-153"
+  },
+  {
+    "source": "musa",
+    "relation": "mentioned_in",
+    "target": "quran-4-164"
+  },
+  {
+    "source": "musa",
+    "relation": "mentioned_in",
+    "target": "quran-5-20"
+  },
+  {
+    "source": "musa",
+    "relation": "mentioned_in",
+    "target": "quran-5-22"
+  },
+  {
+    "source": "musa",
+    "relation": "mentioned_in",
+    "target": "quran-5-24"
+  },
+  {
+    "source": "musa",
+    "relation": "mentioned_in",
+    "target": "quran-6-84"
+  },
+  {
+    "source": "musa",
+    "relation": "mentioned_in",
+    "target": "quran-6-91"
+  },
+  {
+    "source": "musa",
+    "relation": "mentioned_in",
+    "target": "quran-6-154"
+  },
+  {
+    "source": "musa",
+    "relation": "mentioned_in",
+    "target": "quran-7-103"
+  },
+  {
+    "source": "musa",
+    "relation": "mentioned_in",
+    "target": "quran-7-104"
+  },
+  {
+    "source": "musa",
+    "relation": "mentioned_in",
+    "target": "quran-7-114"
+  },
+  {
+    "source": "musa",
+    "relation": "mentioned_in",
+    "target": "quran-7-115"
+  },
+  {
+    "source": "musa",
+    "relation": "mentioned_in",
+    "target": "quran-7-117"
+  },
+  {
+    "source": "musa",
+    "relation": "mentioned_in",
+    "target": "quran-7-120"
+  },
+  {
+    "source": "musa",
+    "relation": "mentioned_in",
+    "target": "quran-7-122"
+  },
+  {
+    "source": "musa",
+    "relation": "mentioned_in",
+    "target": "quran-7-127"
+  },
+  {
+    "source": "musa",
+    "relation": "mentioned_in",
+    "target": "quran-7-128"
+  },
+  {
+    "source": "musa",
+    "relation": "mentioned_in",
+    "target": "quran-7-130"
+  },
+  {
+    "source": "musa",
+    "relation": "mentioned_in",
+    "target": "quran-7-131"
+  },
+  {
+    "source": "musa",
+    "relation": "mentioned_in",
+    "target": "quran-7-134"
+  },
+  {
+    "source": "musa",
+    "relation": "mentioned_in",
+    "target": "quran-7-135"
+  },
+  {
+    "source": "musa",
+    "relation": "mentioned_in",
+    "target": "quran-7-136"
+  },
+  {
+    "source": "musa",
+    "relation": "mentioned_in",
+    "target": "quran-7-138"
+  },
+  {
+    "source": "musa",
+    "relation": "mentioned_in",
+    "target": "quran-7-140"
+  },
+  {
+    "source": "musa",
+    "relation": "mentioned_in",
+    "target": "quran-7-142"
+  },
+  {
+    "source": "musa",
+    "relation": "mentioned_in",
+    "target": "quran-7-143"
+  },
+  {
+    "source": "musa",
+    "relation": "mentioned_in",
+    "target": "quran-7-144"
+  },
+  {
+    "source": "musa",
+    "relation": "mentioned_in",
+    "target": "quran-7-148"
+  },
+  {
+    "source": "musa",
+    "relation": "mentioned_in",
+    "target": "quran-7-150"
+  },
+  {
+    "source": "musa",
+    "relation": "mentioned_in",
+    "target": "quran-7-152"
+  },
+  {
+    "source": "musa",
+    "relation": "mentioned_in",
+    "target": "quran-7-154"
+  },
+  {
+    "source": "musa",
+    "relation": "mentioned_in",
+    "target": "quran-7-155"
+  },
+  {
+    "source": "musa",
+    "relation": "mentioned_in",
+    "target": "quran-7-160"
+  },
+  {
+    "source": "musa",
+    "relation": "mentioned_in",
+    "target": "quran-10-75"
+  },
+  {
+    "source": "musa",
+    "relation": "mentioned_in",
+    "target": "quran-10-77"
+  },
+  {
+    "source": "musa",
+    "relation": "mentioned_in",
+    "target": "quran-10-80"
+  },
+  {
+    "source": "musa",
+    "relation": "mentioned_in",
+    "target": "quran-10-81"
+  },
+  {
+    "source": "musa",
+    "relation": "mentioned_in",
+    "target": "quran-10-83"
+  },
+  {
+    "source": "musa",
+    "relation": "mentioned_in",
+    "target": "quran-10-84"
+  },
+  {
+    "source": "musa",
+    "relation": "mentioned_in",
+    "target": "quran-10-86"
+  },
+  {
+    "source": "musa",
+    "relation": "mentioned_in",
+    "target": "quran-10-87"
+  },
+  {
+    "source": "musa",
+    "relation": "mentioned_in",
+    "target": "quran-10-88"
+  },
+  {
+    "source": "musa",
+    "relation": "mentioned_in",
+    "target": "quran-11-96"
+  },
+  {
+    "source": "musa",
+    "relation": "mentioned_in",
+    "target": "quran-11-97"
+  },
+  {
+    "source": "musa",
+    "relation": "mentioned_in",
+    "target": "quran-14-5"
+  },
+  {
+    "source": "musa",
+    "relation": "mentioned_in",
+    "target": "quran-14-6"
+  },
+  {
+    "source": "musa",
+    "relation": "mentioned_in",
+    "target": "quran-17-2"
+  },
+  {
+    "source": "musa",
+    "relation": "mentioned_in",
+    "target": "quran-17-101"
+  },
+  {
+    "source": "musa",
+    "relation": "mentioned_in",
+    "target": "quran-18-60"
+  },
+  {
+    "source": "musa",
+    "relation": "mentioned_in",
+    "target": "quran-19-51"
+  },
+  {
+    "source": "musa",
+    "relation": "mentioned_in",
+    "target": "quran-19-53"
+  },
+  {
+    "source": "musa",
+    "relation": "mentioned_in",
+    "target": "quran-20-9"
+  },
+  {
+    "source": "musa",
+    "relation": "mentioned_in",
+    "target": "quran-20-11"
+  },
+  {
+    "source": "musa",
+    "relation": "mentioned_in",
+    "target": "quran-20-17"
+  },
+  {
+    "source": "musa",
+    "relation": "mentioned_in",
+    "target": "quran-20-19"
+  },
+  {
+    "source": "musa",
+    "relation": "mentioned_in",
+    "target": "quran-20-36"
+  },
+  {
+    "source": "musa",
+    "relation": "mentioned_in",
+    "target": "quran-20-40"
+  },
+  {
+    "source": "musa",
+    "relation": "mentioned_in",
+    "target": "quran-20-49"
+  },
+  {
+    "source": "musa",
+    "relation": "mentioned_in",
+    "target": "quran-20-57"
+  },
+  {
+    "source": "musa",
+    "relation": "mentioned_in",
+    "target": "quran-20-65"
+  },
+  {
+    "source": "musa",
+    "relation": "mentioned_in",
+    "target": "quran-20-70"
+  },
+  {
+    "source": "musa",
+    "relation": "mentioned_in",
+    "target": "quran-20-77"
+  },
+  {
+    "source": "musa",
+    "relation": "mentioned_in",
+    "target": "quran-20-80"
+  },
+  {
+    "source": "musa",
+    "relation": "mentioned_in",
+    "target": "quran-20-83"
+  },
+  {
+    "source": "musa",
+    "relation": "mentioned_in",
+    "target": "quran-20-86"
+  },
+  {
+    "source": "musa",
+    "relation": "mentioned_in",
+    "target": "quran-20-88"
+  },
+  {
+    "source": "musa",
+    "relation": "mentioned_in",
+    "target": "quran-20-91"
+  },
+  {
+    "source": "musa",
+    "relation": "mentioned_in",
+    "target": "quran-20-94"
+  },
+  {
+    "source": "musa",
+    "relation": "mentioned_in",
+    "target": "quran-23-45"
+  },
+  {
+    "source": "musa",
+    "relation": "mentioned_in",
+    "target": "quran-25-35"
+  },
+  {
+    "source": "musa",
+    "relation": "mentioned_in",
+    "target": "quran-26-10"
+  },
+  {
+    "source": "musa",
+    "relation": "mentioned_in",
+    "target": "quran-26-43"
+  },
+  {
+    "source": "musa",
+    "relation": "mentioned_in",
+    "target": "quran-26-48"
+  },
+  {
+    "source": "musa",
+    "relation": "mentioned_in",
+    "target": "quran-27-7"
+  },
+  {
+    "source": "musa",
+    "relation": "mentioned_in",
+    "target": "quran-27-9"
+  },
+  {
+    "source": "musa",
+    "relation": "mentioned_in",
+    "target": "quran-28-3"
+  },
+  {
+    "source": "musa",
+    "relation": "mentioned_in",
+    "target": "quran-28-7"
+  },
+  {
+    "source": "musa",
+    "relation": "mentioned_in",
+    "target": "quran-28-10"
+  },
+  {
+    "source": "musa",
+    "relation": "mentioned_in",
+    "target": "quran-28-15"
+  },
+  {
+    "source": "musa",
+    "relation": "mentioned_in",
+    "target": "quran-28-18"
+  },
+  {
+    "source": "musa",
+    "relation": "mentioned_in",
+    "target": "quran-28-19"
+  },
+  {
+    "source": "musa",
+    "relation": "mentioned_in",
+    "target": "quran-28-20"
+  },
+  {
+    "source": "musa",
+    "relation": "mentioned_in",
+    "target": "quran-28-21"
+  },
+  {
+    "source": "musa",
+    "relation": "mentioned_in",
+    "target": "quran-28-25"
+  },
+  {
+    "source": "musa",
+    "relation": "mentioned_in",
+    "target": "quran-28-29"
+  },
+  {
+    "source": "musa",
+    "relation": "mentioned_in",
+    "target": "quran-28-30"
+  },
+  {
+    "source": "musa",
+    "relation": "mentioned_in",
+    "target": "quran-28-31"
+  },
+  {
+    "source": "musa",
+    "relation": "mentioned_in",
+    "target": "quran-28-33"
+  },
+  {
+    "source": "musa",
+    "relation": "mentioned_in",
+    "target": "quran-28-34"
+  },
+  {
+    "source": "musa",
+    "relation": "mentioned_in",
+    "target": "quran-28-36"
+  },
+  {
+    "source": "musa",
+    "relation": "mentioned_in",
+    "target": "quran-28-37"
+  },
+  {
+    "source": "musa",
+    "relation": "mentioned_in",
+    "target": "quran-28-38"
+  },
+  {
+    "source": "musa",
+    "relation": "mentioned_in",
+    "target": "quran-28-43"
+  },
+  {
+    "source": "musa",
+    "relation": "mentioned_in",
+    "target": "quran-28-44"
+  },
+  {
+    "source": "musa",
+    "relation": "mentioned_in",
+    "target": "quran-28-48"
+  },
+  {
+    "source": "musa",
+    "relation": "mentioned_in",
+    "target": "quran-29-39"
+  },
+  {
+    "source": "musa",
+    "relation": "mentioned_in",
+    "target": "quran-32-23"
+  },
+  {
+    "source": "musa",
+    "relation": "mentioned_in",
+    "target": "quran-33-7"
+  },
+  {
+    "source": "musa",
+    "relation": "mentioned_in",
+    "target": "quran-37-114"
+  },
+  {
+    "source": "musa",
+    "relation": "mentioned_in",
+    "target": "quran-40-23"
+  },
+  {
+    "source": "musa",
+    "relation": "mentioned_in",
+    "target": "quran-40-26"
+  },
+  {
+    "source": "musa",
+    "relation": "mentioned_in",
+    "target": "quran-40-27"
+  },
+  {
+    "source": "musa",
+    "relation": "mentioned_in",
+    "target": "quran-41-45"
+  },
+  {
+    "source": "musa",
+    "relation": "mentioned_in",
+    "target": "quran-42-13"
+  },
+  {
+    "source": "musa",
+    "relation": "mentioned_in",
+    "target": "quran-43-46"
+  },
+  {
+    "source": "musa",
+    "relation": "mentioned_in",
+    "target": "quran-44-17"
+  },
+  {
+    "source": "musa",
+    "relation": "mentioned_in",
+    "target": "quran-46-12"
+  },
+  {
+    "source": "musa",
+    "relation": "mentioned_in",
+    "target": "quran-51-38"
+  },
+  {
+    "source": "musa",
+    "relation": "mentioned_in",
+    "target": "quran-53-36"
+  },
+  {
+    "source": "musa",
+    "relation": "mentioned_in",
+    "target": "quran-61-5"
+  },
+  {
+    "source": "musa",
+    "relation": "mentioned_in",
+    "target": "quran-73-15"
+  },
+  {
+    "source": "musa",
+    "relation": "mentioned_in",
+    "target": "quran-79-15"
+  },
+  {
+    "source": "musa",
+    "relation": "mentioned_in",
+    "target": "quran-87-19"
+  },
+  {
+    "source": "harun",
+    "relation": "mentioned_in",
+    "target": "quran-4-163"
+  },
+  {
+    "source": "harun",
+    "relation": "mentioned_in",
+    "target": "quran-6-84"
+  },
+  {
+    "source": "harun",
+    "relation": "mentioned_in",
+    "target": "quran-7-122"
+  },
+  {
+    "source": "harun",
+    "relation": "mentioned_in",
+    "target": "quran-7-142"
+  },
+  {
+    "source": "harun",
+    "relation": "mentioned_in",
+    "target": "quran-7-150"
+  },
+  {
+    "source": "harun",
+    "relation": "mentioned_in",
+    "target": "quran-7-151"
+  },
+  {
+    "source": "harun",
+    "relation": "mentioned_in",
+    "target": "quran-10-75"
+  },
+  {
+    "source": "harun",
+    "relation": "mentioned_in",
+    "target": "quran-19-53"
+  },
+  {
+    "source": "harun",
+    "relation": "mentioned_in",
+    "target": "quran-20-30"
+  },
+  {
+    "source": "harun",
+    "relation": "mentioned_in",
+    "target": "quran-20-70"
+  },
+  {
+    "source": "harun",
+    "relation": "mentioned_in",
+    "target": "quran-20-90"
+  },
+  {
+    "source": "harun",
+    "relation": "mentioned_in",
+    "target": "quran-20-92"
+  },
+  {
+    "source": "harun",
+    "relation": "mentioned_in",
+    "target": "quran-21-48"
+  },
+  {
+    "source": "harun",
+    "relation": "mentioned_in",
+    "target": "quran-23-45"
+  },
+  {
+    "source": "harun",
+    "relation": "mentioned_in",
+    "target": "quran-25-35"
+  },
+  {
+    "source": "harun",
+    "relation": "mentioned_in",
+    "target": "quran-26-13"
+  },
+  {
+    "source": "harun",
+    "relation": "mentioned_in",
+    "target": "quran-26-48"
+  },
+  {
+    "source": "harun",
+    "relation": "mentioned_in",
+    "target": "quran-28-34"
+  },
+  {
+    "source": "harun",
+    "relation": "mentioned_in",
+    "target": "quran-28-35"
+  },
+  {
+    "source": "harun",
+    "relation": "mentioned_in",
+    "target": "quran-37-114"
+  },
+  {
+    "source": "harun",
+    "relation": "mentioned_in",
+    "target": "quran-37-120"
+  },
+  {
+    "source": "dhul-kifl",
+    "relation": "mentioned_in",
+    "target": "quran-21-85"
+  },
+  {
+    "source": "dhul-kifl",
+    "relation": "mentioned_in",
+    "target": "quran-38-48"
+  },
+  {
+    "source": "dawud",
+    "relation": "mentioned_in",
+    "target": "quran-2-251"
+  },
+  {
+    "source": "dawud",
+    "relation": "mentioned_in",
+    "target": "quran-4-163"
+  },
+  {
+    "source": "dawud",
+    "relation": "mentioned_in",
+    "target": "quran-5-78"
+  },
+  {
+    "source": "dawud",
+    "relation": "mentioned_in",
+    "target": "quran-6-84"
+  },
+  {
+    "source": "dawud",
+    "relation": "mentioned_in",
+    "target": "quran-17-55"
+  },
+  {
+    "source": "dawud",
+    "relation": "mentioned_in",
+    "target": "quran-21-78"
+  },
+  {
+    "source": "dawud",
+    "relation": "mentioned_in",
+    "target": "quran-21-79"
+  },
+  {
+    "source": "dawud",
+    "relation": "mentioned_in",
+    "target": "quran-27-15"
+  },
+  {
+    "source": "dawud",
+    "relation": "mentioned_in",
+    "target": "quran-27-16"
+  },
+  {
+    "source": "dawud",
+    "relation": "mentioned_in",
+    "target": "quran-34-10"
+  },
+  {
+    "source": "dawud",
+    "relation": "mentioned_in",
+    "target": "quran-34-13"
+  },
+  {
+    "source": "dawud",
+    "relation": "mentioned_in",
+    "target": "quran-38-17"
+  },
+  {
+    "source": "dawud",
+    "relation": "mentioned_in",
+    "target": "quran-38-20"
+  },
+  {
+    "source": "dawud",
+    "relation": "mentioned_in",
+    "target": "quran-38-22"
+  },
+  {
+    "source": "dawud",
+    "relation": "mentioned_in",
+    "target": "quran-38-24"
+  },
+  {
+    "source": "dawud",
+    "relation": "mentioned_in",
+    "target": "quran-38-26"
+  },
+  {
+    "source": "sulayman",
+    "relation": "mentioned_in",
+    "target": "quran-2-102"
+  },
+  {
+    "source": "sulayman",
+    "relation": "mentioned_in",
+    "target": "quran-4-163"
+  },
+  {
+    "source": "sulayman",
+    "relation": "mentioned_in",
+    "target": "quran-6-84"
+  },
+  {
+    "source": "sulayman",
+    "relation": "mentioned_in",
+    "target": "quran-21-78"
+  },
+  {
+    "source": "sulayman",
+    "relation": "mentioned_in",
+    "target": "quran-21-79"
+  },
+  {
+    "source": "sulayman",
+    "relation": "mentioned_in",
+    "target": "quran-21-81"
+  },
+  {
+    "source": "sulayman",
+    "relation": "mentioned_in",
+    "target": "quran-21-82"
+  },
+  {
+    "source": "sulayman",
+    "relation": "mentioned_in",
+    "target": "quran-27-15"
+  },
+  {
+    "source": "sulayman",
+    "relation": "mentioned_in",
+    "target": "quran-27-16"
+  },
+  {
+    "source": "sulayman",
+    "relation": "mentioned_in",
+    "target": "quran-27-17"
+  },
+  {
+    "source": "sulayman",
+    "relation": "mentioned_in",
+    "target": "quran-27-18"
+  },
+  {
+    "source": "sulayman",
+    "relation": "mentioned_in",
+    "target": "quran-27-19"
+  },
+  {
+    "source": "sulayman",
+    "relation": "mentioned_in",
+    "target": "quran-27-20"
+  },
+  {
+    "source": "sulayman",
+    "relation": "mentioned_in",
+    "target": "quran-27-21"
+  },
+  {
+    "source": "sulayman",
+    "relation": "mentioned_in",
+    "target": "quran-27-22"
+  },
+  {
+    "source": "sulayman",
+    "relation": "mentioned_in",
+    "target": "quran-27-23"
+  },
+  {
+    "source": "sulayman",
+    "relation": "mentioned_in",
+    "target": "quran-27-24"
+  },
+  {
+    "source": "sulayman",
+    "relation": "mentioned_in",
+    "target": "quran-27-27"
+  },
+  {
+    "source": "sulayman",
+    "relation": "mentioned_in",
+    "target": "quran-27-28"
+  },
+  {
+    "source": "sulayman",
+    "relation": "mentioned_in",
+    "target": "quran-27-29"
+  },
+  {
+    "source": "sulayman",
+    "relation": "mentioned_in",
+    "target": "quran-27-30"
+  },
+  {
+    "source": "sulayman",
+    "relation": "mentioned_in",
+    "target": "quran-27-36"
+  },
+  {
+    "source": "sulayman",
+    "relation": "mentioned_in",
+    "target": "quran-27-44"
+  },
+  {
+    "source": "sulayman",
+    "relation": "mentioned_in",
+    "target": "quran-34-12"
+  },
+  {
+    "source": "sulayman",
+    "relation": "mentioned_in",
+    "target": "quran-34-13"
+  },
+  {
+    "source": "sulayman",
+    "relation": "mentioned_in",
+    "target": "quran-38-30"
+  },
+  {
+    "source": "sulayman",
+    "relation": "mentioned_in",
+    "target": "quran-38-34"
+  },
+  {
+    "source": "sulayman",
+    "relation": "mentioned_in",
+    "target": "quran-38-35"
+  },
+  {
+    "source": "sulayman",
+    "relation": "mentioned_in",
+    "target": "quran-38-40"
+  },
+  {
+    "source": "ilyas",
+    "relation": "mentioned_in",
+    "target": "quran-6-85"
+  },
+  {
+    "source": "ilyas",
+    "relation": "mentioned_in",
+    "target": "quran-37-123"
+  },
+  {
+    "source": "ilyas",
+    "relation": "mentioned_in",
+    "target": "quran-37-124"
+  },
+  {
+    "source": "ilyas",
+    "relation": "mentioned_in",
+    "target": "quran-37-125"
+  },
+  {
+    "source": "ilyas",
+    "relation": "mentioned_in",
+    "target": "quran-37-126"
+  },
+  {
+    "source": "ilyas",
+    "relation": "mentioned_in",
+    "target": "quran-37-127"
+  },
+  {
+    "source": "ilyas",
+    "relation": "mentioned_in",
+    "target": "quran-37-128"
+  },
+  {
+    "source": "ilyas",
+    "relation": "mentioned_in",
+    "target": "quran-37-129"
+  },
+  {
+    "source": "ilyas",
+    "relation": "mentioned_in",
+    "target": "quran-37-130"
+  },
+  {
+    "source": "alyasa",
+    "relation": "mentioned_in",
+    "target": "quran-6-86"
+  },
+  {
+    "source": "alyasa",
+    "relation": "mentioned_in",
+    "target": "quran-38-48"
+  },
+  {
+    "source": "yunus",
+    "relation": "mentioned_in",
+    "target": "quran-4-163"
+  },
+  {
+    "source": "yunus",
+    "relation": "mentioned_in",
+    "target": "quran-6-86"
+  },
+  {
+    "source": "yunus",
+    "relation": "mentioned_in",
+    "target": "quran-10-98"
+  },
+  {
+    "source": "yunus",
+    "relation": "mentioned_in",
+    "target": "quran-21-87"
+  },
+  {
+    "source": "yunus",
+    "relation": "mentioned_in",
+    "target": "quran-21-88"
+  },
+  {
+    "source": "yunus",
+    "relation": "mentioned_in",
+    "target": "quran-37-139"
+  },
+  {
+    "source": "yunus",
+    "relation": "mentioned_in",
+    "target": "quran-37-140"
+  },
+  {
+    "source": "yunus",
+    "relation": "mentioned_in",
+    "target": "quran-37-142"
+  },
+  {
+    "source": "yunus",
+    "relation": "mentioned_in",
+    "target": "quran-37-143"
+  },
+  {
+    "source": "yunus",
+    "relation": "mentioned_in",
+    "target": "quran-37-144"
+  },
+  {
+    "source": "yunus",
+    "relation": "mentioned_in",
+    "target": "quran-37-145"
+  },
+  {
+    "source": "yunus",
+    "relation": "mentioned_in",
+    "target": "quran-68-48"
+  },
+  {
+    "source": "zakariya",
+    "relation": "mentioned_in",
+    "target": "quran-3-37"
+  },
+  {
+    "source": "zakariya",
+    "relation": "mentioned_in",
+    "target": "quran-3-38"
+  },
+  {
+    "source": "zakariya",
+    "relation": "mentioned_in",
+    "target": "quran-6-85"
+  },
+  {
+    "source": "zakariya",
+    "relation": "mentioned_in",
+    "target": "quran-19-2"
+  },
+  {
+    "source": "zakariya",
+    "relation": "mentioned_in",
+    "target": "quran-19-7"
+  },
+  {
+    "source": "zakariya",
+    "relation": "mentioned_in",
+    "target": "quran-19-8"
+  },
+  {
+    "source": "zakariya",
+    "relation": "mentioned_in",
+    "target": "quran-19-9"
+  },
+  {
+    "source": "zakariya",
+    "relation": "mentioned_in",
+    "target": "quran-19-10"
+  },
+  {
+    "source": "zakariya",
+    "relation": "mentioned_in",
+    "target": "quran-19-11"
+  },
+  {
+    "source": "zakariya",
+    "relation": "mentioned_in",
+    "target": "quran-21-89"
+  },
+  {
+    "source": "zakariya",
+    "relation": "mentioned_in",
+    "target": "quran-21-90"
+  },
+  {
+    "source": "yahya",
+    "relation": "mentioned_in",
+    "target": "quran-3-39"
+  },
+  {
+    "source": "yahya",
+    "relation": "mentioned_in",
+    "target": "quran-6-85"
+  },
+  {
+    "source": "yahya",
+    "relation": "mentioned_in",
+    "target": "quran-19-7"
+  },
+  {
+    "source": "yahya",
+    "relation": "mentioned_in",
+    "target": "quran-19-12"
+  },
+  {
+    "source": "yahya",
+    "relation": "mentioned_in",
+    "target": "quran-19-13"
+  },
+  {
+    "source": "yahya",
+    "relation": "mentioned_in",
+    "target": "quran-19-15"
+  },
+  {
+    "source": "yahya",
+    "relation": "mentioned_in",
+    "target": "quran-21-90"
+  },
+  {
+    "source": "isa",
+    "relation": "mentioned_in",
+    "target": "quran-2-87"
+  },
+  {
+    "source": "isa",
+    "relation": "mentioned_in",
+    "target": "quran-2-136"
+  },
+  {
+    "source": "isa",
+    "relation": "mentioned_in",
+    "target": "quran-2-253"
+  },
+  {
+    "source": "isa",
+    "relation": "mentioned_in",
+    "target": "quran-3-45"
+  },
+  {
+    "source": "isa",
+    "relation": "mentioned_in",
+    "target": "quran-3-52"
+  },
+  {
+    "source": "isa",
+    "relation": "mentioned_in",
+    "target": "quran-3-55"
+  },
+  {
+    "source": "isa",
+    "relation": "mentioned_in",
+    "target": "quran-3-59"
+  },
+  {
+    "source": "isa",
+    "relation": "mentioned_in",
+    "target": "quran-3-84"
+  },
+  {
+    "source": "isa",
+    "relation": "mentioned_in",
+    "target": "quran-4-157"
+  },
+  {
+    "source": "isa",
+    "relation": "mentioned_in",
+    "target": "quran-4-163"
+  },
+  {
+    "source": "isa",
+    "relation": "mentioned_in",
+    "target": "quran-4-171"
+  },
+  {
+    "source": "isa",
+    "relation": "mentioned_in",
+    "target": "quran-5-17"
+  },
+  {
+    "source": "isa",
+    "relation": "mentioned_in",
+    "target": "quran-5-46"
+  },
+  {
+    "source": "isa",
+    "relation": "mentioned_in",
+    "target": "quran-5-72"
+  },
+  {
+    "source": "isa",
+    "relation": "mentioned_in",
+    "target": "quran-5-75"
+  },
+  {
+    "source": "isa",
+    "relation": "mentioned_in",
+    "target": "quran-5-78"
+  },
+  {
+    "source": "isa",
+    "relation": "mentioned_in",
+    "target": "quran-5-110"
+  },
+  {
+    "source": "isa",
+    "relation": "mentioned_in",
+    "target": "quran-5-112"
+  },
+  {
+    "source": "isa",
+    "relation": "mentioned_in",
+    "target": "quran-5-114"
+  },
+  {
+    "source": "isa",
+    "relation": "mentioned_in",
+    "target": "quran-5-116"
+  },
+  {
+    "source": "isa",
+    "relation": "mentioned_in",
+    "target": "quran-6-85"
+  },
+  {
+    "source": "isa",
+    "relation": "mentioned_in",
+    "target": "quran-9-31"
+  },
+  {
+    "source": "isa",
+    "relation": "mentioned_in",
+    "target": "quran-19-34"
+  },
+  {
+    "source": "isa",
+    "relation": "mentioned_in",
+    "target": "quran-23-50"
+  },
+  {
+    "source": "isa",
+    "relation": "mentioned_in",
+    "target": "quran-33-7"
+  },
+  {
+    "source": "isa",
+    "relation": "mentioned_in",
+    "target": "quran-42-13"
+  },
+  {
+    "source": "isa",
+    "relation": "mentioned_in",
+    "target": "quran-43-63"
+  },
+  {
+    "source": "isa",
+    "relation": "mentioned_in",
+    "target": "quran-57-27"
+  },
+  {
+    "source": "isa",
+    "relation": "mentioned_in",
+    "target": "quran-61-6"
+  },
+  {
+    "source": "isa",
+    "relation": "mentioned_in",
+    "target": "quran-61-14"
+  },
+  {
+    "source": "prophet-muhammad",
+    "relation": "mentioned_in",
+    "target": "quran-3-144"
+  },
+  {
+    "source": "prophet-muhammad",
+    "relation": "mentioned_in",
+    "target": "quran-33-40"
+  },
+  {
+    "source": "prophet-muhammad",
+    "relation": "mentioned_in",
+    "target": "quran-47-2"
+  },
+  {
+    "source": "prophet-muhammad",
+    "relation": "mentioned_in",
+    "target": "quran-48-29"
+  },
+  {
+    "source": "idris",
+    "relation": "child_of",
+    "target": "adam"
+  },
+  {
+    "source": "ibrahim",
+    "relation": "child_of",
+    "target": "nuh"
+  },
+  {
+    "source": "ismail",
+    "relation": "child_of",
+    "target": "ibrahim"
+  },
+  {
+    "source": "ishaq",
+    "relation": "child_of",
+    "target": "ibrahim"
+  },
+  {
+    "source": "yaqub",
+    "relation": "child_of",
+    "target": "ishaq"
+  },
+  {
+    "source": "yusuf",
+    "relation": "child_of",
+    "target": "yaqub"
+  },
+  {
+    "source": "sulayman",
+    "relation": "child_of",
+    "target": "dawud"
+  },
+  {
+    "source": "yahya",
+    "relation": "child_of",
+    "target": "zakariya"
+  },
+  {
+    "source": "ismail",
+    "relation": "sibling_of",
+    "target": "ishaq"
+  },
+  {
+    "source": "ibrahim",
+    "relation": "shared_event_with",
+    "target": "ismail"
+  },
+  {
+    "source": "lut",
+    "relation": "shared_event_with",
+    "target": "ibrahim"
+  },
+  {
+    "source": "ishaq",
+    "relation": "shared_event_with",
+    "target": "ibrahim"
+  },
+  {
+    "source": "yaqub",
+    "relation": "shared_event_with",
+    "target": "yusuf"
+  },
+  {
+    "source": "musa",
+    "relation": "shared_event_with",
+    "target": "harun"
+  },
+  {
+    "source": "sulayman",
+    "relation": "shared_event_with",
+    "target": "dawud"
+  },
+  {
+    "source": "zakariya",
+    "relation": "shared_event_with",
+    "target": "yahya"
+  },
+  {
+    "source": "yahya",
+    "relation": "shared_event_with",
+    "target": "isa"
+  },
+  {
+    "source": "adam",
+    "relation": "co_mentioned_in_quran",
+    "target": "nuh"
+  },
+  {
+    "source": "adam",
+    "relation": "co_mentioned_in_quran",
+    "target": "ibrahim"
+  },
+  {
+    "source": "adam",
+    "relation": "co_mentioned_in_quran",
+    "target": "isa"
+  },
+  {
+    "source": "idris",
+    "relation": "co_mentioned_in_quran",
+    "target": "ismail"
+  },
+  {
+    "source": "idris",
+    "relation": "co_mentioned_in_quran",
+    "target": "dhul-kifl"
+  },
+  {
+    "source": "nuh",
+    "relation": "co_mentioned_in_quran",
+    "target": "hud"
+  },
+  {
+    "source": "nuh",
+    "relation": "co_mentioned_in_quran",
+    "target": "salih"
+  },
+  {
+    "source": "nuh",
+    "relation": "co_mentioned_in_quran",
+    "target": "ibrahim"
+  },
+  {
+    "source": "nuh",
+    "relation": "co_mentioned_in_quran",
+    "target": "lut"
+  },
+  {
+    "source": "nuh",
+    "relation": "co_mentioned_in_quran",
+    "target": "ismail"
+  },
+  {
+    "source": "nuh",
+    "relation": "co_mentioned_in_quran",
+    "target": "ishaq"
+  },
+  {
+    "source": "nuh",
+    "relation": "co_mentioned_in_quran",
+    "target": "yaqub"
+  },
+  {
+    "source": "nuh",
+    "relation": "co_mentioned_in_quran",
+    "target": "yusuf"
+  },
+  {
+    "source": "nuh",
+    "relation": "co_mentioned_in_quran",
+    "target": "ayyub"
+  },
+  {
+    "source": "nuh",
+    "relation": "co_mentioned_in_quran",
+    "target": "musa"
+  },
+  {
+    "source": "nuh",
+    "relation": "co_mentioned_in_quran",
+    "target": "harun"
+  },
+  {
+    "source": "nuh",
+    "relation": "co_mentioned_in_quran",
+    "target": "dawud"
+  },
+  {
+    "source": "nuh",
+    "relation": "co_mentioned_in_quran",
+    "target": "sulayman"
+  },
+  {
+    "source": "nuh",
+    "relation": "co_mentioned_in_quran",
+    "target": "yunus"
+  },
+  {
+    "source": "nuh",
+    "relation": "co_mentioned_in_quran",
+    "target": "isa"
+  },
+  {
+    "source": "hud",
+    "relation": "co_mentioned_in_quran",
+    "target": "salih"
+  },
+  {
+    "source": "hud",
+    "relation": "co_mentioned_in_quran",
+    "target": "ibrahim"
+  },
+  {
+    "source": "hud",
+    "relation": "co_mentioned_in_quran",
+    "target": "lut"
+  },
+  {
+    "source": "salih",
+    "relation": "co_mentioned_in_quran",
+    "target": "ibrahim"
+  },
+  {
+    "source": "salih",
+    "relation": "co_mentioned_in_quran",
+    "target": "lut"
+  },
+  {
+    "source": "ibrahim",
+    "relation": "co_mentioned_in_quran",
+    "target": "lut"
+  },
+  {
+    "source": "ibrahim",
+    "relation": "co_mentioned_in_quran",
+    "target": "ismail"
+  },
+  {
+    "source": "ibrahim",
+    "relation": "co_mentioned_in_quran",
+    "target": "ishaq"
+  },
+  {
+    "source": "ibrahim",
+    "relation": "co_mentioned_in_quran",
+    "target": "yaqub"
+  },
+  {
+    "source": "ibrahim",
+    "relation": "co_mentioned_in_quran",
+    "target": "ayyub"
+  },
+  {
+    "source": "ibrahim",
+    "relation": "co_mentioned_in_quran",
+    "target": "musa"
+  },
+  {
+    "source": "ibrahim",
+    "relation": "co_mentioned_in_quran",
+    "target": "harun"
+  },
+  {
+    "source": "ibrahim",
+    "relation": "co_mentioned_in_quran",
+    "target": "dawud"
+  },
+  {
+    "source": "ibrahim",
+    "relation": "co_mentioned_in_quran",
+    "target": "sulayman"
+  },
+  {
+    "source": "ibrahim",
+    "relation": "co_mentioned_in_quran",
+    "target": "yunus"
+  },
+  {
+    "source": "ibrahim",
+    "relation": "co_mentioned_in_quran",
+    "target": "isa"
+  },
+  {
+    "source": "lut",
+    "relation": "co_mentioned_in_quran",
+    "target": "ismail"
+  },
+  {
+    "source": "lut",
+    "relation": "co_mentioned_in_quran",
+    "target": "alyasa"
+  },
+  {
+    "source": "lut",
+    "relation": "co_mentioned_in_quran",
+    "target": "yunus"
+  },
+  {
+    "source": "ismail",
+    "relation": "co_mentioned_in_quran",
+    "target": "ishaq"
+  },
+  {
+    "source": "ismail",
+    "relation": "co_mentioned_in_quran",
+    "target": "yaqub"
+  },
+  {
+    "source": "ismail",
+    "relation": "co_mentioned_in_quran",
+    "target": "ayyub"
+  },
+  {
+    "source": "ismail",
+    "relation": "co_mentioned_in_quran",
+    "target": "musa"
+  },
+  {
+    "source": "ismail",
+    "relation": "co_mentioned_in_quran",
+    "target": "harun"
+  },
+  {
+    "source": "ismail",
+    "relation": "co_mentioned_in_quran",
+    "target": "dhul-kifl"
+  },
+  {
+    "source": "ismail",
+    "relation": "co_mentioned_in_quran",
+    "target": "dawud"
+  },
+  {
+    "source": "ismail",
+    "relation": "co_mentioned_in_quran",
+    "target": "sulayman"
+  },
+  {
+    "source": "ismail",
+    "relation": "co_mentioned_in_quran",
+    "target": "alyasa"
+  },
+  {
+    "source": "ismail",
+    "relation": "co_mentioned_in_quran",
+    "target": "yunus"
+  },
+  {
+    "source": "ismail",
+    "relation": "co_mentioned_in_quran",
+    "target": "isa"
+  },
+  {
+    "source": "ishaq",
+    "relation": "co_mentioned_in_quran",
+    "target": "yaqub"
+  },
+  {
+    "source": "ishaq",
+    "relation": "co_mentioned_in_quran",
+    "target": "yusuf"
+  },
+  {
+    "source": "ishaq",
+    "relation": "co_mentioned_in_quran",
+    "target": "ayyub"
+  },
+  {
+    "source": "ishaq",
+    "relation": "co_mentioned_in_quran",
+    "target": "musa"
+  },
+  {
+    "source": "ishaq",
+    "relation": "co_mentioned_in_quran",
+    "target": "harun"
+  },
+  {
+    "source": "ishaq",
+    "relation": "co_mentioned_in_quran",
+    "target": "dawud"
+  },
+  {
+    "source": "ishaq",
+    "relation": "co_mentioned_in_quran",
+    "target": "sulayman"
+  },
+  {
+    "source": "ishaq",
+    "relation": "co_mentioned_in_quran",
+    "target": "yunus"
+  },
+  {
+    "source": "ishaq",
+    "relation": "co_mentioned_in_quran",
+    "target": "isa"
+  },
+  {
+    "source": "yaqub",
+    "relation": "co_mentioned_in_quran",
+    "target": "yusuf"
+  },
+  {
+    "source": "yaqub",
+    "relation": "co_mentioned_in_quran",
+    "target": "ayyub"
+  },
+  {
+    "source": "yaqub",
+    "relation": "co_mentioned_in_quran",
+    "target": "musa"
+  },
+  {
+    "source": "yaqub",
+    "relation": "co_mentioned_in_quran",
+    "target": "harun"
+  },
+  {
+    "source": "yaqub",
+    "relation": "co_mentioned_in_quran",
+    "target": "dawud"
+  },
+  {
+    "source": "yaqub",
+    "relation": "co_mentioned_in_quran",
+    "target": "sulayman"
+  },
+  {
+    "source": "yaqub",
+    "relation": "co_mentioned_in_quran",
+    "target": "yunus"
+  },
+  {
+    "source": "yaqub",
+    "relation": "co_mentioned_in_quran",
+    "target": "isa"
+  },
+  {
+    "source": "yusuf",
+    "relation": "co_mentioned_in_quran",
+    "target": "ayyub"
+  },
+  {
+    "source": "yusuf",
+    "relation": "co_mentioned_in_quran",
+    "target": "musa"
+  },
+  {
+    "source": "yusuf",
+    "relation": "co_mentioned_in_quran",
+    "target": "harun"
+  },
+  {
+    "source": "yusuf",
+    "relation": "co_mentioned_in_quran",
+    "target": "dawud"
+  },
+  {
+    "source": "yusuf",
+    "relation": "co_mentioned_in_quran",
+    "target": "sulayman"
+  },
+  {
+    "source": "ayyub",
+    "relation": "co_mentioned_in_quran",
+    "target": "musa"
+  },
+  {
+    "source": "ayyub",
+    "relation": "co_mentioned_in_quran",
+    "target": "harun"
+  },
+  {
+    "source": "ayyub",
+    "relation": "co_mentioned_in_quran",
+    "target": "dawud"
+  },
+  {
+    "source": "ayyub",
+    "relation": "co_mentioned_in_quran",
+    "target": "sulayman"
+  },
+  {
+    "source": "ayyub",
+    "relation": "co_mentioned_in_quran",
+    "target": "yunus"
+  },
+  {
+    "source": "ayyub",
+    "relation": "co_mentioned_in_quran",
+    "target": "isa"
+  },
+  {
+    "source": "musa",
+    "relation": "co_mentioned_in_quran",
+    "target": "harun"
+  },
+  {
+    "source": "musa",
+    "relation": "co_mentioned_in_quran",
+    "target": "dawud"
+  },
+  {
+    "source": "musa",
+    "relation": "co_mentioned_in_quran",
+    "target": "sulayman"
+  },
+  {
+    "source": "musa",
+    "relation": "co_mentioned_in_quran",
+    "target": "isa"
+  },
+  {
+    "source": "harun",
+    "relation": "co_mentioned_in_quran",
+    "target": "dawud"
+  },
+  {
+    "source": "harun",
+    "relation": "co_mentioned_in_quran",
+    "target": "sulayman"
+  },
+  {
+    "source": "harun",
+    "relation": "co_mentioned_in_quran",
+    "target": "yunus"
+  },
+  {
+    "source": "harun",
+    "relation": "co_mentioned_in_quran",
+    "target": "isa"
+  },
+  {
+    "source": "dhul-kifl",
+    "relation": "co_mentioned_in_quran",
+    "target": "alyasa"
+  },
+  {
+    "source": "dawud",
+    "relation": "co_mentioned_in_quran",
+    "target": "sulayman"
+  },
+  {
+    "source": "dawud",
+    "relation": "co_mentioned_in_quran",
+    "target": "yunus"
+  },
+  {
+    "source": "dawud",
+    "relation": "co_mentioned_in_quran",
+    "target": "isa"
+  },
+  {
+    "source": "sulayman",
+    "relation": "co_mentioned_in_quran",
+    "target": "yunus"
+  },
+  {
+    "source": "sulayman",
+    "relation": "co_mentioned_in_quran",
+    "target": "isa"
+  },
+  {
+    "source": "ilyas",
+    "relation": "co_mentioned_in_quran",
+    "target": "zakariya"
+  },
+  {
+    "source": "ilyas",
+    "relation": "co_mentioned_in_quran",
+    "target": "yahya"
+  },
+  {
+    "source": "ilyas",
+    "relation": "co_mentioned_in_quran",
+    "target": "isa"
+  },
+  {
+    "source": "alyasa",
+    "relation": "co_mentioned_in_quran",
+    "target": "yunus"
+  },
+  {
+    "source": "yunus",
+    "relation": "co_mentioned_in_quran",
+    "target": "isa"
+  },
+  {
+    "source": "zakariya",
+    "relation": "co_mentioned_in_quran",
+    "target": "yahya"
+  },
+  {
+    "source": "zakariya",
+    "relation": "co_mentioned_in_quran",
+    "target": "isa"
+  },
+  {
+    "source": "yahya",
+    "relation": "co_mentioned_in_quran",
+    "target": "isa"
+  },
+  {
+    "source": "adam",
+    "relation": "sent_to",
+    "target": "qawm-first-human"
+  },
+  {
+    "source": "adam",
+    "relation": "associated_with",
+    "target": "location-paradise"
+  },
+  {
+    "source": "adam",
+    "relation": "associated_with",
+    "target": "location-earth"
+  },
+  {
+    "source": "idris",
+    "relation": "sent_to",
+    "target": "qawm-early-generations"
+  },
+  {
+    "source": "nuh",
+    "relation": "sent_to",
+    "target": "qawm-people-of-nuh"
+  },
+  {
+    "source": "nuh",
+    "relation": "associated_with",
+    "target": "location-mesopotamia"
+  },
+  {
+    "source": "hud",
+    "relation": "sent_to",
+    "target": "qawm-ad"
+  },
+  {
+    "source": "hud",
+    "relation": "associated_with",
+    "target": "location-yemen"
+  },
+  {
+    "source": "hud",
+    "relation": "associated_with",
+    "target": "location-al-ahqaf"
+  },
+  {
+    "source": "salih",
+    "relation": "sent_to",
+    "target": "qawm-thamud"
+  },
+  {
+    "source": "salih",
+    "relation": "associated_with",
+    "target": "location-al-hijr"
+  },
+  {
+    "source": "salih",
+    "relation": "associated_with",
+    "target": "location-madain-salih"
+  },
+  {
+    "source": "ibrahim",
+    "relation": "sent_to",
+    "target": "qawm-people-of-nimrod"
+  },
+  {
+    "source": "ibrahim",
+    "relation": "associated_with",
+    "target": "location-iraq"
+  },
+  {
+    "source": "ibrahim",
+    "relation": "associated_with",
+    "target": "location-palestine"
+  },
+  {
+    "source": "ibrahim",
+    "relation": "associated_with",
+    "target": "location-makkah"
+  },
+  {
+    "source": "lut",
+    "relation": "sent_to",
+    "target": "qawm-people-of-lut"
+  },
+  {
+    "source": "lut",
+    "relation": "associated_with",
+    "target": "location-sodom"
+  },
+  {
+    "source": "ismail",
+    "relation": "sent_to",
+    "target": "qawm-early-arabs"
+  },
+  {
+    "source": "ismail",
+    "relation": "associated_with",
+    "target": "location-makkah"
+  },
+  {
+    "source": "ishaq",
+    "relation": "associated_with",
+    "target": "location-palestine"
+  },
+  {
+    "source": "yaqub",
+    "relation": "associated_with",
+    "target": "location-egypt"
+  },
+  {
+    "source": "yaqub",
+    "relation": "associated_with",
+    "target": "location-palestine"
+  },
+  {
+    "source": "yusuf",
+    "relation": "associated_with",
+    "target": "location-egypt"
+  },
+  {
+    "source": "ayyub",
+    "relation": "associated_with",
+    "target": "location-palestine"
+  },
+  {
+    "source": "shuayb",
+    "relation": "sent_to",
+    "target": "qawm-madyan"
+  },
+  {
+    "source": "shuayb",
+    "relation": "associated_with",
+    "target": "location-madyan"
+  },
+  {
+    "source": "musa",
+    "relation": "sent_to",
+    "target": "qawm-bani-israel"
+  },
+  {
+    "source": "musa",
+    "relation": "associated_with",
+    "target": "location-egypt"
+  },
+  {
+    "source": "musa",
+    "relation": "associated_with",
+    "target": "location-madyan"
+  },
+  {
+    "source": "musa",
+    "relation": "associated_with",
+    "target": "location-sinai"
+  },
+  {
+    "source": "harun",
+    "relation": "associated_with",
+    "target": "location-egypt"
+  },
+  {
+    "source": "harun",
+    "relation": "associated_with",
+    "target": "location-sinai"
+  },
+  {
+    "source": "dawud",
+    "relation": "associated_with",
+    "target": "location-palestine"
+  },
+  {
+    "source": "sulayman",
+    "relation": "associated_with",
+    "target": "location-palestine"
+  },
+  {
+    "source": "ilyas",
+    "relation": "sent_to",
+    "target": "qawm-people-of-ilyas"
+  },
+  {
+    "source": "yunus",
+    "relation": "sent_to",
+    "target": "qawm-people-of-nineveh"
+  },
+  {
+    "source": "yunus",
+    "relation": "associated_with",
+    "target": "location-nineveh"
+  },
+  {
+    "source": "zakariya",
+    "relation": "associated_with",
+    "target": "location-palestine"
+  },
+  {
+    "source": "yahya",
+    "relation": "associated_with",
+    "target": "location-palestine"
+  },
+  {
+    "source": "isa",
+    "relation": "associated_with",
+    "target": "location-palestine"
+  },
+  {
+    "source": "prophet-muhammad",
+    "relation": "sent_to",
+    "target": "qawm-all-mankind"
+  },
+  {
+    "source": "prophet-muhammad",
+    "relation": "associated_with",
+    "target": "location-makkah"
+  },
+  {
+    "source": "prophet-muhammad",
+    "relation": "associated_with",
+    "target": "location-madinah"
+  },
+  {
+    "source": "adam",
+    "relation": "performed",
+    "target": "miracle-adam-creation"
+  },
+  {
+    "source": "miracle-adam-creation",
+    "relation": "mentioned_in",
+    "target": "quran-2-30"
+  },
+  {
+    "source": "adam",
+    "relation": "performed",
+    "target": "miracle-adam-names"
+  },
+  {
+    "source": "miracle-adam-names",
+    "relation": "mentioned_in",
+    "target": "quran-2-31"
+  },
+  {
+    "source": "adam",
+    "relation": "performed",
+    "target": "miracle-adam-prostration"
+  },
+  {
+    "source": "miracle-adam-prostration",
+    "relation": "mentioned_in",
+    "target": "quran-2-34"
+  },
+  {
+    "source": "adam",
+    "relation": "performed",
+    "target": "miracle-adam-speech"
+  },
+  {
+    "source": "miracle-adam-speech",
+    "relation": "mentioned_in",
+    "target": "quran-2-37"
+  },
+  {
+    "source": "idris",
+    "relation": "performed",
+    "target": "miracle-idris-elevation"
+  },
+  {
+    "source": "miracle-idris-elevation",
+    "relation": "mentioned_in",
+    "target": "quran-19-56"
+  },
+  {
+    "source": "idris",
+    "relation": "performed",
+    "target": "miracle-idris-knowledge"
+  },
+  {
+    "source": "miracle-idris-knowledge",
+    "relation": "mentioned_in",
+    "target": "quran-19-56"
+  },
+  {
+    "source": "nuh",
+    "relation": "performed",
+    "target": "miracle-nuh-ark"
+  },
+  {
+    "source": "miracle-nuh-ark",
+    "relation": "mentioned_in",
+    "target": "quran-11-37"
+  },
+  {
+    "source": "nuh",
+    "relation": "performed",
+    "target": "miracle-nuh-flood"
+  },
+  {
+    "source": "miracle-nuh-flood",
+    "relation": "mentioned_in",
+    "target": "quran-11-40"
+  },
+  {
+    "source": "nuh",
+    "relation": "performed",
+    "target": "miracle-nuh-longevity"
+  },
+  {
+    "source": "miracle-nuh-longevity",
+    "relation": "mentioned_in",
+    "target": "quran-29-14"
+  },
+  {
+    "source": "hud",
+    "relation": "performed",
+    "target": "miracle-hud-survival"
+  },
+  {
+    "source": "miracle-hud-survival",
+    "relation": "mentioned_in",
+    "target": "quran-41-16"
+  },
+  {
+    "source": "salih",
+    "relation": "performed",
+    "target": "miracle-salih-camel"
+  },
+  {
+    "source": "miracle-salih-camel",
+    "relation": "mentioned_in",
+    "target": "quran-7-73"
+  },
+  {
+    "source": "salih",
+    "relation": "performed",
+    "target": "miracle-salih-rock"
+  },
+  {
+    "source": "miracle-salih-rock",
+    "relation": "mentioned_in",
+    "target": "quran-7-73"
+  },
+  {
+    "source": "lut",
+    "relation": "performed",
+    "target": "miracle-lut-escape"
+  },
+  {
+    "source": "miracle-lut-escape",
+    "relation": "mentioned_in",
+    "target": "quran-11-81"
+  },
+  {
+    "source": "lut",
+    "relation": "performed",
+    "target": "miracle-lut-blindness"
+  },
+  {
+    "source": "miracle-lut-blindness",
+    "relation": "mentioned_in",
+    "target": "quran-15-72"
+  },
+  {
+    "source": "ibrahim",
+    "relation": "performed",
+    "target": "miracle-ibrahim-fire"
+  },
+  {
+    "source": "miracle-ibrahim-fire",
+    "relation": "mentioned_in",
+    "target": "quran-21-69"
+  },
+  {
+    "source": "ibrahim",
+    "relation": "performed",
+    "target": "miracle-ibrahim-birds"
+  },
+  {
+    "source": "miracle-ibrahim-birds",
+    "relation": "mentioned_in",
+    "target": "quran-2-260"
+  },
+  {
+    "source": "ibrahim",
+    "relation": "performed",
+    "target": "miracle-ibrahim-guests"
+  },
+  {
+    "source": "miracle-ibrahim-guests",
+    "relation": "mentioned_in",
+    "target": "quran-11-69"
+  },
+  {
+    "source": "ibrahim",
+    "relation": "performed",
+    "target": "miracle-ibrahim-ram"
+  },
+  {
+    "source": "miracle-ibrahim-ram",
+    "relation": "mentioned_in",
+    "target": "quran-37-102"
+  },
+  {
+    "source": "ismail",
+    "relation": "performed",
+    "target": "miracle-ismail-water"
+  },
+  {
+    "source": "ismail",
+    "relation": "performed",
+    "target": "miracle-ismail-kaaba"
+  },
+  {
+    "source": "miracle-ismail-kaaba",
+    "relation": "mentioned_in",
+    "target": "quran-2-127"
+  },
+  {
+    "source": "ishaq",
+    "relation": "performed",
+    "target": "miracle-ishaq-birth"
+  },
+  {
+    "source": "miracle-ishaq-birth",
+    "relation": "mentioned_in",
+    "target": "quran-11-71"
+  },
+  {
+    "source": "yaqub",
+    "relation": "performed",
+    "target": "miracle-yaqub-vision"
+  },
+  {
+    "source": "miracle-yaqub-vision",
+    "relation": "mentioned_in",
+    "target": "quran-12-6"
+  },
+  {
+    "source": "yusuf",
+    "relation": "performed",
+    "target": "miracle-yusuf-dream"
+  },
+  {
+    "source": "miracle-yusuf-dream",
+    "relation": "mentioned_in",
+    "target": "quran-12-4"
+  },
+  {
+    "source": "yusuf",
+    "relation": "performed",
+    "target": "miracle-yusuf-interpretation"
+  },
+  {
+    "source": "miracle-yusuf-interpretation",
+    "relation": "mentioned_in",
+    "target": "quran-12-43"
+  },
+  {
+    "source": "yusuf",
+    "relation": "performed",
+    "target": "miracle-yusuf-shirt"
+  },
+  {
+    "source": "miracle-yusuf-shirt",
+    "relation": "mentioned_in",
+    "target": "quran-12-96"
+  },
+  {
+    "source": "shuayb",
+    "relation": "performed",
+    "target": "miracle-shuayb-punishment"
+  },
+  {
+    "source": "miracle-shuayb-punishment",
+    "relation": "mentioned_in",
+    "target": "quran-7-91"
+  },
+  {
+    "source": "ayyub",
+    "relation": "performed",
+    "target": "miracle-ayyub-healing"
+  },
+  {
+    "source": "miracle-ayyub-healing",
+    "relation": "mentioned_in",
+    "target": "quran-21-83"
+  },
+  {
+    "source": "ayyub",
+    "relation": "performed",
+    "target": "miracle-ayyub-spring"
+  },
+  {
+    "source": "miracle-ayyub-spring",
+    "relation": "mentioned_in",
+    "target": "quran-38-42"
+  },
+  {
+    "source": "dhul-kifl",
+    "relation": "performed",
+    "target": "miracle-dhul-kifl-patience"
+  },
+  {
+    "source": "miracle-dhul-kifl-patience",
+    "relation": "mentioned_in",
+    "target": "quran-21-85"
+  },
+  {
+    "source": "musa",
+    "relation": "performed",
+    "target": "miracle-musa-staff"
+  },
+  {
+    "source": "miracle-musa-staff",
+    "relation": "mentioned_in",
+    "target": "quran-7-107"
+  },
+  {
+    "source": "musa",
+    "relation": "performed",
+    "target": "miracle-musa-hand"
+  },
+  {
+    "source": "miracle-musa-hand",
+    "relation": "mentioned_in",
+    "target": "quran-7-108"
+  },
+  {
+    "source": "musa",
+    "relation": "performed",
+    "target": "miracle-musa-sea"
+  },
+  {
+    "source": "miracle-musa-sea",
+    "relation": "mentioned_in",
+    "target": "quran-20-77"
+  },
+  {
+    "source": "musa",
+    "relation": "performed",
+    "target": "miracle-musa-rock"
+  },
+  {
+    "source": "miracle-musa-rock",
+    "relation": "mentioned_in",
+    "target": "quran-2-60"
+  },
+  {
+    "source": "musa",
+    "relation": "performed",
+    "target": "miracle-musa-speech"
+  },
+  {
+    "source": "miracle-musa-speech",
+    "relation": "mentioned_in",
+    "target": "quran-4-164"
+  },
+  {
+    "source": "musa",
+    "relation": "performed",
+    "target": "miracle-musa-tawrat"
+  },
+  {
+    "source": "miracle-musa-tawrat",
+    "relation": "mentioned_in",
+    "target": "quran-7-142"
+  },
+  {
+    "source": "harun",
+    "relation": "performed",
+    "target": "miracle-harun-partnership"
+  },
+  {
+    "source": "miracle-harun-partnership",
+    "relation": "mentioned_in",
+    "target": "quran-20-29"
+  },
+  {
+    "source": "dawud",
+    "relation": "performed",
+    "target": "miracle-dawud-mountains"
+  },
+  {
+    "source": "miracle-dawud-mountains",
+    "relation": "mentioned_in",
+    "target": "quran-21-79"
+  },
+  {
+    "source": "dawud",
+    "relation": "performed",
+    "target": "miracle-dawud-iron"
+  },
+  {
+    "source": "miracle-dawud-iron",
+    "relation": "mentioned_in",
+    "target": "quran-34-10"
+  },
+  {
+    "source": "dawud",
+    "relation": "performed",
+    "target": "miracle-dawud-jalut"
+  },
+  {
+    "source": "miracle-dawud-jalut",
+    "relation": "mentioned_in",
+    "target": "quran-2-251"
+  },
+  {
+    "source": "dawud",
+    "relation": "performed",
+    "target": "miracle-dawud-zabur"
+  },
+  {
+    "source": "miracle-dawud-zabur",
+    "relation": "mentioned_in",
+    "target": "quran-4-163"
+  },
+  {
+    "source": "sulayman",
+    "relation": "performed",
+    "target": "miracle-sulayman-wind"
+  },
+  {
+    "source": "miracle-sulayman-wind",
+    "relation": "mentioned_in",
+    "target": "quran-21-81"
+  },
+  {
+    "source": "sulayman",
+    "relation": "performed",
+    "target": "miracle-sulayman-jinn"
+  },
+  {
+    "source": "miracle-sulayman-jinn",
+    "relation": "mentioned_in",
+    "target": "quran-21-82"
+  },
+  {
+    "source": "sulayman",
+    "relation": "performed",
+    "target": "miracle-sulayman-birds"
+  },
+  {
+    "source": "miracle-sulayman-birds",
+    "relation": "mentioned_in",
+    "target": "quran-27-16"
+  },
+  {
+    "source": "sulayman",
+    "relation": "performed",
+    "target": "miracle-sulayman-ant"
+  },
+  {
+    "source": "miracle-sulayman-ant",
+    "relation": "mentioned_in",
+    "target": "quran-27-18"
+  },
+  {
+    "source": "sulayman",
+    "relation": "performed",
+    "target": "miracle-sulayman-hudhud"
+  },
+  {
+    "source": "miracle-sulayman-hudhud",
+    "relation": "mentioned_in",
+    "target": "quran-27-20"
+  },
+  {
+    "source": "sulayman",
+    "relation": "performed",
+    "target": "miracle-sulayman-throne"
+  },
+  {
+    "source": "miracle-sulayman-throne",
+    "relation": "mentioned_in",
+    "target": "quran-27-38"
+  },
+  {
+    "source": "ilyas",
+    "relation": "performed",
+    "target": "miracle-ilyas-rain"
+  },
+  {
+    "source": "miracle-ilyas-rain",
+    "relation": "mentioned_in",
+    "target": "quran-37-125"
+  },
+  {
+    "source": "ilyas",
+    "relation": "performed",
+    "target": "miracle-ilyas-fire"
+  },
+  {
+    "source": "alyasa",
+    "relation": "performed",
+    "target": "miracle-alyasa-healing"
+  },
+  {
+    "source": "miracle-alyasa-healing",
+    "relation": "mentioned_in",
+    "target": "quran-38-48"
+  },
+  {
+    "source": "yunus",
+    "relation": "performed",
+    "target": "miracle-yunus-whale"
+  },
+  {
+    "source": "miracle-yunus-whale",
+    "relation": "mentioned_in",
+    "target": "quran-37-139"
+  },
+  {
+    "source": "yunus",
+    "relation": "performed",
+    "target": "miracle-yunus-deliverance"
+  },
+  {
+    "source": "miracle-yunus-deliverance",
+    "relation": "mentioned_in",
+    "target": "quran-10-98"
+  },
+  {
+    "source": "zakariya",
+    "relation": "performed",
+    "target": "miracle-zakariya-yahya"
+  },
+  {
+    "source": "miracle-zakariya-yahya",
+    "relation": "mentioned_in",
+    "target": "quran-3-38"
+  },
+  {
+    "source": "zakariya",
+    "relation": "performed",
+    "target": "miracle-zakariya-sign"
+  },
+  {
+    "source": "miracle-zakariya-sign",
+    "relation": "mentioned_in",
+    "target": "quran-3-41"
+  },
+  {
+    "source": "yahya",
+    "relation": "performed",
+    "target": "miracle-yahya-wisdom"
+  },
+  {
+    "source": "miracle-yahya-wisdom",
+    "relation": "mentioned_in",
+    "target": "quran-19-12"
+  },
+  {
+    "source": "yahya",
+    "relation": "performed",
+    "target": "miracle-yahya-purity"
+  },
+  {
+    "source": "miracle-yahya-purity",
+    "relation": "mentioned_in",
+    "target": "quran-3-39"
+  },
+  {
+    "source": "isa",
+    "relation": "performed",
+    "target": "miracle-isa-birth"
+  },
+  {
+    "source": "miracle-isa-birth",
+    "relation": "mentioned_in",
+    "target": "quran-3-45"
+  },
+  {
+    "source": "isa",
+    "relation": "performed",
+    "target": "miracle-isa-infant"
+  },
+  {
+    "source": "miracle-isa-infant",
+    "relation": "mentioned_in",
+    "target": "quran-3-46"
+  },
+  {
+    "source": "isa",
+    "relation": "performed",
+    "target": "miracle-isa-blind"
+  },
+  {
+    "source": "miracle-isa-blind",
+    "relation": "mentioned_in",
+    "target": "quran-3-49"
+  },
+  {
+    "source": "isa",
+    "relation": "performed",
+    "target": "miracle-isa-lepers"
+  },
+  {
+    "source": "miracle-isa-lepers",
+    "relation": "mentioned_in",
+    "target": "quran-3-49"
+  },
+  {
+    "source": "isa",
+    "relation": "performed",
+    "target": "miracle-isa-dead"
+  },
+  {
+    "source": "miracle-isa-dead",
+    "relation": "mentioned_in",
+    "target": "quran-3-49"
+  },
+  {
+    "source": "isa",
+    "relation": "performed",
+    "target": "miracle-isa-birds"
+  },
+  {
+    "source": "miracle-isa-birds",
+    "relation": "mentioned_in",
+    "target": "quran-3-49"
+  },
+  {
+    "source": "isa",
+    "relation": "performed",
+    "target": "miracle-isa-injil"
+  },
+  {
+    "source": "miracle-isa-injil",
+    "relation": "mentioned_in",
+    "target": "quran-5-46"
+  },
+  {
+    "source": "prophet-muhammad",
+    "relation": "performed",
+    "target": "miracle-muhammad-split-moon"
+  },
+  {
+    "source": "miracle-muhammad-split-moon",
+    "relation": "mentioned_in",
+    "target": "quran-54-1"
+  },
+  {
+    "source": "prophet-muhammad",
+    "relation": "performed",
+    "target": "miracle-muhammad-isra-miraj"
+  },
+  {
+    "source": "miracle-muhammad-isra-miraj",
+    "relation": "mentioned_in",
+    "target": "quran-17-1"
+  },
+  {
+    "source": "prophet-muhammad",
+    "relation": "performed",
+    "target": "miracle-muhammad-water"
+  },
+  {
+    "source": "prophet-muhammad",
+    "relation": "performed",
+    "target": "miracle-muhammad-food"
+  },
+  {
+    "source": "prophet-muhammad",
+    "relation": "performed",
+    "target": "miracle-muhammad-quran"
+  },
+  {
+    "source": "miracle-muhammad-quran",
+    "relation": "mentioned_in",
+    "target": "quran-2-23"
+  },
+  {
+    "source": "prophet-muhammad",
+    "relation": "performed",
+    "target": "miracle-muhammad-tree"
+  },
+  {
+    "source": "prophet-muhammad",
+    "relation": "performed",
+    "target": "miracle-muhammad-healing"
+  },
+  {
+    "source": "prophet-muhammad",
+    "relation": "child_of",
+    "target": "abdullah-ibn-abdul-mutallib"
+  },
+  {
+    "source": "prophet-muhammad",
+    "relation": "child_of",
+    "target": "amina-bint-wahhab"
+  },
+  {
+    "source": "prophet-muhammad",
+    "relation": "mentioned_in",
+    "target": "quran-33-33"
+  },
+  {
+    "source": "prophet-muhammad",
+    "relation": "mentioned_in",
+    "target": "quran-96-1"
+  },
+  {
+    "source": "prophet-muhammad",
+    "relation": "mentioned_in",
+    "target": "quran-12-92"
+  },
+  {
+    "source": "prophet-muhammad",
+    "relation": "mentioned_in",
+    "target": "quran-81-26"
+  },
+  {
+    "source": "fatimah-al-zahra",
+    "relation": "child_of",
+    "target": "muhammad-ibn-abdullah-prophet"
+  },
+  {
+    "source": "fatimah-al-zahra",
+    "relation": "child_of",
+    "target": "khadijah-bint-khuwaylid"
+  },
+  {
+    "source": "fatimah-al-zahra",
+    "relation": "spouse_of",
+    "target": "imam-ali-ibn-abi-talib"
+  },
+  {
+    "source": "fatimah-al-zahra",
+    "relation": "parent_of",
+    "target": "imam-hasan"
+  },
+  {
+    "source": "fatimah-al-zahra",
+    "relation": "parent_of",
+    "target": "imam-husayn"
+  },
+  {
+    "source": "fatimah-al-zahra",
+    "relation": "parent_of",
+    "target": "zaynab"
+  },
+  {
+    "source": "fatimah-al-zahra",
+    "relation": "parent_of",
+    "target": "umm-kulthum"
+  },
+  {
+    "source": "fatimah-al-zahra",
+    "relation": "mentioned_in",
+    "target": "quran-108-1"
+  },
+  {
+    "source": "fatimah-al-zahra",
+    "relation": "mentioned_in",
+    "target": "quran-10-34"
+  },
+  {
+    "source": "fatimah-al-zahra",
+    "relation": "mentioned_in",
+    "target": "quran-3-85"
+  },
+  {
+    "source": "ali-ibn-abi-talib",
+    "relation": "child_of",
+    "target": "abu-talib"
+  },
+  {
+    "source": "ali-ibn-abi-talib",
+    "relation": "child_of",
+    "target": "fatimah-bint-asad"
+  },
+  {
+    "source": "ali-ibn-abi-talib",
+    "relation": "spouse_of",
+    "target": "fatimah-al-zahra"
+  },
+  {
+    "source": "ali-ibn-abi-talib",
+    "relation": "parent_of",
+    "target": "hasan"
+  },
+  {
+    "source": "ali-ibn-abi-talib",
+    "relation": "parent_of",
+    "target": "husayn"
+  },
+  {
+    "source": "ali-ibn-abi-talib",
+    "relation": "parent_of",
+    "target": "zaynab"
+  },
+  {
+    "source": "ali-ibn-abi-talib",
+    "relation": "parent_of",
+    "target": "umm-kulthum"
+  },
+  {
+    "source": "ali-ibn-abi-talib",
+    "relation": "parent_of",
+    "target": "and-others"
+  },
+  {
+    "source": "ali-ibn-abi-talib",
+    "relation": "mentioned_in",
+    "target": "quran-5-55"
+  },
+  {
+    "source": "hasan-ibn-ali",
+    "relation": "child_of",
+    "target": "imam-ali"
+  },
+  {
+    "source": "hasan-ibn-ali",
+    "relation": "child_of",
+    "target": "fatimah-al-zahra"
+  },
+  {
+    "source": "hasan-ibn-ali",
+    "relation": "mentioned_in",
+    "target": "quran-49-10"
+  },
+  {
+    "source": "hasan-ibn-ali",
+    "relation": "mentioned_in",
+    "target": "quran-3-103"
+  },
+  {
+    "source": "husayn-ibn-ali",
+    "relation": "child_of",
+    "target": "imam-ali"
+  },
+  {
+    "source": "husayn-ibn-ali",
+    "relation": "child_of",
+    "target": "fatimah-al-zahra"
+  },
+  {
+    "source": "husayn-ibn-ali",
+    "relation": "mentioned_in",
+    "target": "quran-22-39"
+  },
+  {
+    "source": "husayn-ibn-ali",
+    "relation": "mentioned_in",
+    "target": "quran-4-75"
+  },
+  {
+    "source": "ali-ibn-husayn",
+    "relation": "child_of",
+    "target": "imam-husayn"
+  },
+  {
+    "source": "ali-ibn-husayn",
+    "relation": "child_of",
+    "target": "shahrbanu-also-called-ghazalah-salafah-shahzanan"
+  },
+  {
+    "source": "ali-ibn-husayn",
+    "relation": "mentioned_in",
+    "target": "quran-17-70"
+  },
+  {
+    "source": "ali-ibn-husayn",
+    "relation": "mentioned_in",
+    "target": "quran-49-13"
+  },
+  {
+    "source": "muhammad-al-baqir",
+    "relation": "child_of",
+    "target": "imam-ali-ibn-husayn-zayn-al-abidin"
+  },
+  {
+    "source": "muhammad-al-baqir",
+    "relation": "child_of",
+    "target": "fatimah-bint-al-hasan"
+  },
+  {
+    "source": "muhammad-al-baqir",
+    "relation": "mentioned_in",
+    "target": "quran-5-3"
+  },
+  {
+    "source": "jafar-al-sadiq",
+    "relation": "child_of",
+    "target": "imam-muhammad-al-baqir"
+  },
+  {
+    "source": "jafar-al-sadiq",
+    "relation": "child_of",
+    "target": "umm-al-farwa"
+  },
+  {
+    "source": "jafar-al-sadiq",
+    "relation": "mentioned_in",
+    "target": "quran-18-65"
+  },
+  {
+    "source": "jafar-al-sadiq",
+    "relation": "mentioned_in",
+    "target": "quran-39-9"
+  },
+  {
+    "source": "musa-al-kadhim",
+    "relation": "child_of",
+    "target": "imam-jafar-al-sadiq"
+  },
+  {
+    "source": "musa-al-kadhim",
+    "relation": "child_of",
+    "target": "hamidah-al-barbariyyah"
+  },
+  {
+    "source": "musa-al-kadhim",
+    "relation": "mentioned_in",
+    "target": "quran-2-153"
+  },
+  {
+    "source": "musa-al-kadhim",
+    "relation": "mentioned_in",
+    "target": "quran-39-10"
+  },
+  {
+    "source": "ali-al-rida",
+    "relation": "child_of",
+    "target": "imam-musa-al-kadhim"
+  },
+  {
+    "source": "ali-al-rida",
+    "relation": "child_of",
+    "target": "najmah"
+  },
+  {
+    "source": "ali-al-rida",
+    "relation": "mentioned_in",
+    "target": "quran-3-18"
+  },
+  {
+    "source": "ali-al-rida",
+    "relation": "mentioned_in",
+    "target": "quran-58-11"
+  },
+  {
+    "source": "muhammad-al-jawad",
+    "relation": "child_of",
+    "target": "imam-ali-al-rida"
+  },
+  {
+    "source": "muhammad-al-jawad",
+    "relation": "child_of",
+    "target": "sabika"
+  },
+  {
+    "source": "muhammad-al-jawad",
+    "relation": "mentioned_in",
+    "target": "quran-21-107"
+  },
+  {
+    "source": "muhammad-al-jawad",
+    "relation": "mentioned_in",
+    "target": "quran-76-8"
+  },
+  {
+    "source": "ali-al-hadi",
+    "relation": "child_of",
+    "target": "imam-muhammad-al-jawad"
+  },
+  {
+    "source": "ali-al-hadi",
+    "relation": "child_of",
+    "target": "samanah"
+  },
+  {
+    "source": "ali-al-hadi",
+    "relation": "mentioned_in",
+    "target": "quran-13-28"
+  },
+  {
+    "source": "ali-al-hadi",
+    "relation": "mentioned_in",
+    "target": "quran-2-177"
+  },
+  {
+    "source": "hasan-al-askari",
+    "relation": "child_of",
+    "target": "imam-ali-al-hadi"
+  },
+  {
+    "source": "hasan-al-askari",
+    "relation": "child_of",
+    "target": "hudayth"
+  },
+  {
+    "source": "hasan-al-askari",
+    "relation": "mentioned_in",
+    "target": "quran-24-55"
+  },
+  {
+    "source": "hasan-al-askari",
+    "relation": "mentioned_in",
+    "target": "quran-21-105"
+  },
+  {
+    "source": "muhammad-al-mahdi",
+    "relation": "child_of",
+    "target": "imam-hasan-al-askari"
+  },
+  {
+    "source": "muhammad-al-mahdi",
+    "relation": "child_of",
+    "target": "narjis"
+  },
+  {
+    "source": "muhammad-al-mahdi",
+    "relation": "mentioned_in",
+    "target": "quran-21-105"
+  },
+  {
+    "source": "muhammad-al-mahdi",
+    "relation": "mentioned_in",
+    "target": "quran-24-55"
+  },
+  {
+    "source": "zaynab-bint-ali",
+    "relation": "child_of",
+    "target": "imam-ali-ibn-abi-talib"
+  },
+  {
+    "source": "zaynab-bint-ali",
+    "relation": "child_of",
+    "target": "sayyida-fatimah-bint-muhammad"
+  },
+  {
+    "source": "zaynab-bint-ali",
+    "relation": "spouse_of",
+    "target": "abdullah-ibn-jafar-al-tayyar"
+  },
+  {
+    "source": "zaynab-bint-ali",
+    "relation": "parent_of",
+    "target": "aun"
+  },
+  {
+    "source": "zaynab-bint-ali",
+    "relation": "mentioned_in",
+    "target": "quran-33-33"
+  },
+  {
+    "source": "zaynab-bint-ali",
+    "relation": "mentioned_in",
+    "target": "quran-42-23"
+  },
+  {
+    "source": "abbas-ibn-ali",
+    "relation": "child_of",
+    "target": "imam-ali-ibn-abi-talib"
+  },
+  {
+    "source": "abbas-ibn-ali",
+    "relation": "child_of",
+    "target": "fatimah-bint-hizam-al-qilabiyyah-umm-al-banin"
+  },
+  {
+    "source": "abbas-ibn-ali",
+    "relation": "mentioned_in",
+    "target": "quran-2-153"
+  },
+  {
+    "source": "abbas-ibn-ali",
+    "relation": "mentioned_in",
+    "target": "quran-33-23"
+  },
+  {
+    "source": "abu-bakr",
+    "relation": "participated_in",
+    "target": "battle-badr"
+  },
+  {
+    "source": "abu-bakr",
+    "relation": "participated_in",
+    "target": "battle-uhud"
+  },
+  {
+    "source": "abu-bakr",
+    "relation": "participated_in",
+    "target": "battle-khandaq"
+  },
+  {
+    "source": "abu-bakr",
+    "relation": "participated_in",
+    "target": "battle-hunayn"
+  },
+  {
+    "source": "abu-bakr",
+    "relation": "participated_in",
+    "target": "battle-conquest-of-mecca"
+  },
+  {
+    "source": "abu-bakr",
+    "relation": "daughter",
+    "target": "aisha-bint-abi-bakr"
+  },
+  {
+    "source": "abu-bakr",
+    "relation": "successor",
+    "target": "umar-ibn-khattab"
+  },
+  {
+    "source": "umar-ibn-khattab",
+    "relation": "participated_in",
+    "target": "battle-badr"
+  },
+  {
+    "source": "umar-ibn-khattab",
+    "relation": "participated_in",
+    "target": "battle-uhud"
+  },
+  {
+    "source": "umar-ibn-khattab",
+    "relation": "participated_in",
+    "target": "battle-khandaq"
+  },
+  {
+    "source": "umar-ibn-khattab",
+    "relation": "participated_in",
+    "target": "battle-hunayn"
+  },
+  {
+    "source": "umar-ibn-khattab",
+    "relation": "participated_in",
+    "target": "battle-conquest-of-mecca"
+  },
+  {
+    "source": "umar-ibn-khattab",
+    "relation": "daughter",
+    "target": "hafsa-bint-umar"
+  },
+  {
+    "source": "umar-ibn-khattab",
+    "relation": "son",
+    "target": "abdullah-ibn-umar"
+  },
+  {
+    "source": "umar-ibn-khattab",
+    "relation": "successor",
+    "target": "uthman-ibn-affan"
+  },
+  {
+    "source": "uthman-ibn-affan",
+    "relation": "participated_in",
+    "target": "battle-badr"
+  },
+  {
+    "source": "uthman-ibn-affan",
+    "relation": "participated_in",
+    "target": "battle-uhud"
+  },
+  {
+    "source": "uthman-ibn-affan",
+    "relation": "participated_in",
+    "target": "battle-khandaq"
+  },
+  {
+    "source": "uthman-ibn-affan",
+    "relation": "wives",
+    "target": "ruqayyah-bint-muhammad"
+  },
+  {
+    "source": "uthman-ibn-affan",
+    "relation": "wives",
+    "target": "umm-kulthum-bint-muhammad"
+  },
+  {
+    "source": "ali-ibn-abi-talib",
+    "relation": "participated_in",
+    "target": "battle-badr"
+  },
+  {
+    "source": "ali-ibn-abi-talib",
+    "relation": "participated_in",
+    "target": "battle-uhud"
+  },
+  {
+    "source": "ali-ibn-abi-talib",
+    "relation": "participated_in",
+    "target": "battle-khandaq"
+  },
+  {
+    "source": "ali-ibn-abi-talib",
+    "relation": "participated_in",
+    "target": "battle-hunayn"
+  },
+  {
+    "source": "ali-ibn-abi-talib",
+    "relation": "participated_in",
+    "target": "battle-conquest-of-mecca"
+  },
+  {
+    "source": "ali-ibn-abi-talib",
+    "relation": "participated_in",
+    "target": "battle-battle-of-the-camel"
+  },
+  {
+    "source": "ali-ibn-abi-talib",
+    "relation": "participated_in",
+    "target": "battle-battle-of-siffin"
+  },
+  {
+    "source": "prophet-muhammad",
+    "relation": "father_in_law_of",
+    "target": "ali-ibn-abi-talib"
+  },
+  {
+    "source": "ali-ibn-abi-talib",
+    "relation": "wife",
+    "target": "fatima-bint-muhammad"
+  },
+  {
+    "source": "ali-ibn-abi-talib",
+    "relation": "sons",
+    "target": "hasan-ibn-ali"
+  },
+  {
+    "source": "ali-ibn-abi-talib",
+    "relation": "sons",
+    "target": "husayn-ibn-ali"
+  },
+  {
+    "source": "talha-ibn-ubaydullah",
+    "relation": "participated_in",
+    "target": "battle-badr"
+  },
+  {
+    "source": "talha-ibn-ubaydullah",
+    "relation": "participated_in",
+    "target": "battle-uhud"
+  },
+  {
+    "source": "talha-ibn-ubaydullah",
+    "relation": "participated_in",
+    "target": "battle-khandaq"
+  },
+  {
+    "source": "talha-ibn-ubaydullah",
+    "relation": "participated_in",
+    "target": "battle-battle-of-the-camel"
+  },
+  {
+    "source": "zubayr-ibn-al-awwam",
+    "relation": "participated_in",
+    "target": "battle-badr"
+  },
+  {
+    "source": "zubayr-ibn-al-awwam",
+    "relation": "participated_in",
+    "target": "battle-uhud"
+  },
+  {
+    "source": "zubayr-ibn-al-awwam",
+    "relation": "participated_in",
+    "target": "battle-khandaq"
+  },
+  {
+    "source": "zubayr-ibn-al-awwam",
+    "relation": "participated_in",
+    "target": "battle-battle-of-the-camel"
+  },
+  {
+    "source": "zubayr-ibn-al-awwam",
+    "relation": "mother",
+    "target": "safiyya-bint-abdul-muttalib"
+  },
+  {
+    "source": "zubayr-ibn-al-awwam",
+    "relation": "son",
+    "target": "abdullah-ibn-zubayr"
+  },
+  {
+    "source": "abdur-rahman-ibn-awf",
+    "relation": "participated_in",
+    "target": "battle-badr"
+  },
+  {
+    "source": "abdur-rahman-ibn-awf",
+    "relation": "participated_in",
+    "target": "battle-uhud"
+  },
+  {
+    "source": "abdur-rahman-ibn-awf",
+    "relation": "participated_in",
+    "target": "battle-khandaq"
+  },
+  {
+    "source": "sad-ibn-abi-waqqas",
+    "relation": "participated_in",
+    "target": "battle-badr"
+  },
+  {
+    "source": "sad-ibn-abi-waqqas",
+    "relation": "participated_in",
+    "target": "battle-uhud"
+  },
+  {
+    "source": "sad-ibn-abi-waqqas",
+    "relation": "participated_in",
+    "target": "battle-khandaq"
+  },
+  {
+    "source": "sad-ibn-abi-waqqas",
+    "relation": "participated_in",
+    "target": "battle-qadisiyyah"
+  },
+  {
+    "source": "abu-ubaidah-ibn-al-jarrah",
+    "relation": "participated_in",
+    "target": "battle-badr"
+  },
+  {
+    "source": "abu-ubaidah-ibn-al-jarrah",
+    "relation": "participated_in",
+    "target": "battle-uhud"
+  },
+  {
+    "source": "abu-ubaidah-ibn-al-jarrah",
+    "relation": "participated_in",
+    "target": "battle-khandaq"
+  },
+  {
+    "source": "abu-ubaidah-ibn-al-jarrah",
+    "relation": "participated_in",
+    "target": "battle-conquest-of-syria"
+  },
+  {
+    "source": "said-ibn-zayd",
+    "relation": "participated_in",
+    "target": "battle-badr"
+  },
+  {
+    "source": "said-ibn-zayd",
+    "relation": "participated_in",
+    "target": "battle-uhud"
+  },
+  {
+    "source": "said-ibn-zayd",
+    "relation": "participated_in",
+    "target": "battle-khandaq"
+  },
+  {
+    "source": "said-ibn-zayd",
+    "relation": "wife",
+    "target": "fatima-bint-al-khattab"
+  },
+  {
+    "source": "abu-huraira",
+    "relation": "participated_in",
+    "target": "battle-khaybar"
+  },
+  {
+    "source": "abu-huraira",
+    "relation": "participated_in",
+    "target": "battle-mutah"
+  },
+  {
+    "source": "abu-huraira",
+    "relation": "participated_in",
+    "target": "battle-conquest-of-mecca"
+  },
+  {
+    "source": "abu-huraira",
+    "relation": "participated_in",
+    "target": "battle-hunayn"
+  },
+  {
+    "source": "abu-huraira",
+    "relation": "participated_in",
+    "target": "battle-tabuk"
+  },
+  {
+    "source": "abu-huraira",
+    "relation": "personal name",
+    "target": "abd-al-rahman-ibn-sakhr"
+  },
+  {
+    "source": "abdullah-ibn-abbas",
+    "relation": "father",
+    "target": "abbas-ibn-abdul-muttalib"
+  },
+  {
+    "source": "aisha-bint-abi-bakr",
+    "relation": "participated_in",
+    "target": "battle-battle-of-the-camel"
+  },
+  {
+    "source": "aisha-bint-abi-bakr",
+    "relation": "father",
+    "target": "abu-bakr"
+  },
+  {
+    "source": "aisha-bint-abi-bakr",
+    "relation": "husband",
+    "target": "prophet-muhammad"
+  },
+  {
+    "source": "abdullah-ibn-umar",
+    "relation": "participated_in",
+    "target": "battle-badr"
+  },
+  {
+    "source": "abdullah-ibn-umar",
+    "relation": "participated_in",
+    "target": "battle-uhud"
+  },
+  {
+    "source": "abdullah-ibn-umar",
+    "relation": "participated_in",
+    "target": "battle-khandaq"
+  },
+  {
+    "source": "abdullah-ibn-umar",
+    "relation": "participated_in",
+    "target": "battle-conquest-of-persia"
+  },
+  {
+    "source": "abdullah-ibn-umar",
+    "relation": "father",
+    "target": "umar-ibn-khattab"
+  },
+  {
+    "source": "anas-ibn-malik",
+    "relation": "mother",
+    "target": "umm-sulaym"
+  },
+  {
+    "source": "salman-al-farsi",
+    "relation": "participated_in",
+    "target": "battle-khandaq"
+  },
+  {
+    "source": "salman-al-farsi",
+    "relation": "participated_in",
+    "target": "battle-conquest-of-persia"
+  },
+  {
+    "source": "bilal-ibn-rabah",
+    "relation": "participated_in",
+    "target": "battle-badr"
+  },
+  {
+    "source": "bilal-ibn-rabah",
+    "relation": "participated_in",
+    "target": "battle-uhud"
+  },
+  {
+    "source": "bilal-ibn-rabah",
+    "relation": "participated_in",
+    "target": "battle-khandaq"
+  },
+  {
+    "source": "khalid-ibn-al-walid",
+    "relation": "participated_in",
+    "target": "battle-uhud"
+  },
+  {
+    "source": "khalid-ibn-al-walid",
+    "relation": "participated_in",
+    "target": "battle-mutah"
+  },
+  {
+    "source": "khalid-ibn-al-walid",
+    "relation": "participated_in",
+    "target": "battle-conquest-of-mecca"
+  },
+  {
+    "source": "khalid-ibn-al-walid",
+    "relation": "participated_in",
+    "target": "battle-hunayn"
+  },
+  {
+    "source": "khalid-ibn-al-walid",
+    "relation": "participated_in",
+    "target": "battle-ridda-wars"
+  },
+  {
+    "source": "khalid-ibn-al-walid",
+    "relation": "participated_in",
+    "target": "battle-conquest-of-syria"
+  },
+  {
+    "source": "hamza-ibn-abdul-muttalib",
+    "relation": "participated_in",
+    "target": "battle-badr"
+  },
+  {
+    "source": "hamza-ibn-abdul-muttalib",
+    "relation": "participated_in",
+    "target": "battle-uhud"
+  },
+  {
+    "source": "hamza-ibn-abdul-muttalib",
+    "relation": "nephew",
+    "target": "prophet-muhammad"
+  },
+  {
+    "source": "khadija-bint-khuwaylid",
+    "relation": "husband",
+    "target": "prophet-muhammad"
+  },
+  {
+    "source": "khadija-bint-khuwaylid",
+    "relation": "daughter",
+    "target": "fatima-bint-muhammad"
+  },
+  {
+    "source": "fatima-bint-muhammad",
+    "relation": "father",
+    "target": "prophet-muhammad"
+  },
+  {
+    "source": "fatima-bint-muhammad",
+    "relation": "husband",
+    "target": "ali-ibn-abi-talib"
+  },
+  {
+    "source": "fatima-bint-muhammad",
+    "relation": "sons",
+    "target": "hasan-ibn-ali"
+  },
+  {
+    "source": "fatima-bint-muhammad",
+    "relation": "sons",
+    "target": "husayn-ibn-ali"
+  },
+  {
+    "source": "musab-ibn-umayr",
+    "relation": "participated_in",
+    "target": "battle-badr"
+  },
+  {
+    "source": "musab-ibn-umayr",
+    "relation": "participated_in",
+    "target": "battle-uhud"
+  },
+  {
+    "source": "abdullah-ibn-masud",
+    "relation": "participated_in",
+    "target": "battle-badr"
+  },
+  {
+    "source": "abdullah-ibn-masud",
+    "relation": "participated_in",
+    "target": "battle-uhud"
+  },
+  {
+    "source": "abdullah-ibn-masud",
+    "relation": "participated_in",
+    "target": "battle-khandaq"
+  },
+  {
+    "source": "ubayy-ibn-kab",
+    "relation": "participated_in",
+    "target": "battle-badr"
+  },
+  {
+    "source": "ubayy-ibn-kab",
+    "relation": "participated_in",
+    "target": "battle-uhud"
+  },
+  {
+    "source": "ubayy-ibn-kab",
+    "relation": "participated_in",
+    "target": "battle-khandaq"
+  },
+  {
+    "source": "ammar-ibn-yasir",
+    "relation": "participated_in",
+    "target": "battle-badr"
+  },
+  {
+    "source": "ammar-ibn-yasir",
+    "relation": "participated_in",
+    "target": "battle-uhud"
+  },
+  {
+    "source": "ammar-ibn-yasir",
+    "relation": "participated_in",
+    "target": "battle-khandaq"
+  },
+  {
+    "source": "ammar-ibn-yasir",
+    "relation": "participated_in",
+    "target": "battle-siffin"
+  },
+  {
+    "source": "ammar-ibn-yasir",
+    "relation": "mother",
+    "target": "sumayya"
+  },
+  {
+    "source": "ammar-ibn-yasir",
+    "relation": "father",
+    "target": "yasir"
+  },
+  {
+    "source": "sumayya",
+    "relation": "son",
+    "target": "ammar-ibn-yasir"
+  },
+  {
+    "source": "sumayya",
+    "relation": "husband",
+    "target": "yasir"
+  },
+  {
+    "source": "muadh-ibn-jabal",
+    "relation": "participated_in",
+    "target": "battle-badr"
+  },
+  {
+    "source": "muadh-ibn-jabal",
+    "relation": "participated_in",
+    "target": "battle-uhud"
+  },
+  {
+    "source": "muadh-ibn-jabal",
+    "relation": "participated_in",
+    "target": "battle-khandaq"
+  },
+  {
+    "source": "abu-ayyub-al-ansari",
+    "relation": "participated_in",
+    "target": "battle-badr"
+  },
+  {
+    "source": "abu-ayyub-al-ansari",
+    "relation": "participated_in",
+    "target": "battle-uhud"
+  },
+  {
+    "source": "abu-ayyub-al-ansari",
+    "relation": "participated_in",
+    "target": "battle-khandaq"
+  },
+  {
+    "source": "abu-ayyub-al-ansari",
+    "relation": "participated_in",
+    "target": "battle-siege-of-constantinople"
+  },
+  {
+    "source": "hudhayfah-ibn-al-yaman",
+    "relation": "participated_in",
+    "target": "battle-khandaq"
+  },
+  {
+    "source": "hudhayfah-ibn-al-yaman",
+    "relation": "participated_in",
+    "target": "battle-conquest-of-persia"
+  },
+  {
+    "source": "jabir-ibn-abdullah",
+    "relation": "participated_in",
+    "target": "battle-badr"
+  },
+  {
+    "source": "jabir-ibn-abdullah",
+    "relation": "participated_in",
+    "target": "battle-uhud"
+  },
+  {
+    "source": "jabir-ibn-abdullah",
+    "relation": "participated_in",
+    "target": "battle-khandaq"
+  },
+  {
+    "source": "jabir-ibn-abdullah",
+    "relation": "participated_in",
+    "target": "battle-conquest-of-mecca"
+  },
+  {
+    "source": "jabir-ibn-abdullah",
+    "relation": "participated_in",
+    "target": "battle-hunayn"
+  },
+  {
+    "source": "hafsa-bint-umar",
+    "relation": "father",
+    "target": "umar-ibn-khattab"
+  },
+  {
+    "source": "hafsa-bint-umar",
+    "relation": "husband",
+    "target": "prophet-muhammad"
+  },
+  {
+    "source": "umm-salama",
+    "relation": "husband",
+    "target": "prophet-muhammad"
+  },
+  {
+    "source": "al-bara-ibn-malik",
+    "relation": "participated_in",
+    "target": "battle-badr"
+  },
+  {
+    "source": "al-bara-ibn-malik",
+    "relation": "participated_in",
+    "target": "battle-uhud"
+  },
+  {
+    "source": "al-bara-ibn-malik",
+    "relation": "participated_in",
+    "target": "battle-khandaq"
+  },
+  {
+    "source": "al-bara-ibn-malik",
+    "relation": "participated_in",
+    "target": "battle-yamama"
+  },
+  {
+    "source": "al-bara-ibn-malik",
+    "relation": "participated_in",
+    "target": "battle-conquest-of-persia"
+  },
+  {
+    "source": "al-bara-ibn-malik",
+    "relation": "brother",
+    "target": "anas-ibn-malik"
+  },
+  {
+    "source": "abdullah-ibn-rawahah",
+    "relation": "participated_in",
+    "target": "battle-badr"
+  },
+  {
+    "source": "abdullah-ibn-rawahah",
+    "relation": "participated_in",
+    "target": "battle-uhud"
+  },
+  {
+    "source": "abdullah-ibn-rawahah",
+    "relation": "participated_in",
+    "target": "battle-khandaq"
+  },
+  {
+    "source": "abdullah-ibn-rawahah",
+    "relation": "participated_in",
+    "target": "battle-mutah"
+  },
+  {
+    "source": "miqdad-ibn-amr",
+    "relation": "participated_in",
+    "target": "battle-badr"
+  },
+  {
+    "source": "miqdad-ibn-amr",
+    "relation": "participated_in",
+    "target": "battle-uhud"
+  },
+  {
+    "source": "miqdad-ibn-amr",
+    "relation": "participated_in",
+    "target": "battle-khandaq"
+  },
+  {
+    "source": "abu-talha-al-ansari",
+    "relation": "participated_in",
+    "target": "battle-badr"
+  },
+  {
+    "source": "abu-talha-al-ansari",
+    "relation": "participated_in",
+    "target": "battle-uhud"
+  },
+  {
+    "source": "abu-talha-al-ansari",
+    "relation": "participated_in",
+    "target": "battle-khandaq"
+  },
+  {
+    "source": "abu-talha-al-ansari",
+    "relation": "wife",
+    "target": "umm-sulaym"
+  },
+  {
+    "source": "abdullah-ibn-amr-ibn-al-as",
+    "relation": "father",
+    "target": "amr-ibn-al-as"
+  },
+  {
+    "source": "abu-musa-al-ashari",
+    "relation": "participated_in",
+    "target": "battle-conquest-of-persia"
+  },
+  {
+    "source": "abu-musa-al-ashari",
+    "relation": "participated_in",
+    "target": "battle-siffin"
+  },
+  {
+    "source": "safiyya-bint-huyayy",
+    "relation": "husband",
+    "target": "prophet-muhammad"
+  },
+  {
+    "source": "jafar-ibn-abi-talib",
+    "relation": "participated_in",
+    "target": "battle-mutah"
+  },
+  {
+    "source": "jafar-ibn-abi-talib",
+    "relation": "brother",
+    "target": "ali-ibn-abi-talib"
+  },
+  {
+    "source": "jafar-ibn-abi-talib",
+    "relation": "father",
+    "target": "abu-talib"
+  },
+  {
+    "source": "amr-ibn-al-as",
+    "relation": "participated_in",
+    "target": "battle-conquest-of-egypt"
+  },
+  {
+    "source": "amr-ibn-al-as",
+    "relation": "participated_in",
+    "target": "battle-siffin"
+  },
+  {
+    "source": "amr-ibn-al-as",
+    "relation": "son",
+    "target": "abdullah-ibn-amr-ibn-al-as"
+  },
+  {
+    "source": "asma-bint-abi-bakr",
+    "relation": "father",
+    "target": "abu-bakr"
+  },
+  {
+    "source": "asma-bint-abi-bakr",
+    "relation": "sister",
+    "target": "aisha"
+  },
+  {
+    "source": "asma-bint-abi-bakr",
+    "relation": "son",
+    "target": "abdullah-ibn-zubayr"
+  },
+  {
+    "source": "muawiyah-ibn-abi-sufyan",
+    "relation": "father",
+    "target": "abu-sufyan-ibn-harb"
+  },
+  {
+    "source": "abbad-ibn-bishr",
+    "relation": "participated_in",
+    "target": "battle-badr"
+  },
+  {
+    "source": "abbad-ibn-bishr",
+    "relation": "participated_in",
+    "target": "battle-uhud"
+  },
+  {
+    "source": "abbad-ibn-bishr",
+    "relation": "participated_in",
+    "target": "battle-khandaq"
+  },
+  {
+    "source": "abbad-ibn-bishr",
+    "relation": "participated_in",
+    "target": "battle-yamama"
+  },
+  {
+    "source": "abu-said-al-khudri",
+    "relation": "participated_in",
+    "target": "battle-khandaq"
+  },
+  {
+    "source": "abu-said-al-khudri",
+    "relation": "participated_in",
+    "target": "battle-conquest-of-mecca"
+  },
+  {
+    "source": "abu-darda",
+    "relation": "participated_in",
+    "target": "battle-badr"
+  },
+  {
+    "source": "abu-darda",
+    "relation": "participated_in",
+    "target": "battle-uhud"
+  },
+  {
+    "source": "abu-darda",
+    "relation": "participated_in",
+    "target": "battle-khandaq"
+  },
+  {
+    "source": "umm-ayman",
+    "relation": "participated_in",
+    "target": "battle-uhud"
+  },
+  {
+    "source": "usama-ibn-zayd",
+    "relation": "participated_in",
+    "target": "battle-conquest-of-mecca"
+  },
+  {
+    "source": "usama-ibn-zayd",
+    "relation": "participated_in",
+    "target": "battle-hunayn"
+  },
+  {
+    "source": "usama-ibn-zayd",
+    "relation": "participated_in",
+    "target": "battle-expedition-to-syria"
+  },
+  {
+    "source": "usama-ibn-zayd",
+    "relation": "father",
+    "target": "zayd-ibn-harithah"
+  },
+  {
+    "source": "zayd-ibn-harithah",
+    "relation": "participated_in",
+    "target": "battle-badr"
+  },
+  {
+    "source": "zayd-ibn-harithah",
+    "relation": "participated_in",
+    "target": "battle-uhud"
+  },
+  {
+    "source": "zayd-ibn-harithah",
+    "relation": "participated_in",
+    "target": "battle-khandaq"
+  },
+  {
+    "source": "zayd-ibn-harithah",
+    "relation": "participated_in",
+    "target": "battle-mutah"
+  },
+  {
+    "source": "zayd-ibn-harithah",
+    "relation": "son",
+    "target": "usama-ibn-zayd"
+  },
+  {
+    "source": "al-bara-ibn-azib",
+    "relation": "participated_in",
+    "target": "battle-khandaq"
+  },
+  {
+    "source": "al-bara-ibn-azib",
+    "relation": "participated_in",
+    "target": "battle-conquest-of-mecca"
+  },
+  {
+    "source": "al-bara-ibn-azib",
+    "relation": "participated_in",
+    "target": "battle-hunayn"
+  },
+  {
+    "source": "al-bara-ibn-azib",
+    "relation": "participated_in",
+    "target": "battle-conquest-of-persia"
+  },
+  {
+    "source": "abdullah-ibn-umm-maktum",
+    "relation": "participated_in",
+    "target": "battle-qadisiyyah"
+  },
+  {
+    "source": "abbas-ibn-abdul-muttalib",
+    "relation": "participated_in",
+    "target": "battle-hunayn"
+  },
+  {
+    "source": "abbas-ibn-abdul-muttalib",
+    "relation": "nephew",
+    "target": "prophet-muhammad"
+  },
+  {
+    "source": "abbas-ibn-abdul-muttalib",
+    "relation": "son",
+    "target": "abdullah-ibn-abbas"
+  },
+  {
+    "source": "abu-sufyan-ibn-harb",
+    "relation": "participated_in",
+    "target": "battle-hunayn"
+  },
+  {
+    "source": "abu-sufyan-ibn-harb",
+    "relation": "participated_in",
+    "target": "battle-conquest-of-syria"
+  },
+  {
+    "source": "abu-sufyan-ibn-harb",
+    "relation": "son",
+    "target": "muawiyah-ibn-abi-sufyan"
+  },
+  {
+    "source": "khabbab-ibn-al-aratt",
+    "relation": "participated_in",
+    "target": "battle-badr"
+  },
+  {
+    "source": "khabbab-ibn-al-aratt",
+    "relation": "participated_in",
+    "target": "battle-uhud"
+  },
+  {
+    "source": "khabbab-ibn-al-aratt",
+    "relation": "participated_in",
+    "target": "battle-khandaq"
+  },
+  {
+    "source": "suhayb-ar-rumi",
+    "relation": "participated_in",
+    "target": "battle-badr"
+  },
+  {
+    "source": "suhayb-ar-rumi",
+    "relation": "participated_in",
+    "target": "battle-uhud"
+  },
+  {
+    "source": "suhayb-ar-rumi",
+    "relation": "participated_in",
+    "target": "battle-khandaq"
+  },
+  {
+    "source": "abu-hudhayfa-ibn-utba",
+    "relation": "participated_in",
+    "target": "battle-badr"
+  },
+  {
+    "source": "abu-hudhayfa-ibn-utba",
+    "relation": "participated_in",
+    "target": "battle-uhud"
+  },
+  {
+    "source": "abu-hudhayfa-ibn-utba",
+    "relation": "participated_in",
+    "target": "battle-khandaq"
+  },
+  {
+    "source": "abu-hudhayfa-ibn-utba",
+    "relation": "participated_in",
+    "target": "battle-yamama"
+  },
+  {
+    "source": "adiyy-ibn-hatim",
+    "relation": "participated_in",
+    "target": "battle-conquest-of-persia"
+  },
+  {
+    "source": "adiyy-ibn-hatim",
+    "relation": "participated_in",
+    "target": "battle-siffin"
+  },
+  {
+    "source": "at-tufayl-ibn-amr",
+    "relation": "participated_in",
+    "target": "battle-conquest-of-mecca"
+  },
+  {
+    "source": "at-tufayl-ibn-amr",
+    "relation": "participated_in",
+    "target": "battle-hunayn"
+  },
+  {
+    "source": "at-tufayl-ibn-amr",
+    "relation": "participated_in",
+    "target": "battle-yamama"
+  },
+  {
+    "source": "umm-haram",
+    "relation": "participated_in",
+    "target": "battle-cyprus-campaign"
+  },
+  {
+    "source": "umm-haram",
+    "relation": "nephew",
+    "target": "anas-ibn-malik"
+  },
+  {
+    "source": "bashir-ibn-sad",
+    "relation": "participated_in",
+    "target": "battle-badr"
+  },
+  {
+    "source": "bashir-ibn-sad",
+    "relation": "participated_in",
+    "target": "battle-uhud"
+  },
+  {
+    "source": "bashir-ibn-sad",
+    "relation": "participated_in",
+    "target": "battle-khandaq"
+  },
+  {
+    "source": "bashir-ibn-sad",
+    "relation": "participated_in",
+    "target": "battle-yamama"
+  },
+  {
+    "source": "sad-ibn-muadh",
+    "relation": "participated_in",
+    "target": "battle-badr"
+  },
+  {
+    "source": "sad-ibn-muadh",
+    "relation": "participated_in",
+    "target": "battle-uhud"
+  },
+  {
+    "source": "sad-ibn-muadh",
+    "relation": "participated_in",
+    "target": "battle-khandaq"
+  },
+  {
+    "source": "sad-ibn-ubada",
+    "relation": "participated_in",
+    "target": "battle-badr"
+  },
+  {
+    "source": "sad-ibn-ubada",
+    "relation": "participated_in",
+    "target": "battle-uhud"
+  },
+  {
+    "source": "sad-ibn-ubada",
+    "relation": "participated_in",
+    "target": "battle-khandaq"
+  },
+  {
+    "source": "abdullah-ibn-jahsh",
+    "relation": "participated_in",
+    "target": "battle-badr"
+  },
+  {
+    "source": "abdullah-ibn-jahsh",
+    "relation": "participated_in",
+    "target": "battle-uhud"
+  },
+  {
+    "source": "arqam-ibn-abd-arqam",
+    "relation": "participated_in",
+    "target": "battle-badr"
+  },
+  {
+    "source": "arqam-ibn-abd-arqam",
+    "relation": "participated_in",
+    "target": "battle-uhud"
+  },
+  {
+    "source": "arqam-ibn-abd-arqam",
+    "relation": "participated_in",
+    "target": "battle-khandaq"
+  },
+  {
+    "source": "shurahbil-ibn-hasana",
+    "relation": "participated_in",
+    "target": "battle-conquest-of-syria"
+  },
+  {
+    "source": "shurahbil-ibn-hasana",
+    "relation": "participated_in",
+    "target": "battle-yarmouk"
+  },
+  {
+    "source": "yazid-ibn-abi-sufyan",
+    "relation": "participated_in",
+    "target": "battle-conquest-of-syria"
+  },
+  {
+    "source": "yazid-ibn-abi-sufyan",
+    "relation": "participated_in",
+    "target": "battle-yarmouk"
+  },
+  {
+    "source": "yazid-ibn-abi-sufyan",
+    "relation": "brother",
+    "target": "muawiyah-ibn-abi-sufyan"
+  },
+  {
+    "source": "nuayman-ibn-amr",
+    "relation": "participated_in",
+    "target": "battle-badr"
+  },
+  {
+    "source": "nuayman-ibn-amr",
+    "relation": "participated_in",
+    "target": "battle-uhud"
+  },
+  {
+    "source": "nuayman-ibn-amr",
+    "relation": "participated_in",
+    "target": "battle-khandaq"
+  },
+  {
+    "source": "abu-lubaba-ibn-abd-mundhir",
+    "relation": "participated_in",
+    "target": "battle-badr"
+  },
+  {
+    "source": "abu-lubaba-ibn-abd-mundhir",
+    "relation": "participated_in",
+    "target": "battle-uhud"
+  },
+  {
+    "source": "abu-lubaba-ibn-abd-mundhir",
+    "relation": "participated_in",
+    "target": "battle-khandaq"
+  },
+  {
+    "source": "ruwayfi-ibn-thabit",
+    "relation": "participated_in",
+    "target": "battle-badr"
+  },
+  {
+    "source": "ruwayfi-ibn-thabit",
+    "relation": "participated_in",
+    "target": "battle-uhud"
+  },
+  {
+    "source": "ruwayfi-ibn-thabit",
+    "relation": "participated_in",
+    "target": "battle-khandaq"
+  },
+  {
+    "source": "fadl-ibn-abbas",
+    "relation": "participated_in",
+    "target": "battle-hunayn"
+  },
+  {
+    "source": "fadl-ibn-abbas",
+    "relation": "participated_in",
+    "target": "battle-conquest-of-syria"
+  },
+  {
+    "source": "fadl-ibn-abbas",
+    "relation": "father",
+    "target": "abbas-ibn-abdul-muttalib"
+  },
+  {
+    "source": "fadl-ibn-abbas",
+    "relation": "brother",
+    "target": "abdullah-ibn-abbas"
+  },
+  {
+    "source": "abdullah-ibn-zubayr",
+    "relation": "participated_in",
+    "target": "battle-conquest-of-north-africa"
+  },
+  {
+    "source": "abdullah-ibn-zubayr",
+    "relation": "participated_in",
+    "target": "battle-battle-of-the-camel"
+  },
+  {
+    "source": "abdullah-ibn-zubayr",
+    "relation": "participated_in",
+    "target": "battle-siege-of-mecca"
+  },
+  {
+    "source": "abdullah-ibn-zubayr",
+    "relation": "father",
+    "target": "zubayr-ibn-al-awwam"
+  },
+  {
+    "source": "abdullah-ibn-zubayr",
+    "relation": "mother",
+    "target": "asma-bint-abi-bakr"
+  },
+  {
+    "source": "al-ala-al-hadhrami",
+    "relation": "participated_in",
+    "target": "battle-conquest-of-bahrain"
+  },
+  {
+    "source": "abu-quhafa",
+    "relation": "son",
+    "target": "abu-bakr"
+  },
+  {
+    "source": "zayd-ibn-ammr",
+    "relation": "son",
+    "target": "said-ibn-zayd"
+  },
+  {
+    "source": "umm-kulthum-bint-abi-bakr",
+    "relation": "father",
+    "target": "abu-bakr"
+  },
+  {
+    "source": "umm-kulthum-bint-abi-bakr",
+    "relation": "sister",
+    "target": "aisha"
+  },
+  {
+    "source": "abu-jandal-ibn-suhayl",
+    "relation": "father",
+    "target": "suhayl-ibn-amr"
+  },
+  {
+    "source": "amir-ibn-fuhayra",
+    "relation": "participated_in",
+    "target": "battle-bir-mauna"
+  },
+  {
+    "source": "abu-dujana",
+    "relation": "participated_in",
+    "target": "battle-badr"
+  },
+  {
+    "source": "abu-dujana",
+    "relation": "participated_in",
+    "target": "battle-uhud"
+  },
+  {
+    "source": "abu-dujana",
+    "relation": "participated_in",
+    "target": "battle-khandaq"
+  },
+  {
+    "source": "abu-dujana",
+    "relation": "participated_in",
+    "target": "battle-yamama"
+  },
+  {
+    "source": "salim-mawla-abu-hudhayfa",
+    "relation": "participated_in",
+    "target": "battle-badr"
+  },
+  {
+    "source": "salim-mawla-abu-hudhayfa",
+    "relation": "participated_in",
+    "target": "battle-uhud"
+  },
+  {
+    "source": "salim-mawla-abu-hudhayfa",
+    "relation": "participated_in",
+    "target": "battle-khandaq"
+  },
+  {
+    "source": "salim-mawla-abu-hudhayfa",
+    "relation": "participated_in",
+    "target": "battle-yamama"
+  },
+  {
+    "source": "abban-ibn-uthman",
+    "relation": "father",
+    "target": "uthman-ibn-affan"
+  },
+  {
+    "source": "asid-ibn-hudhayr",
+    "relation": "participated_in",
+    "target": "battle-badr"
+  },
+  {
+    "source": "asid-ibn-hudhayr",
+    "relation": "participated_in",
+    "target": "battle-uhud"
+  },
+  {
+    "source": "asid-ibn-hudhayr",
+    "relation": "participated_in",
+    "target": "battle-khandaq"
+  },
+  {
+    "source": "nuaym-ibn-masud",
+    "relation": "participated_in",
+    "target": "battle-khandaq"
+  },
+  {
+    "source": "safwan-ibn-umayya",
+    "relation": "participated_in",
+    "target": "battle-hunayn"
+  },
+  {
+    "source": "safwan-ibn-umayya",
+    "relation": "participated_in",
+    "target": "battle-conquest-of-syria"
+  },
+  {
+    "source": "umm-habiba",
+    "relation": "father",
+    "target": "abu-sufyan-ibn-harb"
+  },
+  {
+    "source": "umm-habiba",
+    "relation": "brother",
+    "target": "muawiyah-ibn-abi-sufyan"
+  },
+  {
+    "source": "zaynab-bint-jahsh",
+    "relation": "brother",
+    "target": "abdullah-ibn-jahsh"
+  },
+  {
+    "source": "maymuna-bint-al-harith",
+    "relation": "nephew",
+    "target": "abdullah-ibn-abbas"
+  },
+  {
+    "source": "abdullah-ibn-abi-awfa",
+    "relation": "participated_in",
+    "target": "battle-badr"
+  },
+  {
+    "source": "abdullah-ibn-abi-awfa",
+    "relation": "participated_in",
+    "target": "battle-uhud"
+  },
+  {
+    "source": "abdullah-ibn-abi-awfa",
+    "relation": "participated_in",
+    "target": "battle-khandaq"
+  },
+  {
+    "source": "abdullah-ibn-abi-awfa",
+    "relation": "participated_in",
+    "target": "battle-conquest-of-persia"
+  },
+  {
+    "source": "abu-bakr",
+    "relation": "companion_of",
+    "target": "prophet-muhammad"
+  },
+  {
+    "source": "umar-ibn-khattab",
+    "relation": "companion_of",
+    "target": "prophet-muhammad"
+  },
+  {
+    "source": "uthman-ibn-affan",
+    "relation": "companion_of",
+    "target": "prophet-muhammad"
+  },
+  {
+    "source": "talha-ibn-ubaydullah",
+    "relation": "companion_of",
+    "target": "prophet-muhammad"
+  },
+  {
+    "source": "zubayr-ibn-al-awwam",
+    "relation": "companion_of",
+    "target": "prophet-muhammad"
+  },
+  {
+    "source": "abdur-rahman-ibn-awf",
+    "relation": "companion_of",
+    "target": "prophet-muhammad"
+  },
+  {
+    "source": "sad-ibn-abi-waqqas",
+    "relation": "companion_of",
+    "target": "prophet-muhammad"
+  },
+  {
+    "source": "abu-ubaidah-ibn-al-jarrah",
+    "relation": "companion_of",
+    "target": "prophet-muhammad"
+  },
+  {
+    "source": "said-ibn-zayd",
+    "relation": "companion_of",
+    "target": "prophet-muhammad"
+  },
+  {
+    "source": "abu-huraira",
+    "relation": "companion_of",
+    "target": "prophet-muhammad"
+  },
+  {
+    "source": "abdullah-ibn-abbas",
+    "relation": "companion_of",
+    "target": "prophet-muhammad"
+  },
+  {
+    "source": "aisha-bint-abi-bakr",
+    "relation": "companion_of",
+    "target": "prophet-muhammad"
+  },
+  {
+    "source": "abdullah-ibn-umar",
+    "relation": "companion_of",
+    "target": "prophet-muhammad"
+  },
+  {
+    "source": "anas-ibn-malik",
+    "relation": "companion_of",
+    "target": "prophet-muhammad"
+  },
+  {
+    "source": "salman-al-farsi",
+    "relation": "companion_of",
+    "target": "prophet-muhammad"
+  },
+  {
+    "source": "bilal-ibn-rabah",
+    "relation": "companion_of",
+    "target": "prophet-muhammad"
+  },
+  {
+    "source": "khalid-ibn-al-walid",
+    "relation": "companion_of",
+    "target": "prophet-muhammad"
+  },
+  {
+    "source": "hamza-ibn-abdul-muttalib",
+    "relation": "companion_of",
+    "target": "prophet-muhammad"
+  },
+  {
+    "source": "khadija-bint-khuwaylid",
+    "relation": "companion_of",
+    "target": "prophet-muhammad"
+  },
+  {
+    "source": "fatima-bint-muhammad",
+    "relation": "companion_of",
+    "target": "prophet-muhammad"
+  },
+  {
+    "source": "musab-ibn-umayr",
+    "relation": "companion_of",
+    "target": "prophet-muhammad"
+  },
+  {
+    "source": "abdullah-ibn-masud",
+    "relation": "companion_of",
+    "target": "prophet-muhammad"
+  },
+  {
+    "source": "ubayy-ibn-kab",
+    "relation": "companion_of",
+    "target": "prophet-muhammad"
+  },
+  {
+    "source": "zayd-ibn-thabit",
+    "relation": "companion_of",
+    "target": "prophet-muhammad"
+  },
+  {
+    "source": "ammar-ibn-yasir",
+    "relation": "companion_of",
+    "target": "prophet-muhammad"
+  },
+  {
+    "source": "sumayya",
+    "relation": "companion_of",
+    "target": "prophet-muhammad"
+  },
+  {
+    "source": "abu-dharr-al-ghifari",
+    "relation": "companion_of",
+    "target": "prophet-muhammad"
+  },
+  {
+    "source": "muadh-ibn-jabal",
+    "relation": "companion_of",
+    "target": "prophet-muhammad"
+  },
+  {
+    "source": "abu-ayyub-al-ansari",
+    "relation": "companion_of",
+    "target": "prophet-muhammad"
+  },
+  {
+    "source": "hudhayfah-ibn-al-yaman",
+    "relation": "companion_of",
+    "target": "prophet-muhammad"
+  },
+  {
+    "source": "jabir-ibn-abdullah",
+    "relation": "companion_of",
+    "target": "prophet-muhammad"
+  },
+  {
+    "source": "hafsa-bint-umar",
+    "relation": "companion_of",
+    "target": "prophet-muhammad"
+  },
+  {
+    "source": "umm-salama",
+    "relation": "companion_of",
+    "target": "prophet-muhammad"
+  },
+  {
+    "source": "al-bara-ibn-malik",
+    "relation": "companion_of",
+    "target": "prophet-muhammad"
+  },
+  {
+    "source": "abdullah-ibn-rawahah",
+    "relation": "companion_of",
+    "target": "prophet-muhammad"
+  },
+  {
+    "source": "miqdad-ibn-amr",
+    "relation": "companion_of",
+    "target": "prophet-muhammad"
+  },
+  {
+    "source": "abu-talha-al-ansari",
+    "relation": "companion_of",
+    "target": "prophet-muhammad"
+  },
+  {
+    "source": "abdullah-ibn-amr-ibn-al-as",
+    "relation": "companion_of",
+    "target": "prophet-muhammad"
+  },
+  {
+    "source": "abu-musa-al-ashari",
+    "relation": "companion_of",
+    "target": "prophet-muhammad"
+  },
+  {
+    "source": "safiyya-bint-huyayy",
+    "relation": "companion_of",
+    "target": "prophet-muhammad"
+  },
+  {
+    "source": "jafar-ibn-abi-talib",
+    "relation": "companion_of",
+    "target": "prophet-muhammad"
+  },
+  {
+    "source": "amr-ibn-al-as",
+    "relation": "companion_of",
+    "target": "prophet-muhammad"
+  },
+  {
+    "source": "asma-bint-abi-bakr",
+    "relation": "companion_of",
+    "target": "prophet-muhammad"
+  },
+  {
+    "source": "muawiyah-ibn-abi-sufyan",
+    "relation": "companion_of",
+    "target": "prophet-muhammad"
+  },
+  {
+    "source": "abbad-ibn-bishr",
+    "relation": "companion_of",
+    "target": "prophet-muhammad"
+  },
+  {
+    "source": "abdullah-ibn-salam",
+    "relation": "companion_of",
+    "target": "prophet-muhammad"
+  },
+  {
+    "source": "abu-said-al-khudri",
+    "relation": "companion_of",
+    "target": "prophet-muhammad"
+  },
+  {
+    "source": "abu-darda",
+    "relation": "companion_of",
+    "target": "prophet-muhammad"
+  },
+  {
+    "source": "umm-ayman",
+    "relation": "companion_of",
+    "target": "prophet-muhammad"
+  },
+  {
+    "source": "usama-ibn-zayd",
+    "relation": "companion_of",
+    "target": "prophet-muhammad"
+  },
+  {
+    "source": "zayd-ibn-harithah",
+    "relation": "companion_of",
+    "target": "prophet-muhammad"
+  },
+  {
+    "source": "al-bara-ibn-azib",
+    "relation": "companion_of",
+    "target": "prophet-muhammad"
+  },
+  {
+    "source": "sahl-ibn-saad",
+    "relation": "companion_of",
+    "target": "prophet-muhammad"
+  },
+  {
+    "source": "abdullah-ibn-umm-maktum",
+    "relation": "companion_of",
+    "target": "prophet-muhammad"
+  },
+  {
+    "source": "abbas-ibn-abdul-muttalib",
+    "relation": "companion_of",
+    "target": "prophet-muhammad"
+  },
+  {
+    "source": "abu-sufyan-ibn-harb",
+    "relation": "companion_of",
+    "target": "prophet-muhammad"
+  },
+  {
+    "source": "khabbab-ibn-al-aratt",
+    "relation": "companion_of",
+    "target": "prophet-muhammad"
+  },
+  {
+    "source": "suhayb-ar-rumi",
+    "relation": "companion_of",
+    "target": "prophet-muhammad"
+  },
+  {
+    "source": "abu-hudhayfa-ibn-utba",
+    "relation": "companion_of",
+    "target": "prophet-muhammad"
+  },
+  {
+    "source": "adiyy-ibn-hatim",
+    "relation": "companion_of",
+    "target": "prophet-muhammad"
+  },
+  {
+    "source": "at-tufayl-ibn-amr",
+    "relation": "companion_of",
+    "target": "prophet-muhammad"
+  },
+  {
+    "source": "umm-haram",
+    "relation": "companion_of",
+    "target": "prophet-muhammad"
+  },
+  {
+    "source": "bashir-ibn-sad",
+    "relation": "companion_of",
+    "target": "prophet-muhammad"
+  },
+  {
+    "source": "sad-ibn-muadh",
+    "relation": "companion_of",
+    "target": "prophet-muhammad"
+  },
+  {
+    "source": "sad-ibn-ubada",
+    "relation": "companion_of",
+    "target": "prophet-muhammad"
+  },
+  {
+    "source": "abdullah-ibn-jahsh",
+    "relation": "companion_of",
+    "target": "prophet-muhammad"
+  },
+  {
+    "source": "uthman-ibn-mazun",
+    "relation": "companion_of",
+    "target": "prophet-muhammad"
+  },
+  {
+    "source": "arqam-ibn-abd-arqam",
+    "relation": "companion_of",
+    "target": "prophet-muhammad"
+  },
+  {
+    "source": "shurahbil-ibn-hasana",
+    "relation": "companion_of",
+    "target": "prophet-muhammad"
+  },
+  {
+    "source": "yazid-ibn-abi-sufyan",
+    "relation": "companion_of",
+    "target": "prophet-muhammad"
+  },
+  {
+    "source": "nuayman-ibn-amr",
+    "relation": "companion_of",
+    "target": "prophet-muhammad"
+  },
+  {
+    "source": "imran-ibn-husayn",
+    "relation": "companion_of",
+    "target": "prophet-muhammad"
+  },
+  {
+    "source": "samura-ibn-jundub",
+    "relation": "companion_of",
+    "target": "prophet-muhammad"
+  },
+  {
+    "source": "abu-lubaba-ibn-abd-mundhir",
+    "relation": "companion_of",
+    "target": "prophet-muhammad"
+  },
+  {
+    "source": "ruwayfi-ibn-thabit",
+    "relation": "companion_of",
+    "target": "prophet-muhammad"
+  },
+  {
+    "source": "fadl-ibn-abbas",
+    "relation": "companion_of",
+    "target": "prophet-muhammad"
+  },
+  {
+    "source": "kaab-ibn-zuhayr",
+    "relation": "companion_of",
+    "target": "prophet-muhammad"
+  },
+  {
+    "source": "hassan-ibn-thabit",
+    "relation": "companion_of",
+    "target": "prophet-muhammad"
+  },
+  {
+    "source": "abdullah-ibn-zubayr",
+    "relation": "companion_of",
+    "target": "prophet-muhammad"
+  },
+  {
+    "source": "al-ala-al-hadhrami",
+    "relation": "companion_of",
+    "target": "prophet-muhammad"
+  },
+  {
+    "source": "abu-quhafa",
+    "relation": "companion_of",
+    "target": "prophet-muhammad"
+  },
+  {
+    "source": "zayd-ibn-ammr",
+    "relation": "companion_of",
+    "target": "prophet-muhammad"
+  },
+  {
+    "source": "umm-kulthum-bint-abi-bakr",
+    "relation": "companion_of",
+    "target": "prophet-muhammad"
+  },
+  {
+    "source": "abu-jandal-ibn-suhayl",
+    "relation": "companion_of",
+    "target": "prophet-muhammad"
+  },
+  {
+    "source": "amir-ibn-fuhayra",
+    "relation": "companion_of",
+    "target": "prophet-muhammad"
+  },
+  {
+    "source": "abu-dujana",
+    "relation": "companion_of",
+    "target": "prophet-muhammad"
+  },
+  {
+    "source": "salim-mawla-abu-hudhayfa",
+    "relation": "companion_of",
+    "target": "prophet-muhammad"
+  },
+  {
+    "source": "abban-ibn-uthman",
+    "relation": "companion_of",
+    "target": "prophet-muhammad"
+  },
+  {
+    "source": "asid-ibn-hudhayr",
+    "relation": "companion_of",
+    "target": "prophet-muhammad"
+  },
+  {
+    "source": "nuaym-ibn-masud",
+    "relation": "companion_of",
+    "target": "prophet-muhammad"
+  },
+  {
+    "source": "safwan-ibn-umayya",
+    "relation": "companion_of",
+    "target": "prophet-muhammad"
+  },
+  {
+    "source": "wathila-ibn-al-asqa",
+    "relation": "companion_of",
+    "target": "prophet-muhammad"
+  },
+  {
+    "source": "abu-tufayl-amir-ibn-wathila",
+    "relation": "companion_of",
+    "target": "prophet-muhammad"
+  },
+  {
+    "source": "umm-habiba",
+    "relation": "companion_of",
+    "target": "prophet-muhammad"
+  },
+  {
+    "source": "zaynab-bint-jahsh",
+    "relation": "companion_of",
+    "target": "prophet-muhammad"
+  },
+  {
+    "source": "juwayriyya-bint-al-harith",
+    "relation": "companion_of",
+    "target": "prophet-muhammad"
+  },
+  {
+    "source": "maymuna-bint-al-harith",
+    "relation": "companion_of",
+    "target": "prophet-muhammad"
+  },
+  {
+    "source": "abdullah-ibn-abi-awfa",
+    "relation": "companion_of",
+    "target": "prophet-muhammad"
+  },
+  {
+    "source": "ruqayyah-bint-muhammad",
+    "relation": "companion_of",
+    "target": "prophet-muhammad"
+  },
+  {
+    "source": "umm-kulthum-bint-muhammad",
+    "relation": "companion_of",
+    "target": "prophet-muhammad"
+  },
+  {
+    "source": "safiyya-bint-abdul-muttalib",
+    "relation": "companion_of",
+    "target": "prophet-muhammad"
+  },
+  {
+    "source": "fatima-bint-al-khattab",
+    "relation": "companion_of",
+    "target": "prophet-muhammad"
+  },
+  {
+    "source": "abd-al-rahman-ibn-sakhr",
+    "relation": "companion_of",
+    "target": "prophet-muhammad"
+  },
+  {
+    "source": "umm-sulaym",
+    "relation": "companion_of",
+    "target": "prophet-muhammad"
+  },
+  {
+    "source": "yasir",
+    "relation": "companion_of",
+    "target": "prophet-muhammad"
+  },
+  {
+    "source": "aisha",
+    "relation": "companion_of",
+    "target": "prophet-muhammad"
+  },
+  {
+    "source": "suhayl-ibn-amr",
+    "relation": "companion_of",
+    "target": "prophet-muhammad"
+  },
+  {
+    "source": "quran-96-1",
+    "relation": "associated_with",
+    "target": "location-cave-hira"
+  },
+  {
+    "source": "prophet-muhammad",
+    "relation": "associated_with",
+    "target": "location-cave-hira"
+  },
+  {
+    "source": "prophet-muhammad",
+    "relation": "associated_with",
+    "target": "treaty-hudaybiyyah"
+  },
+  {
+    "source": "quran-48-29",
+    "relation": "associated_with",
+    "target": "treaty-hudaybiyyah"
+  },
+  {
+    "source": "suhayl-ibn-amr",
+    "relation": "negotiated_for",
+    "target": "treaty-hudaybiyyah"
+  },
+  {
+    "source": "abu-bakr",
+    "relation": "participated_in",
+    "target": "treaty-hudaybiyyah"
+  },
+  {
+    "source": "umar-ibn-khattab",
+    "relation": "participated_in",
+    "target": "treaty-hudaybiyyah"
+  },
+  {
+    "source": "uthman-ibn-affan",
+    "relation": "participated_in",
+    "target": "treaty-hudaybiyyah"
+  },
+  {
+    "source": "ali-ibn-abi-talib",
+    "relation": "participated_in",
+    "target": "treaty-hudaybiyyah"
+  },
+  {
+    "source": "talha-ibn-ubaydullah",
+    "relation": "participated_in",
+    "target": "treaty-hudaybiyyah"
+  },
+  {
+    "source": "zubayr-ibn-al-awwam",
+    "relation": "participated_in",
+    "target": "treaty-hudaybiyyah"
+  },
+  {
+    "source": "abdur-rahman-ibn-awf",
+    "relation": "participated_in",
+    "target": "treaty-hudaybiyyah"
+  },
+  {
+    "source": "sad-ibn-abi-waqqas",
+    "relation": "participated_in",
+    "target": "treaty-hudaybiyyah"
+  },
+  {
+    "source": "abu-ubaidah-ibn-al-jarrah",
+    "relation": "participated_in",
+    "target": "treaty-hudaybiyyah"
+  },
+  {
+    "source": "said-ibn-zayd",
+    "relation": "participated_in",
+    "target": "treaty-hudaybiyyah"
+  },
+  {
+    "source": "abdullah-ibn-umar",
+    "relation": "participated_in",
+    "target": "treaty-hudaybiyyah"
+  },
+  {
+    "source": "bilal-ibn-rabah",
+    "relation": "participated_in",
+    "target": "treaty-hudaybiyyah"
+  },
+  {
+    "source": "abdullah-ibn-masud",
+    "relation": "participated_in",
+    "target": "treaty-hudaybiyyah"
+  },
+  {
+    "source": "ubayy-ibn-kab",
+    "relation": "participated_in",
+    "target": "treaty-hudaybiyyah"
+  },
+  {
+    "source": "ammar-ibn-yasir",
+    "relation": "participated_in",
+    "target": "treaty-hudaybiyyah"
+  },
+  {
+    "source": "muadh-ibn-jabal",
+    "relation": "participated_in",
+    "target": "treaty-hudaybiyyah"
+  },
+  {
+    "source": "abu-ayyub-al-ansari",
+    "relation": "participated_in",
+    "target": "treaty-hudaybiyyah"
+  },
+  {
+    "source": "jabir-ibn-abdullah",
+    "relation": "participated_in",
+    "target": "treaty-hudaybiyyah"
+  },
+  {
+    "source": "al-bara-ibn-malik",
+    "relation": "participated_in",
+    "target": "treaty-hudaybiyyah"
+  },
+  {
+    "source": "abdullah-ibn-rawahah",
+    "relation": "participated_in",
+    "target": "treaty-hudaybiyyah"
+  },
+  {
+    "source": "miqdad-ibn-amr",
+    "relation": "participated_in",
+    "target": "treaty-hudaybiyyah"
+  },
+  {
+    "source": "abu-talha-al-ansari",
+    "relation": "participated_in",
+    "target": "treaty-hudaybiyyah"
+  },
+  {
+    "source": "abbad-ibn-bishr",
+    "relation": "participated_in",
+    "target": "treaty-hudaybiyyah"
+  },
+  {
+    "source": "abu-darda",
+    "relation": "participated_in",
+    "target": "treaty-hudaybiyyah"
+  },
+  {
+    "source": "zayd-ibn-harithah",
+    "relation": "participated_in",
+    "target": "treaty-hudaybiyyah"
+  },
+  {
+    "source": "khabbab-ibn-al-aratt",
+    "relation": "participated_in",
+    "target": "treaty-hudaybiyyah"
+  },
+  {
+    "source": "suhayb-ar-rumi",
+    "relation": "participated_in",
+    "target": "treaty-hudaybiyyah"
+  },
+  {
+    "source": "abu-hudhayfa-ibn-utba",
+    "relation": "participated_in",
+    "target": "treaty-hudaybiyyah"
+  },
+  {
+    "source": "bashir-ibn-sad",
+    "relation": "participated_in",
+    "target": "treaty-hudaybiyyah"
+  },
+  {
+    "source": "sad-ibn-ubada",
+    "relation": "participated_in",
+    "target": "treaty-hudaybiyyah"
+  },
+  {
+    "source": "arqam-ibn-abd-arqam",
+    "relation": "participated_in",
+    "target": "treaty-hudaybiyyah"
+  },
+  {
+    "source": "nuayman-ibn-amr",
+    "relation": "participated_in",
+    "target": "treaty-hudaybiyyah"
+  },
+  {
+    "source": "abu-lubaba-ibn-abd-mundhir",
+    "relation": "participated_in",
+    "target": "treaty-hudaybiyyah"
+  },
+  {
+    "source": "ruwayfi-ibn-thabit",
+    "relation": "participated_in",
+    "target": "treaty-hudaybiyyah"
+  },
+  {
+    "source": "abu-dujana",
+    "relation": "participated_in",
+    "target": "treaty-hudaybiyyah"
+  },
+  {
+    "source": "salim-mawla-abu-hudhayfa",
+    "relation": "participated_in",
+    "target": "treaty-hudaybiyyah"
+  },
+  {
+    "source": "asid-ibn-hudhayr",
+    "relation": "participated_in",
+    "target": "treaty-hudaybiyyah"
+  },
+  {
+    "source": "abdullah-ibn-abi-awfa",
+    "relation": "participated_in",
+    "target": "treaty-hudaybiyyah"
+  },
+  {
+    "source": "umm-salama",
+    "relation": "participated_in",
+    "target": "treaty-hudaybiyyah"
+  },
+  {
+    "source": "aisha-bint-abi-bakr",
+    "relation": "participated_in",
+    "target": "treaty-hudaybiyyah"
+  },
+  {
+    "source": "husayn-ibn-ali",
+    "relation": "participated_in",
+    "target": "battle-karbala"
+  },
+  {
+    "source": "abbas-ibn-ali",
+    "relation": "participated_in",
+    "target": "battle-karbala"
+  },
+  {
+    "source": "zaynab-bint-ali",
+    "relation": "participated_in",
+    "target": "battle-karbala"
+  },
+  {
+    "source": "ali-ibn-husayn",
+    "relation": "participated_in",
+    "target": "battle-karbala"
+  },
+  {
+    "source": "ali-al-akbar-ibn-husayn",
+    "relation": "participated_in",
+    "target": "battle-karbala"
+  },
+  {
+    "source": "ali-al-asghar-ibn-husayn",
+    "relation": "participated_in",
+    "target": "battle-karbala"
+  },
+  {
+    "source": "abdullah-ibn-ali-martyr-karbala",
+    "relation": "participated_in",
+    "target": "battle-karbala"
+  },
+  {
+    "source": "jaafar-ibn-ali-martyr-karbala",
+    "relation": "participated_in",
+    "target": "battle-karbala"
+  },
+  {
+    "source": "uthman-ibn-ali-martyr-karbala",
+    "relation": "participated_in",
+    "target": "battle-karbala"
+  },
+  {
+    "source": "muhammad-ibn-ali-martyr-karbala",
+    "relation": "participated_in",
+    "target": "battle-karbala"
+  },
+  {
+    "source": "qasim-ibn-hasan-ibn-ali",
+    "relation": "participated_in",
+    "target": "battle-karbala"
+  },
+  {
+    "source": "aun-ibn-abdullah-ibn-jafar-karbala",
+    "relation": "participated_in",
+    "target": "battle-karbala"
+  },
+  {
+    "source": "muhammad-ibn-abdullah-ibn-jafar-karbala",
+    "relation": "participated_in",
+    "target": "battle-karbala"
+  },
+  {
+    "source": "habib-ibn-muzahir-al-asadi",
+    "relation": "participated_in",
+    "target": "battle-karbala"
+  },
+  {
+    "source": "hurr-ibn-yazid-al-riyahi",
+    "relation": "participated_in",
+    "target": "battle-karbala"
+  },
+  {
+    "source": "muslim-ibn-ausajah-al-asadi",
+    "relation": "participated_in",
+    "target": "battle-karbala"
+  },
+  {
+    "source": "zuhair-ibn-al-qayn-al-bajali",
+    "relation": "participated_in",
+    "target": "battle-karbala"
+  },
+  {
+    "source": "saeed-ibn-abdullah-al-hanafi-karbala",
+    "relation": "participated_in",
+    "target": "battle-karbala"
+  }
+]

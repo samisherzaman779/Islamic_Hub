@@ -1,0 +1,14 @@
+Hadith raw data policy
+----------------------
+Populate JSON only from trusted published sources, for example:
+  - https://sunnah.com (Sunni collections)
+  - https://thaqalayn.net (Shia / Jafari)
+  - https://www.al-islam.org
+
+Do not invent or paraphrase hadith text as authentic reports. Empty [] placeholders
+in hadith-sunni/*.json are intentional until you import verified data.
+
+Folder layout:
+  data/raw/hadith-sunni/*.json  — Sunni corpora (one file per collection export)
+  data/raw/hadith-jafri/*.json  — Jafari corpora
+  data/raw/hadith.json          — Legacy single bulk file (still merged by preprocess)

@@ -1,0 +1,21 @@
+{
+  "id": "prophet-muhammad",
+  "summary": "Muhammad ﷺ (محمد ﷺ) is the final prophet and messenger of Allah. He received the Quran, established Islam in Arabia, and was sent as a mercy to all mankind.",
+  "key_events": [
+    {"id":"muhammad-birth","title":"Birth in Makkah","description":"Muhammad ﷺ was born in the Year of the Elephant.","type":"other","location":"Makkah","quranRef":{"surah":105,"ayah":1}},
+    {"id":"muhammad-revelation","title":"First revelation","description":"First revelation in Cave Hira. Angel Jibril brought the first verses.","type":"revelation","location":"Cave Hira, Makkah","quranRef":{"surah":96,"ayah":1}},
+    {"id":"muhammad-hijrah","title":"Migration to Madinah","description":"Muhammad ﷺ migrated to Madinah (Hijrah) with the believers.","type":"migration","location":"Makkah to Madinah","quranRef":{"surah":9,"ayah":40}},
+    {"id":"muhammad-conquest","title":"Conquest of Makkah","description":"Muhammad ﷺ conquered Makkah peacefully.","type":"event","location":"Makkah","quranRef":{"surah":48,"ayah":1}},
+    {"id":"muhammad-farewell","title":"Farewell Pilgrimage","description":"Muhammad ﷺ performed his last Hajj and delivered the Farewell Sermon.","type":"other","location":"Makkah","quranRef":{"surah":5,"ayah":3}}
+  ],
+  "miracles": ["The Quran","Splitting of the moon","Night journey (Isra) and Ascension (Mi'raj)","Water from his fingers"],
+  "qawm": "All mankind",
+  "locations": ["Makkah","Madinah"],
+  "timeline": {"era": "570-632 CE", "approximate": "Final prophet"},
+  "sources": {"quran": true, "hadith": "sahih", "tafsir": ["Tafsir Ibn Kathir", "Tafsir al-Qurtubi"]},
+  "ai_insights": {
+    "summary": "Prophet Muhammad ﷺ is the seal of the prophets, completing the chain of divine guidance from Adam.",
+    "key_insights": ["Final messenger to all mankind", "The Quran is his everlasting miracle", "Established the Muslim community in Madinah"],
+    "relationship_explanations": ["Linked to all previous prophets through the chain of prophethood", "Fulfilled the prophecies of Isa about the coming of Ahmad"]
+  }
+}

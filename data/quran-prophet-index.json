@@ -1,0 +1,169 @@
+{
+  "adam": [
+    { "surah": 2, "ayah": 31 }, { "surah": 2, "ayah": 33 }, { "surah": 2, "ayah": 34 }, { "surah": 2, "ayah": 35 }, { "surah": 2, "ayah": 37 },
+    { "surah": 3, "ayah": 33 }, { "surah": 3, "ayah": 59 }, { "surah": 5, "ayah": 27 }, { "surah": 7, "ayah": 11 }, { "surah": 7, "ayah": 19 },
+    { "surah": 7, "ayah": 26 }, { "surah": 7, "ayah": 27 }, { "surah": 7, "ayah": 31 }, { "surah": 7, "ayah": 35 }, { "surah": 17, "ayah": 61 },
+    { "surah": 17, "ayah": 70 }, { "surah": 18, "ayah": 50 }, { "surah": 19, "ayah": 58 }, { "surah": 20, "ayah": 115 }, { "surah": 20, "ayah": 116 },
+    { "surah": 20, "ayah": 117 }, { "surah": 20, "ayah": 120 }, { "surah": 20, "ayah": 121 }, { "surah": 36, "ayah": 60 }
+  ],
+  "idris": [
+    { "surah": 19, "ayah": 56 }, { "surah": 19, "ayah": 57 }, { "surah": 21, "ayah": 85 }
+  ],
+  "nuh": [
+    { "surah": 3, "ayah": 33 }, { "surah": 4, "ayah": 163 }, { "surah": 6, "ayah": 84 }, { "surah": 7, "ayah": 59 }, { "surah": 7, "ayah": 69 },
+    { "surah": 9, "ayah": 70 }, { "surah": 10, "ayah": 71 }, { "surah": 11, "ayah": 25 }, { "surah": 11, "ayah": 32 }, { "surah": 11, "ayah": 36 },
+    { "surah": 11, "ayah": 42 }, { "surah": 11, "ayah": 45 }, { "surah": 11, "ayah": 46 }, { "surah": 11, "ayah": 48 }, { "surah": 11, "ayah": 89 },
+    { "surah": 14, "ayah": 9 }, { "surah": 17, "ayah": 3 }, { "surah": 17, "ayah": 17 }, { "surah": 21, "ayah": 76 }, { "surah": 22, "ayah": 42 },
+    { "surah": 23, "ayah": 23 }, { "surah": 25, "ayah": 37 }, { "surah": 26, "ayah": 105 }, { "surah": 29, "ayah": 14 }, { "surah": 33, "ayah": 7 },
+    { "surah": 37, "ayah": 75 }, { "surah": 40, "ayah": 31 }, { "surah": 42, "ayah": 13 }, { "surah": 50, "ayah": 12 }, { "surah": 51, "ayah": 46 },
+    { "surah": 53, "ayah": 52 }, { "surah": 54, "ayah": 9 }, { "surah": 57, "ayah": 26 }, { "surah": 66, "ayah": 10 }
+  ],
+  "hud": [
+    { "surah": 7, "ayah": 65 }, { "surah": 11, "ayah": 50 }, { "surah": 11, "ayah": 53 }, { "surah": 11, "ayah": 58 }, { "surah": 11, "ayah": 60 },
+    { "surah": 11, "ayah": 89 }, { "surah": 26, "ayah": 124 }
+  ],
+  "salih": [
+    { "surah": 7, "ayah": 73 }, { "surah": 7, "ayah": 75 }, { "surah": 7, "ayah": 77 }, { "surah": 9, "ayah": 70 }, { "surah": 11, "ayah": 61 },
+    { "surah": 11, "ayah": 62 }, { "surah": 11, "ayah": 66 }, { "surah": 11, "ayah": 89 }, { "surah": 26, "ayah": 142 }, { "surah": 27, "ayah": 45 },
+    { "surah": 27, "ayah": 47 }, { "surah": 27, "ayah": 48 }, { "surah": 54, "ayah": 23 }, { "surah": 54, "ayah": 27 }, { "surah": 91, "ayah": 11 }
+  ],
+  "ibrahim": [
+    { "surah": 2, "ayah": 124 }, { "surah": 2, "ayah": 125 }, { "surah": 2, "ayah": 126 }, { "surah": 2, "ayah": 127 }, { "surah": 2, "ayah": 130 },
+    { "surah": 2, "ayah": 132 }, { "surah": 2, "ayah": 133 }, { "surah": 2, "ayah": 135 }, { "surah": 2, "ayah": 136 }, { "surah": 2, "ayah": 140 },
+    { "surah": 2, "ayah": 258 }, { "surah": 2, "ayah": 260 }, { "surah": 3, "ayah": 33 }, { "surah": 3, "ayah": 65 }, { "surah": 3, "ayah": 67 },
+    { "surah": 3, "ayah": 68 }, { "surah": 3, "ayah": 84 }, { "surah": 3, "ayah": 95 }, { "surah": 3, "ayah": 97 }, { "surah": 4, "ayah": 54 },
+    { "surah": 4, "ayah": 125 }, { "surah": 4, "ayah": 163 }, { "surah": 6, "ayah": 74 }, { "surah": 6, "ayah": 75 }, { "surah": 6, "ayah": 83 },
+    { "surah": 6, "ayah": 161 }, { "surah": 9, "ayah": 70 }, { "surah": 9, "ayah": 114 }, { "surah": 11, "ayah": 69 }, { "surah": 11, "ayah": 74 },
+    { "surah": 11, "ayah": 75 }, { "surah": 11, "ayah": 76 }, { "surah": 11, "ayah": 89 }, { "surah": 12, "ayah": 6 }, { "surah": 12, "ayah": 38 },
+    { "surah": 14, "ayah": 35 }, { "surah": 14, "ayah": 40 }, { "surah": 15, "ayah": 51 }, { "surah": 16, "ayah": 120 }, { "surah": 16, "ayah": 123 },
+    { "surah": 19, "ayah": 41 }, { "surah": 19, "ayah": 46 }, { "surah": 19, "ayah": 58 }, { "surah": 21, "ayah": 51 }, { "surah": 21, "ayah": 60 },
+    { "surah": 21, "ayah": 62 }, { "surah": 21, "ayah": 69 }, { "surah": 22, "ayah": 26 }, { "surah": 22, "ayah": 43 }, { "surah": 22, "ayah": 78 },
+    { "surah": 26, "ayah": 69 }, { "surah": 29, "ayah": 16 }, { "surah": 29, "ayah": 25 }, { "surah": 33, "ayah": 7 }, { "surah": 37, "ayah": 83 },
+    { "surah": 38, "ayah": 45 }, { "surah": 42, "ayah": 13 }, { "surah": 43, "ayah": 26 }, { "surah": 51, "ayah": 24 }, { "surah": 53, "ayah": 37 },
+    { "surah": 57, "ayah": 26 }, { "surah": 60, "ayah": 4 }, { "surah": 87, "ayah": 19 }
+  ],
+  "lut": [
+    { "surah": 6, "ayah": 86 }, { "surah": 7, "ayah": 80 }, { "surah": 11, "ayah": 70 }, { "surah": 11, "ayah": 74 }, { "surah": 11, "ayah": 77 },
+    { "surah": 11, "ayah": 81 }, { "surah": 11, "ayah": 89 }, { "surah": 15, "ayah": 59 }, { "surah": 15, "ayah": 61 }, { "surah": 21, "ayah": 71 },
+    { "surah": 21, "ayah": 74 }, { "surah": 22, "ayah": 43 }, { "surah": 26, "ayah": 160 }, { "surah": 27, "ayah": 54 }, { "surah": 29, "ayah": 26 },
+    { "surah": 29, "ayah": 28 }, { "surah": 29, "ayah": 33 }, { "surah": 37, "ayah": 133 }, { "surah": 38, "ayah": 13 }, { "surah": 50, "ayah": 13 },
+    { "surah": 54, "ayah": 33 }, { "surah": 66, "ayah": 10 }
+  ],
+  "ismail": [
+    { "surah": 2, "ayah": 125 }, { "surah": 2, "ayah": 127 }, { "surah": 2, "ayah": 133 }, { "surah": 2, "ayah": 136 }, { "surah": 2, "ayah": 140 },
+    { "surah": 3, "ayah": 84 }, { "surah": 4, "ayah": 163 }, { "surah": 6, "ayah": 86 }, { "surah": 14, "ayah": 39 }, { "surah": 19, "ayah": 54 },
+    { "surah": 19, "ayah": 55 }, { "surah": 21, "ayah": 85 }, { "surah": 37, "ayah": 101 }, { "surah": 37, "ayah": 112 }
+  ],
+  "ishaq": [
+    { "surah": 2, "ayah": 133 }, { "surah": 2, "ayah": 136 }, { "surah": 2, "ayah": 140 }, { "surah": 3, "ayah": 84 }, { "surah": 4, "ayah": 163 },
+    { "surah": 6, "ayah": 84 }, { "surah": 11, "ayah": 71 }, { "surah": 12, "ayah": 6 }, { "surah": 12, "ayah": 38 }, { "surah": 14, "ayah": 39 },
+    { "surah": 19, "ayah": 49 }, { "surah": 21, "ayah": 72 }, { "surah": 29, "ayah": 27 }, { "surah": 37, "ayah": 112 }, { "surah": 38, "ayah": 45 }
+  ],
+  "yaqub": [
+    { "surah": 2, "ayah": 132 }, { "surah": 2, "ayah": 133 }, { "surah": 2, "ayah": 136 }, { "surah": 2, "ayah": 140 }, { "surah": 3, "ayah": 84 },
+    { "surah": 4, "ayah": 163 }, { "surah": 6, "ayah": 84 }, { "surah": 11, "ayah": 71 }, { "surah": 12, "ayah": 6 }, { "surah": 12, "ayah": 38 },
+    { "surah": 12, "ayah": 68 }, { "surah": 19, "ayah": 6 }, { "surah": 19, "ayah": 49 }, { "surah": 21, "ayah": 72 }, { "surah": 29, "ayah": 27 },
+    { "surah": 38, "ayah": 45 }
+  ],
+  "yusuf": [
+    { "surah": 6, "ayah": 84 }, { "surah": 12, "ayah": 4 }, { "surah": 12, "ayah": 7 }, { "surah": 12, "ayah": 8 }, { "surah": 12, "ayah": 9 },
+    { "surah": 12, "ayah": 10 }, { "surah": 12, "ayah": 11 }, { "surah": 12, "ayah": 17 }, { "surah": 12, "ayah": 18 }, { "surah": 12, "ayah": 20 },
+    { "surah": 12, "ayah": 21 }, { "surah": 12, "ayah": 29 }, { "surah": 12, "ayah": 36 }, { "surah": 12, "ayah": 46 }, { "surah": 12, "ayah": 50 },
+    { "surah": 12, "ayah": 51 }, { "surah": 12, "ayah": 58 }, { "surah": 12, "ayah": 69 }, { "surah": 12, "ayah": 77 }, { "surah": 12, "ayah": 84 },
+    { "surah": 12, "ayah": 85 }, { "surah": 12, "ayah": 87 }, { "surah": 12, "ayah": 89 }, { "surah": 12, "ayah": 94 }, { "surah": 12, "ayah": 99 },
+    { "surah": 40, "ayah": 34 }
+  ],
+  "ayyub": [
+    { "surah": 4, "ayah": 163 }, { "surah": 6, "ayah": 84 }, { "surah": 21, "ayah": 83 }, { "surah": 21, "ayah": 84 }, { "surah": 38, "ayah": 41 },
+    { "surah": 38, "ayah": 44 }
+  ],
+  "shuayb": [
+    { "surah": 7, "ayah": 85 }, { "surah": 7, "ayah": 88 }, { "surah": 7, "ayah": 90 }, { "surah": 7, "ayah": 92 }, { "surah": 11, "ayah": 84 },
+    { "surah": 11, "ayah": 87 }, { "surah": 11, "ayah": 91 }, { "surah": 11, "ayah": 94 }, { "surah": 11, "ayah": 95 }, { "surah": 26, "ayah": 177 },
+    { "surah": 29, "ayah": 36 }
+  ],
+  "musa": [
+    { "surah": 2, "ayah": 51 }, { "surah": 2, "ayah": 53 }, { "surah": 2, "ayah": 54 }, { "surah": 2, "ayah": 55 }, { "surah": 2, "ayah": 60 },
+    { "surah": 2, "ayah": 61 }, { "surah": 2, "ayah": 67 }, { "surah": 2, "ayah": 87 }, { "surah": 2, "ayah": 92 }, { "surah": 2, "ayah": 108 },
+    { "surah": 2, "ayah": 136 }, { "surah": 2, "ayah": 248 }, { "surah": 3, "ayah": 84 }, { "surah": 4, "ayah": 153 }, { "surah": 4, "ayah": 164 },
+    { "surah": 5, "ayah": 20 }, { "surah": 5, "ayah": 22 }, { "surah": 5, "ayah": 24 }, { "surah": 6, "ayah": 84 }, { "surah": 6, "ayah": 91 },
+    { "surah": 6, "ayah": 154 }, { "surah": 7, "ayah": 103 }, { "surah": 7, "ayah": 104 }, { "surah": 7, "ayah": 114 }, { "surah": 7, "ayah": 115 },
+    { "surah": 7, "ayah": 117 }, { "surah": 7, "ayah": 120 }, { "surah": 7, "ayah": 122 }, { "surah": 7, "ayah": 127 }, { "surah": 7, "ayah": 128 },
+    { "surah": 7, "ayah": 130 }, { "surah": 7, "ayah": 131 }, { "surah": 7, "ayah": 134 }, { "surah": 7, "ayah": 135 }, { "surah": 7, "ayah": 136 },
+    { "surah": 7, "ayah": 138 }, { "surah": 7, "ayah": 140 }, { "surah": 7, "ayah": 142 }, { "surah": 7, "ayah": 143 }, { "surah": 7, "ayah": 144 },
+    { "surah": 7, "ayah": 148 }, { "surah": 7, "ayah": 150 }, { "surah": 7, "ayah": 152 }, { "surah": 7, "ayah": 154 }, { "surah": 7, "ayah": 155 },
+    { "surah": 7, "ayah": 160 }, { "surah": 10, "ayah": 75 }, { "surah": 10, "ayah": 77 }, { "surah": 10, "ayah": 80 }, { "surah": 10, "ayah": 81 },
+    { "surah": 10, "ayah": 83 }, { "surah": 10, "ayah": 84 }, { "surah": 10, "ayah": 86 }, { "surah": 10, "ayah": 87 }, { "surah": 10, "ayah": 88 },
+    { "surah": 11, "ayah": 96 }, { "surah": 11, "ayah": 97 }, { "surah": 14, "ayah": 5 }, { "surah": 14, "ayah": 6 }, { "surah": 17, "ayah": 2 },
+    { "surah": 17, "ayah": 101 }, { "surah": 18, "ayah": 60 }, { "surah": 19, "ayah": 51 }, { "surah": 19, "ayah": 53 }, { "surah": 20, "ayah": 9 },
+    { "surah": 20, "ayah": 11 }, { "surah": 20, "ayah": 17 }, { "surah": 20, "ayah": 19 }, { "surah": 20, "ayah": 36 }, { "surah": 20, "ayah": 40 },
+    { "surah": 20, "ayah": 49 }, { "surah": 20, "ayah": 57 }, { "surah": 20, "ayah": 65 }, { "surah": 20, "ayah": 70 }, { "surah": 20, "ayah": 77 },
+    { "surah": 20, "ayah": 80 }, { "surah": 20, "ayah": 83 }, { "surah": 20, "ayah": 86 }, { "surah": 20, "ayah": 88 }, { "surah": 20, "ayah": 91 },
+    { "surah": 20, "ayah": 94 }, { "surah": 23, "ayah": 45 }, { "surah": 25, "ayah": 35 }, { "surah": 26, "ayah": 10 }, { "surah": 26, "ayah": 43 },
+    { "surah": 26, "ayah": 48 }, { "surah": 27, "ayah": 7 }, { "surah": 27, "ayah": 9 }, { "surah": 28, "ayah": 3 }, { "surah": 28, "ayah": 7 },
+    { "surah": 28, "ayah": 10 }, { "surah": 28, "ayah": 15 }, { "surah": 28, "ayah": 18 }, { "surah": 28, "ayah": 19 }, { "surah": 28, "ayah": 20 },
+    { "surah": 28, "ayah": 21 }, { "surah": 28, "ayah": 25 }, { "surah": 28, "ayah": 29 }, { "surah": 28, "ayah": 30 }, { "surah": 28, "ayah": 31 },
+    { "surah": 28, "ayah": 33 }, { "surah": 28, "ayah": 34 }, { "surah": 28, "ayah": 36 }, { "surah": 28, "ayah": 37 }, { "surah": 28, "ayah": 38 },
+    { "surah": 28, "ayah": 43 }, { "surah": 28, "ayah": 44 }, { "surah": 28, "ayah": 48 }, { "surah": 29, "ayah": 39 }, { "surah": 32, "ayah": 23 },
+    { "surah": 33, "ayah": 7 }, { "surah": 37, "ayah": 114 }, { "surah": 40, "ayah": 23 }, { "surah": 40, "ayah": 26 }, { "surah": 40, "ayah": 27 },
+    { "surah": 41, "ayah": 45 }, { "surah": 42, "ayah": 13 }, { "surah": 43, "ayah": 46 }, { "surah": 44, "ayah": 17 }, { "surah": 46, "ayah": 12 },
+    { "surah": 51, "ayah": 38 }, { "surah": 53, "ayah": 36 }, { "surah": 61, "ayah": 5 }, { "surah": 73, "ayah": 15 }, { "surah": 79, "ayah": 15 },
+    { "surah": 87, "ayah": 19 }
+  ],
+  "harun": [
+    { "surah": 4, "ayah": 163 }, { "surah": 6, "ayah": 84 }, { "surah": 7, "ayah": 122 }, { "surah": 7, "ayah": 142 }, { "surah": 7, "ayah": 150 },
+    { "surah": 7, "ayah": 151 }, { "surah": 10, "ayah": 75 }, { "surah": 19, "ayah": 53 }, { "surah": 20, "ayah": 30 }, { "surah": 20, "ayah": 70 },
+    { "surah": 20, "ayah": 90 }, { "surah": 20, "ayah": 92 }, { "surah": 21, "ayah": 48 }, { "surah": 23, "ayah": 45 }, { "surah": 25, "ayah": 35 },
+    { "surah": 26, "ayah": 13 }, { "surah": 26, "ayah": 48 }, { "surah": 28, "ayah": 34 }, { "surah": 28, "ayah": 35 }, { "surah": 37, "ayah": 114 },
+    { "surah": 37, "ayah": 120 }
+  ],
+  "dhul-kifl": [
+    { "surah": 21, "ayah": 85 }, { "surah": 38, "ayah": 48 }
+  ],
+  "dawud": [
+    { "surah": 2, "ayah": 251 }, { "surah": 4, "ayah": 163 }, { "surah": 5, "ayah": 78 }, { "surah": 6, "ayah": 84 }, { "surah": 17, "ayah": 55 },
+    { "surah": 21, "ayah": 78 }, { "surah": 21, "ayah": 79 }, { "surah": 27, "ayah": 15 }, { "surah": 27, "ayah": 16 }, { "surah": 34, "ayah": 10 },
+    { "surah": 34, "ayah": 13 }, { "surah": 38, "ayah": 17 }, { "surah": 38, "ayah": 20 }, { "surah": 38, "ayah": 22 }, { "surah": 38, "ayah": 24 },
+    { "surah": 38, "ayah": 26 }
+  ],
+  "sulayman": [
+    { "surah": 2, "ayah": 102 }, { "surah": 4, "ayah": 163 }, { "surah": 6, "ayah": 84 }, { "surah": 21, "ayah": 78 }, { "surah": 21, "ayah": 79 },
+    { "surah": 21, "ayah": 81 }, { "surah": 21, "ayah": 82 }, { "surah": 27, "ayah": 15 }, { "surah": 27, "ayah": 16 }, { "surah": 27, "ayah": 17 },
+    { "surah": 27, "ayah": 18 }, { "surah": 27, "ayah": 19 }, { "surah": 27, "ayah": 20 }, { "surah": 27, "ayah": 21 }, { "surah": 27, "ayah": 22 },
+    { "surah": 27, "ayah": 23 }, { "surah": 27, "ayah": 24 }, { "surah": 27, "ayah": 27 }, { "surah": 27, "ayah": 28 }, { "surah": 27, "ayah": 29 },
+    { "surah": 27, "ayah": 30 }, { "surah": 27, "ayah": 36 }, { "surah": 27, "ayah": 44 }, { "surah": 34, "ayah": 12 }, { "surah": 34, "ayah": 13 },
+    { "surah": 38, "ayah": 30 }, { "surah": 38, "ayah": 34 }, { "surah": 38, "ayah": 35 }, { "surah": 38, "ayah": 40 }
+  ],
+  "ilyas": [
+    { "surah": 6, "ayah": 85 }, { "surah": 37, "ayah": 123 }, { "surah": 37, "ayah": 124 }, { "surah": 37, "ayah": 125 }, { "surah": 37, "ayah": 126 },
+    { "surah": 37, "ayah": 127 }, { "surah": 37, "ayah": 128 }, { "surah": 37, "ayah": 129 }, { "surah": 37, "ayah": 130 }
+  ],
+  "alyasa": [
+    { "surah": 6, "ayah": 86 }, { "surah": 38, "ayah": 48 }
+  ],
+  "yunus": [
+    { "surah": 4, "ayah": 163 }, { "surah": 6, "ayah": 86 }, { "surah": 10, "ayah": 98 }, { "surah": 21, "ayah": 87 }, { "surah": 21, "ayah": 88 },
+    { "surah": 37, "ayah": 139 }, { "surah": 37, "ayah": 140 }, { "surah": 37, "ayah": 142 }, { "surah": 37, "ayah": 143 }, { "surah": 37, "ayah": 144 },
+    { "surah": 37, "ayah": 145 }, { "surah": 68, "ayah": 48 }
+  ],
+  "zakariya": [
+    { "surah": 3, "ayah": 37 }, { "surah": 3, "ayah": 38 }, { "surah": 6, "ayah": 85 }, { "surah": 19, "ayah": 2 }, { "surah": 19, "ayah": 7 },
+    { "surah": 19, "ayah": 8 }, { "surah": 19, "ayah": 9 }, { "surah": 19, "ayah": 10 }, { "surah": 19, "ayah": 11 }, { "surah": 21, "ayah": 89 },
+    { "surah": 21, "ayah": 90 }
+  ],
+  "yahya": [
+    { "surah": 3, "ayah": 39 }, { "surah": 6, "ayah": 85 }, { "surah": 19, "ayah": 7 }, { "surah": 19, "ayah": 12 }, { "surah": 19, "ayah": 13 },
+    { "surah": 19, "ayah": 15 }, { "surah": 21, "ayah": 90 }
+  ],
+  "isa": [
+    { "surah": 2, "ayah": 87 }, { "surah": 2, "ayah": 136 }, { "surah": 2, "ayah": 253 }, { "surah": 3, "ayah": 45 }, { "surah": 3, "ayah": 52 },
+    { "surah": 3, "ayah": 55 }, { "surah": 3, "ayah": 59 }, { "surah": 3, "ayah": 84 }, { "surah": 4, "ayah": 157 }, { "surah": 4, "ayah": 163 },
+    { "surah": 4, "ayah": 171 }, { "surah": 5, "ayah": 17 }, { "surah": 5, "ayah": 46 }, { "surah": 5, "ayah": 72 }, { "surah": 5, "ayah": 75 },
+    { "surah": 5, "ayah": 78 }, { "surah": 5, "ayah": 110 }, { "surah": 5, "ayah": 112 }, { "surah": 5, "ayah": 114 }, { "surah": 5, "ayah": 116 },
+    { "surah": 6, "ayah": 85 }, { "surah": 9, "ayah": 31 }, { "surah": 19, "ayah": 34 }, { "surah": 23, "ayah": 50 }, { "surah": 33, "ayah": 7 },
+    { "surah": 42, "ayah": 13 }, { "surah": 43, "ayah": 63 }, { "surah": 57, "ayah": 27 }, { "surah": 61, "ayah": 6 }, { "surah": 61, "ayah": 14 }
+  ],
+  "prophet-muhammad": [
+    { "surah": 3, "ayah": 144 }, { "surah": 33, "ayah": 40 }, { "surah": 47, "ayah": 2 }, { "surah": 48, "ayah": 29 }
+  ]
+}

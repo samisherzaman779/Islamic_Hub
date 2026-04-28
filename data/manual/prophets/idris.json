@@ -1,0 +1,25 @@
+{
+  "id": "idris",
+  "summary": "Idris (إدريس) is mentioned twice in the Quran. He was truthful and righteous, and Allah raised him to a high station.",
+  "key_events": [
+    {
+      "id": "idris-righteousness",
+      "title": "Righteousness and truthfulness",
+      "description": "Idris was known for his truthfulness and righteousness.",
+      "type": "calling",
+      "quranRef": { "surah": 19, "ayah": 56 }
+    },
+    {
+      "id": "idris-raised",
+      "title": "Raised to high station",
+      "description": "Allah raised Idris to a high station.",
+      "type": "revelation",
+      "quranRef": { "surah": 19, "ayah": 57 }
+    }
+  ],
+  "miracles": [],
+  "qawm": "Early generations",
+  "locations": [],
+  "timeline": { "era": "After Adam", "approximate": "Early prophet" },
+  "sources": { "quran": true, "hadith": null, "tafsir": [] }
+}

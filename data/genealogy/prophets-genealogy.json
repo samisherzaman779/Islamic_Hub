@@ -1,0 +1,119 @@
+{
+  "meta": {
+    "version": "1.0",
+    "description": "Prophetic genealogy based on Quran and authentic Islamic scholarship",
+    "sources": ["Quran", "Authentic Hadith", "Established Islamic tradition"],
+    "notes": "Partial trees where lineage is uncertain. Non-prophet persons (Imran, Maryam, Abdullah, Abd al-Muttalib) included for structural accuracy."
+  },
+  "lineageBranches": [
+    {
+      "id": "adam-line",
+      "name": "Adam Lineage",
+      "rootId": "adam",
+      "description": "From Adam through Idris"
+    },
+    {
+      "id": "nuh-line",
+      "name": "Nuh Lineage",
+      "rootId": "nuh",
+      "description": "From Nuh to Ibrahim and descendants"
+    },
+    {
+      "id": "ibrahim-ismail",
+      "name": "Ibrahim via Ismail",
+      "rootId": "ismail",
+      "description": "Arabian line through Ismail to Muhammad"
+    },
+    {
+      "id": "ibrahim-ishaq",
+      "name": "Ibrahim via Ishaq",
+      "rootId": "ishaq",
+      "description": "Bani Israel line through Ishaq, Yaqub, Yusuf"
+    },
+    {
+      "id": "musa-line",
+      "name": "Musa & Harun",
+      "rootId": "imran",
+      "description": "Sons of Imran"
+    },
+    {
+      "id": "dawud-line",
+      "name": "Dawud Lineage",
+      "rootId": "dawud",
+      "description": "Dawud and Sulayman"
+    },
+    {
+      "id": "zakariya-line",
+      "name": "Zakariya Lineage",
+      "rootId": "zakariya",
+      "description": "Zakariya and Yahya"
+    },
+    {
+      "id": "isa-line",
+      "name": "Isa",
+      "rootId": "maryam",
+      "description": "Isa, son of Maryam"
+    }
+  ],
+  "nodes": [
+    { "id": "adam", "name": "Adam", "arabic": "آدم", "type": "prophet", "generation": 0, "order": 1 },
+    { "id": "idris", "name": "Idris", "arabic": "إدريس", "type": "prophet", "generation": 1, "order": 2 },
+    { "id": "nuh", "name": "Nuh", "arabic": "نوح", "type": "prophet", "generation": 0, "order": 3 },
+    { "id": "hud", "name": "Hud", "arabic": "هود", "type": "prophet", "generation": 0, "order": 4 },
+    { "id": "salih", "name": "Salih", "arabic": "صالح", "type": "prophet", "generation": 0, "order": 5 },
+    { "id": "ibrahim", "name": "Ibrahim", "arabic": "إبراهيم", "type": "prophet", "generation": 1, "order": 6 },
+    { "id": "lut", "name": "Lut", "arabic": "لوط", "type": "prophet", "generation": 0, "order": 7, "uncertainParent": true, "note": "Nephew of Ibrahim (son of Haran)" },
+    { "id": "ismail", "name": "Isma'il", "arabic": "إسماعيل", "type": "prophet", "generation": 2, "order": 8 },
+    { "id": "ishaq", "name": "Ishaq", "arabic": "إسحاق", "type": "prophet", "generation": 2, "order": 9 },
+    { "id": "yaqub", "name": "Yaqub", "arabic": "يعقوب", "type": "prophet", "generation": 3, "order": 10 },
+    { "id": "yusuf", "name": "Yusuf", "arabic": "يوسف", "type": "prophet", "generation": 4, "order": 11 },
+    { "id": "ayyub", "name": "Ayyub", "arabic": "أيوب", "type": "prophet", "generation": 0, "order": 12 },
+    { "id": "shuayb", "name": "Shu'ayb", "arabic": "شعيب", "type": "prophet", "generation": 0, "order": 13 },
+    { "id": "imran", "name": "Imran", "arabic": "عمران", "type": "person", "generation": 0, "order": 14 },
+    { "id": "musa", "name": "Musa", "arabic": "موسى", "type": "prophet", "generation": 1, "order": 15 },
+    { "id": "harun", "name": "Harun", "arabic": "هارون", "type": "prophet", "generation": 1, "order": 16 },
+    { "id": "dhul-kifl", "name": "Dhu'l-Kifl", "arabic": "ذو الكفل", "type": "prophet", "generation": 0, "order": 17 },
+    { "id": "dawud", "name": "Dawud", "arabic": "داود", "type": "prophet", "generation": 0, "order": 18 },
+    { "id": "sulayman", "name": "Sulayman", "arabic": "سليمان", "type": "prophet", "generation": 1, "order": 19 },
+    { "id": "ilyas", "name": "Ilyas", "arabic": "إلياس", "type": "prophet", "generation": 0, "order": 20 },
+    { "id": "alyasa", "name": "Alyasa'", "arabic": "اليسع", "type": "prophet", "generation": 0, "order": 21 },
+    { "id": "yunus", "name": "Yunus", "arabic": "يونس", "type": "prophet", "generation": 0, "order": 22 },
+    { "id": "zakariya", "name": "Zakariya", "arabic": "زكريا", "type": "prophet", "generation": 0, "order": 23 },
+    { "id": "yahya", "name": "Yahya", "arabic": "يحيى", "type": "prophet", "generation": 1, "order": 24 },
+    { "id": "maryam", "name": "Maryam", "arabic": "مريم", "type": "person", "generation": 0, "order": 25 },
+    { "id": "isa", "name": "Isa", "arabic": "عيسى", "type": "prophet", "generation": 1, "order": 26 },
+    { "id": "abd-al-muttalib", "name": "Abd al-Muttalib", "arabic": "عبد المطلب", "type": "person", "generation": 0, "order": 27 },
+    { "id": "abdullah", "name": "Abdullah", "arabic": "عبدالله", "type": "person", "generation": 1, "order": 28 },
+    { "id": "prophet-muhammad", "name": "Muhammad", "arabic": "محمد", "type": "prophet", "generation": 2, "order": 29 }
+  ],
+  "edges": [
+    { "source": "adam", "target": "idris", "relation": "parent_of" },
+    { "source": "idris", "target": "nuh", "relation": "ancestor_of", "generationsSkipped": true, "note": "Lineage through Sheth" },
+    { "source": "nuh", "target": "ibrahim", "relation": "parent_of" },
+    { "source": "nuh", "target": "hud", "relation": "ancestor_of", "generationsSkipped": true, "note": "Hud sent to Aad, descendant of Nuh" },
+    { "source": "nuh", "target": "salih", "relation": "ancestor_of", "generationsSkipped": true, "note": "Salih sent to Thamud, descendant of Nuh" },
+    { "source": "ibrahim", "target": "lut", "relation": "ancestor_of", "generationsSkipped": true, "note": "Lut nephew of Ibrahim (son of Haran)" },
+    { "source": "ibrahim", "target": "shuayb", "relation": "ancestor_of", "generationsSkipped": true, "note": "Shu'ayb sent to Madyan, from Ibrahim's line" },
+    { "source": "ishaq", "target": "ayyub", "relation": "ancestor_of", "generationsSkipped": true, "note": "Ayyub from Bani Israel" },
+    { "source": "ishaq", "target": "dhul-kifl", "relation": "ancestor_of", "generationsSkipped": true, "note": "Dhu'l-Kifl from Bani Israel" },
+    { "source": "ishaq", "target": "ilyas", "relation": "ancestor_of", "generationsSkipped": true, "note": "Ilyas from Bani Israel" },
+    { "source": "ilyas", "target": "alyasa", "relation": "ancestor_of", "generationsSkipped": true, "note": "Alyasa successor of Ilyas" },
+    { "source": "ishaq", "target": "yunus", "relation": "ancestor_of", "generationsSkipped": true, "note": "Yunus from Bani Israel" },
+    { "source": "ibrahim", "target": "ismail", "relation": "parent_of" },
+    { "source": "ibrahim", "target": "ishaq", "relation": "parent_of" },
+    { "source": "ishaq", "target": "yaqub", "relation": "parent_of" },
+    { "source": "yaqub", "target": "yusuf", "relation": "parent_of" },
+    { "source": "yaqub", "target": "imran", "relation": "ancestor_of", "generationsSkipped": true, "note": "Imran/Amram descendant of Levi (Yaqub's son)" },
+    { "source": "ishaq", "target": "dawud", "relation": "ancestor_of", "generationsSkipped": true, "note": "Dawud from tribe of Judah (Yaqub's son)" },
+    { "source": "imran", "target": "zakariya", "relation": "ancestor_of", "generationsSkipped": true, "note": "Zakariya relative of Maryam's family" },
+    { "source": "harun", "target": "maryam", "relation": "ancestor_of", "generationsSkipped": true, "note": "Maryam from House of Imran, descendant of Harun" },
+    { "source": "imran", "target": "musa", "relation": "parent_of" },
+    { "source": "imran", "target": "harun", "relation": "parent_of" },
+    { "source": "dawud", "target": "sulayman", "relation": "parent_of" },
+    { "source": "zakariya", "target": "yahya", "relation": "parent_of" },
+    { "source": "maryam", "target": "isa", "relation": "parent_of" },
+    { "source": "ismail", "target": "abd-al-muttalib", "relation": "ancestor_of", "generationsSkipped": true, "note": "Many generations between Ismail and Abd al-Muttalib (Quraysh, Banu Hashim)" },
+    { "source": "abd-al-muttalib", "target": "abdullah", "relation": "parent_of" },
+    { "source": "abdullah", "target": "prophet-muhammad", "relation": "parent_of" }
+  ]
+}

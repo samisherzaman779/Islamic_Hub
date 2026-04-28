@@ -1,0 +1,16 @@
+@@@@ CHAPTER:sample-chapter
+title_ur: نمونہ باب
+title_en: Sample chapter
+keywords: sample, intro
+era: general
+summary_ur: مختصر تعارف — یہ نمونہ ہے۔
+summary_en: Brief intro — this is sample ingest text.
+---
+
+# عنوان اردو|||Heading EN
+
+یہ ایک پیراگراف ہے جو مطالعہ کا نمونہ فراہم کرتا ہے|||This paragraph illustrates the ingest format for bilingual body text.
+
+## ذیلی عنوان|||Subheading EN
+
+> حوالہ یا اقتباس|||Quote or excerpt for demonstration.

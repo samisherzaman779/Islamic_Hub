@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "description": "Manual regression prompts after preprocess + rebuild-index. Expect grounded answers; knowledge rows need indexed knowledge chunks.",
+  "prompts": [
+    {
+      "id": "quran-ref",
+      "message": "What does Surah 1 say about the path?",
+      "expect": "quran or hadith context"
+    },
+    {
+      "id": "sahaba-bio",
+      "message": "Who was Abu Bakr and what is he known for?",
+      "expect": "knowledge and/or hadith"
+    },
+    {
+      "id": "ibadat",
+      "message": "How to perform wudu in brief?",
+      "expect": "ibadat and/or hadith"
+    },
+    {
+      "id": "urdu-knowledge",
+      "message": "عمر بن خطاب کون تھے؟",
+      "expect": "knowledge"
+    }
+  ],
+  "checklist": [
+    "Run: npx tsx scripts/preprocess/run.ts",
+    "Run: npm run rebuild-index",
+    "Set GROQ_API_KEY, VECTOR_STORE=local or DATABASE_URL",
+    "POST /api/chat with each message; review citations and lowConfidence flag"
+  ]
+}

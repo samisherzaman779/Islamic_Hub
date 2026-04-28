@@ -1,0 +1,64 @@
+{
+  "id": "muqadima",
+  "title": {
+    "urdu": "مقدمہ",
+    "english": "Introduction"
+  },
+  "summary": {
+    "urdu": "اس سلسلے کا مقصد، حوالوں کا انداز، اور قاری کی رہنمائی — تاریخی خلاصے ہیں، نہ احادیث کا متن۔",
+    "english": "Purpose of this reader series, how citations work, and guidance for study—these are historical summaries, not a Prophetic hadith corpus."
+  },
+  "keywords": ["introduction", "series purpose", "how to read", "historical study", "methodology"],
+  "era": "book-intro",
+  "sections": [
+    {
+      "id": "m-h1",
+      "type": "heading",
+      "urdu": "اس سلسلے کا مقصد",
+      "english": "Purpose of this series"
+    },
+    {
+      "id": "m-p1",
+      "type": "paragraph",
+      "urdu": "یہ ابواب سیرت و تاریخ کے خلاصے ہیں — طالب علم کے لیے مطالعہ، نہ احادیث نبویٴ کا متن۔ حوالہ جات کلاسیکی مآخذ پر مبنی ہیں۔",
+      "english": "These chapters are concise historical narratives for study. They are not a Prophetic hadith corpus. For detailed chains and critical scholarship, consult specialist historians and source editions. Quranic cross-links appear when a verse is cited, e.g. 2:255; major hadith works may appear as Bukhari 1 when named in the text."
+    },
+    {
+      "id": "m-sh1",
+      "type": "subheading",
+      "urdu": "وضاحت",
+      "english": "Clarification"
+    },
+    {
+      "id": "m-q1",
+      "type": "quote",
+      "urdu": "تاریخی نقل برائے مطالعہ ہے؛ اذکار و عبادات کے لیے قرآن و سنت کے مجرد متون پر منحصر ہوں۔",
+      "english": "Historical reportage is for context; for worship and creed, rely on the primary texts of Qurʾan and hadith in consultation with qualified scholarship."
+    },
+    {
+      "id": "m-n1",
+      "type": "note",
+      "urdu": "اگر app میں حدیث کوریج مکمل نہ ہو تو ربط اندرونی صفحے پر مماثل مضمون دکھائے گا — مجموعہ ِفراہم صارف کے انڈیکس سے یقینی بنانے کے لیے مفید۔",
+      "english": "If a hadith link shows an empty or partial collection, your deployment index may not include that book yet—links still use the same URL scheme as the main Hadith browser."
+    },
+    {
+      "id": "m-h2",
+      "type": "heading",
+      "urdu": "کس طرح پڑھیں",
+      "english": "How to read"
+    },
+    {
+      "id": "m-p2",
+      "type": "paragraph",
+      "urdu": "باب منتخب کریں؛ اردو و انگریزی کے درمیان اوپر والے ٹوگل سے بدلیں؛ اگلے/پچھلے باب کے لیے نیچے دیے گئے روابط استعمال کریں۔",
+      "english": "Choose a chapter; use the site language toggle for Urdu or English; use next/previous links at the bottom. Try reading modes (default, paper, night) in the bar above. The contents panel tracks headings as you scroll."
+    },
+    {
+      "id": "m-hr1",
+      "type": "hadith_ref",
+      "urdu": "عقیدۂ توحید کی بنیاد پر تعلیم: صحیح بخاری و مسلم۔",
+      "english": "Foundational hadith for creed: central collections include Sahih al-Bukhari and Sahih Muslim.",
+      "ref": { "kind": "hadith", "collection": "Sahih al-Bukhari", "hadithNumber": 1 }
+    }
+  ]
+}

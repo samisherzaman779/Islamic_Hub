@@ -1,0 +1,101 @@
+{
+  "prayers": [
+    {
+      "id": "fajr",
+      "name": "Fajr",
+      "nameUrdu": "فجر",
+      "rakat": 2,
+      "steps": [
+        { "step": 1, "title": "Takbir", "arabic": "الله أكبر", "urdu": "اللہ اکبر", "english": "Allah is the Greatest", "image": "takbeer.jfif", "audioType": "tts" },
+        { "step": 2, "title": "Thana", "arabic": "سُبْحَانَكَ اللَّهُمَّ وَبِحَمْدِكَ وَتَبَارَكَ اسْمُكَ وَتَعَالَى جَدُّكَ وَلاَ إِلَهَ غَيْرُكَ", "urdu": "پاک ہے تو اے اللہ اور تیری تعریف...", "english": "Glory be to You, O Allah, and praise be to You...", "image": "qiyam.jfif", "audioType": "tts" },
+        { "step": 3, "title": "Taawwuz", "arabic": "أَعُوذُ بِاللهِ مِنَ الشَّيْطَانِ الرَّجِيمِ", "urdu": "میں شیطان مردود سے اللہ کی پناہ مانگتا ہوں۔", "english": "I seek refuge in Allah from the accursed Satan.", "image": "qiyam.jfif", "audioType": "tts" },
+        { "step": 4, "title": "Surah Al-Fatiha", "arabic": "الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ...", "urdu": "سب تعریفیں اللہ کے لیے ہیں...", "english": "All praise is due to Allah, Lord of all the worlds...", "image": "qiyam.jfif", "audioType": "quran", "surah": 1, "ayahRange": [1, 7] },
+        { "step": 5, "title": "Surah Al-Ikhlas", "arabic": "قُلْ هُوَ اللَّهُ أَحَدٌ...", "urdu": "کہو وہ اللہ ایک ہے...", "english": "Say: He is Allah, the One...", "image": "qiyam.jfif", "audioType": "quran", "surah": 112, "ayahRange": [1, 4] },
+        { "step": 6, "title": "Takbir (Ruku)", "arabic": "الله أكبر", "urdu": "اللہ اکبر", "english": "Allah is the Greatest", "image": "takbeer.jfif", "audioType": "tts" },
+        { "step": 7, "title": "Ruku", "arabic": "سُبْحَانَ رَبِّيَ الْعَظِيمِ", "urdu": "میرا رب بڑا ہے، پاک ہے۔", "english": "Glory to my Lord, the Most Great.", "image": "ruku.jfif", "audioType": "tts" },
+        { "step": 8, "title": "Standing (I'tidal)", "arabic": "سَمِعَ اللَّهُ لِمَنْ حَمِدَهُ * رَبَّنَا وَلَكَ الْحَمْدُ", "urdu": "اللہ نے اس کی سنی جو اس کی حمد کی۔ اے ہمارے رب، تیری ہی تعریف ہے۔", "english": "Allah hears whoever praises Him. Our Lord, to You is all praise.", "image": "standing.jfif", "audioType": "tts" },
+        { "step": 9, "title": "Takbir (Sajdah)", "arabic": "الله أكبر", "urdu": "اللہ اکبر", "english": "Allah is the Greatest", "image": "takbeer.jfif", "audioType": "tts" },
+        { "step": 10, "title": "Sajdah", "arabic": "سُبْحَانَ رَبِّيَ الْأَعْلَى", "urdu": "میرا رب بلندتر ہے، پاک ہے۔", "english": "Glory to my Lord, the Most High.", "image": "sujood.jfif", "audioType": "tts" },
+        { "step": 11, "title": "Sitting (Jalsa)", "arabic": "رَبِّ اغْفِرْ لِي", "urdu": "اے رب، مجھے معاف فرما۔", "english": "O Lord, forgive me.", "image": "sitting.jfif", "audioType": "tts" },
+        { "step": 12, "title": "Second Sajdah", "arabic": "سُبْحَانَ رَبِّيَ الْأَعْلَى", "urdu": "میرا رب بلندتر ہے، پاک ہے۔", "english": "Glory to my Lord, the Most High.", "image": "sujood.jfif", "audioType": "tts" },
+        { "step": 13, "title": "Rakat 2 - Fatiha & Ikhlas", "arabic": "بِسْمِ اللهِ... الْحَمْدُ لِلَّهِ... قُلْ هُوَ اللَّهُ أَحَدٌ...", "urdu": "بسم اللہ... الحمد للہ... قُلْ هُوَ اللَّهُ أَحَدٌ...", "english": "Bismillah... Al-Fatiha... Al-Ikhlas...", "image": "qiyam.jfif", "audioType": "quran", "surah": 1, "ayahRange": [1, 7] },
+        { "step": 14, "title": "Tashahhud", "arabic": "التَّحِيَّاتُ لِلَّهِ وَالصَّلَوَاتُ وَالطَّيِّبَاتُ...", "urdu": "تمام تحیتیں، دعائیں اور پاک باتیں اللہ کے لیے ہیں...", "english": "All greetings, prayers, and good words are for Allah...", "image": "sitting.jfif", "audioType": "tts" },
+        { "step": 15, "title": "Salam", "arabic": "السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ", "urdu": "تم پر سلام، اللہ کی رحمت اور برکتیں۔", "english": "Peace be upon you all, and the mercy of Allah and His blessings.", "image": "salam.jfif", "audioType": "tts" }
+      ]
+    },
+    {
+      "id": "zuhr",
+      "name": "Zuhr",
+      "nameUrdu": "ظہر",
+      "rakat": 4,
+      "steps": [
+        { "step": 1, "title": "Takbir", "arabic": "الله أكبر", "urdu": "اللہ اکبر", "english": "Allah is the Greatest", "image": "takbeer.jfif", "audioType": "tts" },
+        { "step": 2, "title": "Thana", "arabic": "سُبْحَانَكَ اللَّهُمَّ وَبِحَمْدِكَ...", "urdu": "پاک ہے تو اے اللہ...", "english": "Glory be to You, O Allah...", "image": "qiyam.jfif", "audioType": "tts" },
+        { "step": 3, "title": "Taawwuz", "arabic": "أَعُوذُ بِاللهِ مِنَ الشَّيْطَانِ الرَّجِيمِ", "urdu": "میں شیطان مردود سے اللہ کی پناہ مانگتا ہوں۔", "english": "I seek refuge in Allah from the accursed Satan.", "image": "qiyam.jfif", "audioType": "tts" },
+        { "step": 4, "title": "Surah Al-Fatiha & Ikhlas", "arabic": "الْحَمْدُ لِلَّهِ... قُلْ هُوَ اللَّهُ أَحَدٌ...", "urdu": "سب تعریفیں اللہ کے لیے...", "english": "All praise is due to Allah...", "image": "qiyam.jfif", "audioType": "quran", "surah": 1, "ayahRange": [1, 7] },
+        { "step": 5, "title": "Ruku", "arabic": "سُبْحَانَ رَبِّيَ الْعَظِيمِ", "urdu": "میرا رب بڑا ہے، پاک ہے۔", "english": "Glory to my Lord, the Most Great.", "image": "ruku.jfif", "audioType": "tts" },
+        { "step": 6, "title": "I'tidal", "arabic": "سَمِعَ اللَّهُ لِمَنْ حَمِدَهُ * رَبَّنَا وَلَكَ الْحَمْدُ", "urdu": "اللہ نے اس کی سنی...", "english": "Allah hears whoever praises Him...", "image": "standing.jfif", "audioType": "tts" },
+        { "step": 7, "title": "Sajdah", "arabic": "سُبْحَانَ رَبِّيَ الْأَعْلَى", "urdu": "میرا رب بلندتر ہے، پاک ہے۔", "english": "Glory to my Lord, the Most High.", "image": "sujood.jfif", "audioType": "tts" },
+        { "step": 8, "title": "Jalsa", "arabic": "رَبِّ اغْفِرْ لِي", "urdu": "اے رب، مجھے معاف فرما۔", "english": "O Lord, forgive me.", "image": "sitting.jfif", "audioType": "tts" },
+        { "step": 9, "title": "Second Sajdah", "arabic": "سُبْحَانَ رَبِّيَ الْأَعْلَى", "urdu": "میرا رب بلندتر ہے، پاک ہے۔", "english": "Glory to my Lord, the Most High.", "image": "sujood.jfif", "audioType": "tts" },
+        { "step": 10, "title": "Rakat 2-4 (condensed)", "arabic": "بِسْمِ اللهِ... الْحَمْدُ لِلَّهِ...", "urdu": "بسم اللہ... الحمد للہ...", "english": "Bismillah... Al-Fatiha...", "image": "qiyam.jfif", "audioType": "quran", "surah": 1, "ayahRange": [1, 7] },
+        { "step": 11, "title": "Tashahhud", "arabic": "التَّحِيَّاتُ لِلَّهِ...", "urdu": "تمام تحیتیں اللہ کے لیے ہیں...", "english": "All greetings are for Allah...", "image": "sitting.jfif", "audioType": "tts" },
+        { "step": 12, "title": "Salam", "arabic": "السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ", "urdu": "تم پر سلام...", "english": "Peace be upon you all...", "image": "salam.jfif", "audioType": "tts" }
+      ]
+    },
+    {
+      "id": "asr",
+      "name": "Asr",
+      "nameUrdu": "عصر",
+      "rakat": 4,
+      "steps": [
+        { "step": 1, "title": "Takbir", "arabic": "الله أكبر", "urdu": "اللہ اکبر", "english": "Allah is the Greatest", "image": "takbeer.jfif", "audioType": "tts" },
+        { "step": 2, "title": "Thana", "arabic": "سُبْحَانَكَ اللَّهُمَّ وَبِحَمْدِكَ...", "urdu": "پاک ہے تو اے اللہ...", "english": "Glory be to You, O Allah...", "image": "qiyam.jfif", "audioType": "tts" },
+        { "step": 3, "title": "Taawwuz & Fatiha & Ikhlas", "arabic": "أَعُوذُ بِاللهِ... الْحَمْدُ لِلَّهِ... قُلْ هُوَ اللَّهُ أَحَدٌ...", "urdu": "میں شیطان مردود سے...", "english": "I seek refuge... Al-Fatiha... Al-Ikhlas...", "image": "qiyam.jfif", "audioType": "quran", "surah": 1, "ayahRange": [1, 7] },
+        { "step": 4, "title": "Ruku", "arabic": "سُبْحَانَ رَبِّيَ الْعَظِيمِ", "urdu": "میرا رب بڑا ہے، پاک ہے۔", "english": "Glory to my Lord, the Most Great.", "image": "ruku.jfif", "audioType": "tts" },
+        { "step": 5, "title": "I'tidal", "arabic": "سَمِعَ اللَّهُ لِمَنْ حَمِدَهُ * رَبَّنَا وَلَكَ الْحَمْدُ", "urdu": "اللہ نے اس کی سنی...", "english": "Allah hears whoever praises Him...", "image": "standing.jfif", "audioType": "tts" },
+        { "step": 6, "title": "Sajdah", "arabic": "سُبْحَانَ رَبِّيَ الْأَعْلَى", "urdu": "میرا رب بلندتر ہے، پاک ہے۔", "english": "Glory to my Lord, the Most High.", "image": "sujood.jfif", "audioType": "tts" },
+        { "step": 7, "title": "Jalsa", "arabic": "رَبِّ اغْفِرْ لِي", "urdu": "اے رب، مجھے معاف فرما۔", "english": "O Lord, forgive me.", "image": "sitting.jfif", "audioType": "tts" },
+        { "step": 8, "title": "Second Sajdah", "arabic": "سُبْحَانَ رَبِّيَ الْأَعْلَى", "urdu": "میرا رب بلندتر ہے، پاک ہے۔", "english": "Glory to my Lord, the Most High.", "image": "sujood.jfif", "audioType": "tts" },
+        { "step": 9, "title": "Tashahhud", "arabic": "التَّحِيَّاتُ لِلَّهِ...", "urdu": "تمام تحیتیں اللہ کے لیے ہیں...", "english": "All greetings are for Allah...", "image": "sitting.jfif", "audioType": "tts" },
+        { "step": 10, "title": "Salam", "arabic": "السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ", "urdu": "تم پر سلام...", "english": "Peace be upon you all...", "image": "salam.jfif", "audioType": "tts" }
+      ]
+    },
+    {
+      "id": "maghrib",
+      "name": "Maghrib",
+      "nameUrdu": "مغرب",
+      "rakat": 3,
+      "steps": [
+        { "step": 1, "title": "Takbir", "arabic": "الله أكبر", "urdu": "اللہ اکبر", "english": "Allah is the Greatest", "image": "takbeer.jfif", "audioType": "tts" },
+        { "step": 2, "title": "Thana", "arabic": "سُبْحَانَكَ اللَّهُمَّ وَبِحَمْدِكَ...", "urdu": "پاک ہے تو اے اللہ...", "english": "Glory be to You, O Allah...", "image": "qiyam.jfif", "audioType": "tts" },
+        { "step": 3, "title": "Taawwuz & Fatiha & Ikhlas", "arabic": "أَعُوذُ بِاللهِ... الْحَمْدُ لِلَّهِ...", "urdu": "میں شیطان مردود سے...", "english": "I seek refuge... Al-Fatiha... Al-Ikhlas...", "image": "qiyam.jfif", "audioType": "quran", "surah": 1, "ayahRange": [1, 7] },
+        { "step": 4, "title": "Ruku", "arabic": "سُبْحَانَ رَبِّيَ الْعَظِيمِ", "urdu": "میرا رب بڑا ہے، پاک ہے۔", "english": "Glory to my Lord, the Most Great.", "image": "ruku.jfif", "audioType": "tts" },
+        { "step": 5, "title": "I'tidal", "arabic": "سَمِعَ اللَّهُ لِمَنْ حَمِدَهُ * رَبَّنَا وَلَكَ الْحَمْدُ", "urdu": "اللہ نے اس کی سنی...", "english": "Allah hears whoever praises Him...", "image": "standing.jfif", "audioType": "tts" },
+        { "step": 6, "title": "Sajdah", "arabic": "سُبْحَانَ رَبِّيَ الْأَعْلَى", "urdu": "میرا رب بلندتر ہے، پاک ہے۔", "english": "Glory to my Lord, the Most High.", "image": "sujood.jfif", "audioType": "tts" },
+        { "step": 7, "title": "Jalsa", "arabic": "رَبِّ اغْفِرْ لِي", "urdu": "اے رب، مجھے معاف فرما۔", "english": "O Lord, forgive me.", "image": "sitting.jfif", "audioType": "tts" },
+        { "step": 8, "title": "Second Sajdah", "arabic": "سُبْحَانَ رَبِّيَ الْأَعْلَى", "urdu": "میرا رب بلندتر ہے، پاک ہے۔", "english": "Glory to my Lord, the Most High.", "image": "sujood.jfif", "audioType": "tts" },
+        { "step": 9, "title": "Tashahhud", "arabic": "التَّحِيَّاتُ لِلَّهِ...", "urdu": "تمام تحیتیں اللہ کے لیے ہیں...", "english": "All greetings are for Allah...", "image": "sitting.jfif", "audioType": "tts" },
+        { "step": 10, "title": "Salam", "arabic": "السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ", "urdu": "تم پر سلام...", "english": "Peace be upon you all...", "image": "salam.jfif", "audioType": "tts" }
+      ]
+    },
+    {
+      "id": "isha",
+      "name": "Isha",
+      "nameUrdu": "عشاء",
+      "rakat": 4,
+      "steps": [
+        { "step": 1, "title": "Takbir", "arabic": "الله أكبر", "urdu": "اللہ اکبر", "english": "Allah is the Greatest", "image": "takbeer.jfif", "audioType": "tts" },
+        { "step": 2, "title": "Thana", "arabic": "سُبْحَانَكَ اللَّهُمَّ وَبِحَمْدِكَ...", "urdu": "پاک ہے تو اے اللہ...", "english": "Glory be to You, O Allah...", "image": "qiyam.jfif", "audioType": "tts" },
+        { "step": 3, "title": "Taawwuz & Fatiha & Ikhlas", "arabic": "أَعُوذُ بِاللهِ... الْحَمْدُ لِلَّهِ...", "urdu": "میں شیطان مردود سے...", "english": "I seek refuge... Al-Fatiha... Al-Ikhlas...", "image": "qiyam.jfif", "audioType": "quran", "surah": 1, "ayahRange": [1, 7] },
+        { "step": 4, "title": "Ruku", "arabic": "سُبْحَانَ رَبِّيَ الْعَظِيمِ", "urdu": "میرا رب بڑا ہے، پاک ہے۔", "english": "Glory to my Lord, the Most Great.", "image": "ruku.jfif", "audioType": "tts" },
+        { "step": 5, "title": "I'tidal", "arabic": "سَمِعَ اللَّهُ لِمَنْ حَمِدَهُ * رَبَّنَا وَلَكَ الْحَمْدُ", "urdu": "اللہ نے اس کی سنی...", "english": "Allah hears whoever praises Him...", "image": "standing.jfif", "audioType": "tts" },
+        { "step": 6, "title": "Sajdah", "arabic": "سُبْحَانَ رَبِّيَ الْأَعْلَى", "urdu": "میرا رب بلندتر ہے، پاک ہے۔", "english": "Glory to my Lord, the Most High.", "image": "sujood.jfif", "audioType": "tts" },
+        { "step": 7, "title": "Jalsa", "arabic": "رَبِّ اغْفِرْ لِي", "urdu": "اے رب، مجھے معاف فرما۔", "english": "O Lord, forgive me.", "image": "sitting.jfif", "audioType": "tts" },
+        { "step": 8, "title": "Second Sajdah", "arabic": "سُبْحَانَ رَبِّيَ الْأَعْلَى", "urdu": "میرا رب بلندتر ہے، پاک ہے۔", "english": "Glory to my Lord, the Most High.", "image": "sujood.jfif", "audioType": "tts" },
+        { "step": 9, "title": "Tashahhud", "arabic": "التَّحِيَّاتُ لِلَّهِ...", "urdu": "تمام تحیتیں اللہ کے لیے ہیں...", "english": "All greetings are for Allah...", "image": "sitting.jfif", "audioType": "tts" },
+        { "step": 10, "title": "Salam", "arabic": "السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ", "urdu": "تم پر سلام...", "english": "Peace be upon you all...", "image": "salam.jfif", "audioType": "tts" }
+      ]
+    }
+  ]
+}

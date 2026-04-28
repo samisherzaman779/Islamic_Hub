@@ -1,0 +1,15 @@
+{
+  "id": "musa",
+  "summary": "Musa (موسى) received the Tawrat (Torah), led Bani Israel out of Egypt, parted the sea, and spoke directly with Allah on Mount Sinai.",
+  "key_events": [
+    {"id":"musa-bush","title":"Burning bush","description":"Allah spoke to Musa from the burning bush and appointed him as a prophet.","type":"revelation","location":"Sinai","quranRef":{"surah":20,"ayah":11}},
+    {"id":"musa-pharaoh","title":"Confrontation with Pharaoh","description":"Musa and Harun confronted Pharaoh with signs. Pharaoh's magicians believed.","type":"calling","location":"Egypt","relatedEntities":["harun","Pharaoh"],"quranRef":{"surah":7,"ayah":103}},
+    {"id":"musa-sea","title":"Parting of the sea","description":"Allah parted the sea for Bani Israel. Pharaoh and his army were drowned.","type":"miracle","location":"Red Sea","quranRef":{"surah":20,"ayah":77}},
+    {"id":"musa-tawrat","title":"Receiving the Tawrat","description":"Musa received the Torah on Mount Sinai during forty nights.","type":"revelation","location":"Sinai","quranRef":{"surah":7,"ayah":142}}
+  ],
+  "miracles": ["Staff turning into serpent","White hand","Parting of the Red Sea","Water from rock","Direct speech with Allah"],
+  "qawm": "Bani Israel",
+  "locations": ["Egypt","Madyan","Sinai"],
+  "timeline": {"era": "~1400 BCE", "approximate": "Exodus period"},
+  "sources": {"quran": true, "hadith": "sahih", "tafsir": ["Tafsir Ibn Kathir"]}
+}

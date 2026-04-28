@@ -1,0 +1,85 @@
+{
+  "id": "ali",
+  "title": {
+    "urdu": "حضرت علی رضی اللہ عنہ",
+    "english": "Ali ibn Abi Talib"
+  },
+  "summary": {
+    "urdu": "چوتھے خلیفہٴ راشد؛ علم و شجاعت؛ سیاسی طور پر جمل، صفین، اور خلف ِرسول ﷺ کی خلافت کا مرکزی دور۔",
+    "english": "The fourth Rightly Guided Caliph; jurist-warrior in memory; politically tied to Camel, Siffin, arbitration, and early fitna narratives."
+  },
+  "keywords": ["Ali", "rashidun", "Camel", "Siffin", "arbitration", "Kufa", "fitna"],
+  "era": "rashidun",
+  "caliphName": {
+    "urdu": "حضرت علی بن ابی طالب رضی اللہ عنہ",
+    "english": "Ali ibn Abi Talib"
+  },
+  "timeline": [
+    {
+      "year": "656 CE",
+      "urdu": "خلافت (روایت ِعام)۔",
+      "english": "Caliphate begins (common classical dating)."
+    },
+    {
+      "year": "661 CE",
+      "urdu": "٤٠ ھ — کوفہ کے قریب شہادت (جمل و صفین کے بعد)۔",
+      "english": "40 AH — martyred near Kufa (after major battles per chronicles)."
+    }
+  ],
+  "sections": [
+    {
+      "id": "al-h0",
+      "type": "heading",
+      "urdu": "تعارف",
+      "english": "Overview"
+    },
+    {
+      "id": "al-p0",
+      "type": "paragraph",
+      "urdu": "حضرت علی رضی اللہ عنہ چوتھے خلیفہٴ راشد ہیں۔ فقہ، تفسیر، اور شجاعت کے حوالے سے ان کا مقام متعدد علمی روایات میں بلند ہے۔ یہاں سیاسی وقایع، دعوے، اور بیانات کا خلاصہ تاریخی آگاہی کے لیے ہے۔",
+      "english": "Ali ibn Abi Talib (Allah be pleased with him) was the fourth Rightly Guided Caliph. Learning, jurisprudence, and courage feature widely in classical memory. Here we summarise political events and claims for historical orientation, not sectarian polemic."
+    },
+    {
+      "id": "al-sh1",
+      "type": "subheading",
+      "urdu": "خلافت کا مرکز",
+      "english": "Seat of rule"
+    },
+    {
+      "id": "al-p1",
+      "type": "paragraph",
+      "urdu": "مدینہ و کوفہ وغیرہ کے درمیان خلافت کے مراکز، مشورے، اور تعینٴٕ والی امور مآخذ کے مطابق اختلافٴٕرائے کے ساتھ بیان کیے جاتے ہیں۔",
+      "english": "Medina, Kufa, and other centres, consultation, and appointments are described differently in sources; compare critical histories."
+    },
+    {
+      "id": "al-h1",
+      "type": "heading",
+      "urdu": "اہم وقایعٴٕ (خاکہ)",
+      "english": "Major events (outline)"
+    },
+    {
+      "id": "al-p2",
+      "type": "paragraph",
+      "urdu": "جمل، صفین، اتحادٴٕ قضاء، مذاکرات، اور بعد ازاں تنازبات — مفصل مرویاتٴٕمختلفٴٕنسل میں۔",
+      "english": "The Battle of the Camel, Siffin, the arbitration, negotiations, and later phases appear across competing narratives. Read balanced surveys before drawing fixed conclusions."
+    },
+    {
+      "id": "al-q1",
+      "type": "quote",
+      "urdu": "عدلٴٕنسب کے ساتھ صبر و مشورا — یہ موضوع علما و مؤرخین کے اندرازٴٕنقل کے ساتھ پیش کیا جاتا ہے۔",
+      "english": "Justice, patience, and consultation are repeatedly tied to his image in the ethical strand of the classical tradition (paraphrased for clarity)."
+    },
+    {
+      "id": "al-h2",
+      "type": "heading",
+      "urdu": "خاتمٴٕدور",
+      "english": "End of life"
+    },
+    {
+      "id": "al-p3",
+      "type": "paragraph",
+      "urdu": "٤٠ ھ / ٦٦١ عیسوی: کوفہ کے قریب (روایاتٴٕمختلف) شہادت — قبرٴٕمبارک نجف اشرفٴٕنقلٴٕمشہورٴٕعامٴٕبااحترامٴٕنسبت۔",
+      "english": "661 CE: martyred near Kufa, according to the standard chronology used in compendia. The noble resting-place at Najaf is a matter of pious veneration, not a claim of this app."
+    }
+  ]
+}

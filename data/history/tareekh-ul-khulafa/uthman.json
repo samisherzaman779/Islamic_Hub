@@ -1,0 +1,85 @@
+{
+  "id": "uthman",
+  "title": {
+    "urdu": "حضرت عثمان رضی اللہ عنہ",
+    "english": "Uthman ibn Affan"
+  },
+  "summary": {
+    "urdu": "تیسرے خلیفہٴ راشد؛ قرآن کی یکساں نسخے اور انتظامی دور؛ آخر میں فتنٴٕ دور کی کشیدگی۔",
+    "english": "The third Rightly Guided Caliph; linked to a unified mushaf and administration; late unrest culminates in siege and martyrdom (35 AH / 656 CE in standard handbooks)."
+  },
+  "keywords": ["Uthman", "rashidun", "mushaf", "codex", "fitna", "656 CE"],
+  "era": "rashidun",
+  "caliphName": {
+    "urdu": "حضرت عثمان بن عفان رضی اللہ عنہ",
+    "english": "Uthman ibn Affan"
+  },
+  "timeline": [
+    {
+      "year": "644 CE",
+      "urdu": "خلافت۔",
+      "english": "Accession."
+    },
+    {
+      "year": "656 CE",
+      "urdu": "٣٥ ھ — محاصرٴٕ اور شہادت (روایت ِعام)۔",
+      "english": "35 AH — siege and martyrdom (common narrative dating)."
+    }
+  ],
+  "sections": [
+    {
+      "id": "ut-h0",
+      "type": "heading",
+      "urdu": "تعارف",
+      "english": "Overview"
+    },
+    {
+      "id": "ut-p0",
+      "type": "paragraph",
+      "urdu": "حضرت عثمان رضی اللہ عنہ تیسرے خلیفہٴ راشد ہیں۔ اجماع ِنقل کی رو سے قرآن کی ایک متعین ِنُسخٴۂِ جامع کے اہتمام سے ان کا نام وابستہ ہے؛ یہ عمل تاریخی اجماعی بیان ہے، افرادٴمخصوص کے لیے استدلال ِمطلق کے طور پر نہیں۔",
+      "english": "Uthman ibn Affan (Allah be pleased with him) was the third Rightly Guided Caliph. Broad narrative tradition links him to a unified, authoritative mushaf (codex) of the Qur'an for the ummah; take this as a classical communal account, not a substitute for tafsīr or legal methodology."
+    },
+    {
+      "id": "ut-sh1",
+      "type": "subheading",
+      "urdu": "انتظام",
+      "english": "Administration"
+    },
+    {
+      "id": "ut-p1",
+      "type": "paragraph",
+      "urdu": "سلطنت کے پھیلاؤ کے ساتھ صوبے، محصولات، اور تعینات ِاَمُور کو درست کرنے کی روایتیں ملتی ہیں۔",
+      "english": "Chronicles describe managing expansion through provinces, revenues, and appointments—details vary by source."
+    },
+    {
+      "id": "ut-h1",
+      "type": "heading",
+      "urdu": "آخری برس",
+      "english": "Final years and unrest"
+    },
+    {
+      "id": "ut-p2",
+      "type": "paragraph",
+      "urdu": "تنازعات، شکایات، اور مالی و انتظامی امور کے گرد اختلافات میں اضافا ہوا۔ آخر کار محاصرٴٕ گھر، اور ٣٥ ھ / ٦٥٦ عیسوی (روایتی بآغلبیت) شہادت — تفصیل مآخذ و محققین کے کام۔",
+      "english": "Discontent about appointments and policy grew. The siege of his house and his martyrdom in 35 AH / 656 CE (commonly given in handbooks) belong to the narrative complex of fitna; read specialist histories for full debate."
+    },
+    {
+      "id": "ut-q1",
+      "type": "quote",
+      "urdu": "مسلمانوں کے اتحاد و قرآن ِواحد کے تحفظ کے لیے کوشاں رہنا — اختلاف ِرائے میں بھی احتمال ِنیک نیتی کا ذکر معتدل مآخذ میں ملتا ہے۔",
+      "english": "A steady concern to preserve the unity of Muslims and a single recension of the Book—merits of his intent are discussed with nuance in later scholarship (this is a thematic summary, not a verbatim quotation)."
+    },
+    {
+      "id": "ut-h2",
+      "type": "heading",
+      "urdu": "خاتمہٴٕ خیال",
+      "english": "Closing note"
+    },
+    {
+      "id": "ut-p3",
+      "type": "paragraph",
+      "urdu": "اس ابواب کا مقصد نقل ِواقعات برائے بصیرت ہے؛ اختلاف ِنژادات، افرادٴٕ معین، اور جذبات سے پاک تحقیق کے لیے اصل مآخذ و دروساتٴٕکلام دیکھیں۔",
+      "english": "This chapter is for context and sobriety. For lineages, named actors, and calm analysis, follow primary and critical histories—not internet summaries alone."
+    }
+  ]
+}

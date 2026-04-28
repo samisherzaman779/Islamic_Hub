@@ -1,0 +1,64 @@
+{
+  "kalmas": [
+    {
+      "id": 1,
+      "name": "Kalima Tayyab",
+      "nameUrdu": "کلمہ طیبہ",
+      "nameEnglish": "Word of Purity",
+      "transliteration": "La ilaha illallah Muhammadur Rasulullah",
+      "arabic": "لَا إِلَٰهَ إِلَّا اللهُ مُحَمَّدٌ رَسُولُ اللهِ",
+      "urdu": "اللہ کے سوا کوئی معبود نہیں، محمد صلی اللہ علیہ وسلم اللہ کے رسول ہیں۔",
+      "english": "There is no god but Allah, and Muhammad is the Messenger of Allah."
+    },
+    {
+      "id": 2,
+      "name": "Kalima Shahadat",
+      "nameUrdu": "کلمہ شہادت",
+      "nameEnglish": "Word of Evidence",
+      "transliteration": "Ashhadu an la ilaha illallah wa ashhadu anna Muhammadan abduhu wa rasuluhu",
+      "arabic": "أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا اللهُ وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ",
+      "urdu": "میں گواہی دیتا ہوں کہ اللہ کے سوا کوئی معبود نہیں، اور میں گواہی دیتا ہوں کہ محمد صلی اللہ علیہ وسلم اس کے بندے اور رسول ہیں۔",
+      "english": "I bear witness that there is no god but Allah, and I bear witness that Muhammad is His servant and Messenger."
+    },
+    {
+      "id": 3,
+      "name": "Kalima Tamjeed",
+      "nameUrdu": "کلمہ تمجید",
+      "nameEnglish": "Word of Majesty",
+      "transliteration": "Subhanallahi wal hamdu lillahi wa la ilaha illallahu wallahu akbar wa la hawla wa la quwwata illa billahil aliyyil azim",
+      "arabic": "سُبْحَانَ اللهِ وَالْحَمْدُ لِلَّهِ وَلَا إِلَٰهَ إِلَّا اللهُ وَاللهُ أَكْبَرُ وَلَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللهِ الْعَلِيِّ الْعَظِيمِ",
+      "urdu": "پاک ہے اللہ، اور سب تعریفیں اللہ کے لیے ہیں، اللہ کے سوا کوئی معبود نہیں، اللہ سب سے بڑا ہے، اور اللہ بلند و برتر کے سوا کوئی طاقت و قوت نہیں۔",
+      "english": "Glory be to Allah, and praise be to Allah. There is no god but Allah. Allah is the Greatest. There is no power or strength except with Allah, the Most High, the Most Great."
+    },
+    {
+      "id": 4,
+      "name": "Kalima Tauheed",
+      "nameUrdu": "کلمہ توحید",
+      "nameEnglish": "Word of Oneness",
+      "transliteration": "La ilaha illallah wahdahu la sharika lahul mulku wa lahul hamdu yuhyi wa yumitu wa huwa hayyun la yamutu abadan abadan dhul jalali wal ikram biyadihil khayru wa huwa ala kulli shayin qadir",
+      "arabic": "لَا إِلَٰهَ إِلَّا اللهُ وَحْدَهُ لَا شَرِيكَ لَهُ لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ يُحْيِي وَيُمِيتُ وَهُوَ حَيٌّ لَا يَمُوتُ أَبَدًا أَبَدًا ذُو الْجَلَالِ وَالْإِكْرَامِ بِيَدِهِ الْخَيْرُ وَهُوَ عَلَىٰ كُلِّ شَيْءٍ قَدِيرٌ",
+      "urdu": "اللہ کے سوا کوئی معبود نہیں، وہ اکیلا ہے، اس کا کوئی شریک نہیں، اسی کی بادشاہی ہے اور اسی کے لیے سب تعریفیں ہیں، وہ زندہ کرتا ہے اور مارتا ہے، اور وہ خود زندہ ہے کبھی نہیں مرے گا، جلال و اکرام والا ہے، اسی کے ہاتھ میں بھلائی ہے، اور وہ ہر چیز پر قادر ہے۔",
+      "english": "There is no god but Allah. He is One. He has no partner. His is the dominion and His is the praise. He gives life and causes death. He is Ever-Living. He will never die. Owner of Majesty and Honor. In His hand is all good, and He has power over everything."
+    },
+    {
+      "id": 5,
+      "name": "Kalima Istighfar",
+      "nameUrdu": "کلمہ استغفار",
+      "nameEnglish": "Word of Penitence",
+      "transliteration": "Astaghfirullah rabbi min kulli dhambin adhnabtuhu amadan aw khataan sirran aw alaniyatan wa atubu ilayhi minadh dhambilladhi aalamu wa minadh dhambilladhi la aalamu innaka anta allamul ghuyubi wa sattarul uyubi wa ghaffarudh dhunubi wa la hawla wa la quwwata illa billahil aliyyil azim",
+      "arabic": "أَسْتَغْفِرُ اللهَ رَبِّي مِنْ كُلِّ ذَنْبٍ أَذْنَبْتُهُ عَمَدًا أَوْ خَطَأً سِرًّا أَوْ عَلَانِيَةً وَأَتُوبُ إِلَيْهِ مِنَ الذَّنْبِ الَّذِي أَعْلَمُ وَمِنَ الذَّنْبِ الَّذِي لَا أَعْلَمُ إِنَّكَ أَنْتَ عَلَّامُ الْغُيُوبِ وَسَتَّارُ الْعُيُوبِ وَغَفَّارُ الذُّنُوبِ وَلَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللهِ الْعَلِيِّ الْعَظِيمِ",
+      "urdu": "میں اللہ سے معافی مانگتا ہوں جو میرا رب ہے، ہر گناہ سے جو میں نے جان بوجھ کر یا بھول کر، چھپ کر یا ظاہراً کیا، اور میں اس کی طرف توبہ کرتا ہوں، اس گناہ سے جو میں جانتا ہوں اور اس گناہ سے جو میں نہیں جانتا، بے شک تو غیبوں کا جاننے والا ہے، عیبوں کو چھپانے والا ہے، گناہوں کو معاف کرنے والا ہے، اور اللہ بلند و برتر کے سوا کوئی طاقت و قوت نہیں۔",
+      "english": "I seek forgiveness from Allah, my Lord, from every sin I committed knowingly or unknowingly, secretly or openly. I turn to Him from the sin I know and from the sin I do not know. Indeed, You are the Knower of the unseen, the Concealer of faults, and the Forgiver of sins. There is no power or strength except with Allah, the Most High, the Most Great."
+    },
+    {
+      "id": 6,
+      "name": "Kalima Radde Kufr",
+      "nameUrdu": "کلمہ رد کفر",
+      "nameEnglish": "Word of Rejection of Disbelief",
+      "transliteration": "Allahumma inni audhu bika min an ushrika bika shayan wa ana aalamu bihi wa astaghfiruka lima la aalamu bihi tubtu anhu wa tabarraatu minal kufri wash shirki wal kadhibi wal ghaybati wal bidati wan namimati wal fawahishi wal buhtani wal maasi kulliha wa aslamtu wa aqulu la ilaha illallah Muhammadur Rasulullah",
+      "arabic": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ أَنْ أُشْرِكَ بِكَ شَيْئًا وَأَنَا أَعْلَمُ بِهِ وَأَسْتَغْفِرُكَ لِمَا لَا أَعْلَمُ بِهِ تُبْتُ عَنْهُ وَتَبَرَّأْتُ مِنَ الْكُفْرِ وَالشِّرْكِ وَالْكَذِبِ وَالْغِيبَةِ وَالْبِدْعَةِ وَالنَّمِيمَةِ وَالْفَوَاحِشِ وَالْبُهْتَانِ وَالْمَعَاصِي كُلِّهَا وَأَسْلَمْتُ وَأَقُولُ لَا إِلَٰهَ إِلَّا اللهُ مُحَمَّدٌ رَسُولُ اللهِ",
+      "urdu": "اے اللہ! میں تیری پناہ مانگتا ہوں اس سے کہ میں تجھ سے کسی چیز کو شریک ٹھہراؤں جبکہ میں اسے جانتا ہوں، اور میں تجھ سے معافی مانگتا ہوں اس چیز سے جو میں نہیں جانتا، میں نے اس سے توبہ کی اور کفر و شرک، جھوٹ، غیبت، بدعت، چغلی، بے حیائی، بہتان اور تمام معاصی سے بیزاری اختیار کی، اور میں نے اسلام قبول کیا اور کہتا ہوں کہ اللہ کے سوا کوئی معبود نہیں، محمد صلی اللہ علیہ وسلم اللہ کے رسول ہیں۔",
+      "english": "O Allah! I seek refuge in You from associating anything with You knowingly. I seek Your forgiveness for what I do not know. I repent from it and free myself from disbelief, polytheism, lying, backbiting, innovation, tale-bearing, indecency, slander, and all disobedience. I submit to Islam and say: There is no god but Allah, and Muhammad is the Messenger of Allah."
+    }
+  ]
+}

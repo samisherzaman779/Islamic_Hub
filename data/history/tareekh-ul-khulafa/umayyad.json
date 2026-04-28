@@ -1,0 +1,91 @@
+{
+  "id": "umayyad",
+  "title": {
+    "urdu": "دورٴِ اموی",
+    "english": "The Umayyad period"
+  },
+  "summary": {
+    "urdu": "٦٦١ تا تقریباً ٧٥٠ عیسوی — خلافت کا مرکز شام؛ معاویہ سے عبدالملک اور عمر بن عبدالعزیز تک؛ آباسی انقلاب پر اختتام۔",
+    "english": "Circa 661–750 CE — caliphal power centred in Syria (Damascus); from Muawiya through Abd al-Malik and Umar II; ends with the Abbasid revolution in core lands."
+  },
+  "keywords": ["Umayyad", "Damascus", "Muawiya", "Abd al-Malik", "Umar ibn Abd al-Aziz", "750 CE"],
+  "era": "umayyad",
+  "caliphName": {
+    "urdu": "سلسلہٴ اموی (خلافت ِاموی)",
+    "english": "Umayyad caliphate / dynasty"
+  },
+  "timeline": [
+    {
+      "year": "661 CE",
+      "urdu": "اموی سلسلے کا تسلسل (روایت ِعام)۔",
+      "english": "Umayyad consolidation after Rashidun era."
+    },
+    {
+      "year": "750 CE",
+      "urdu": "آباسی انقلاب؛ مرکزی علاقوں میں اموی اقتدار کا خاتمہ۔",
+      "english": "Abbasid revolution ends Umayyad rule in core territories."
+    }
+  ],
+  "sections": [
+    {
+      "id": "uy-h0",
+      "type": "heading",
+      "urdu": "تعارف",
+      "english": "Overview"
+    },
+    {
+      "id": "uy-p0",
+      "type": "paragraph",
+      "urdu": "اموی دور (٤١–١٣٢ ھ / تقریباً ٦٦١–٧٥٠ عیسوی) میں خلافت کا مرکز زیادہ تر شام (دمشق) رہا۔ اسے سیاسی تاریخ کے ایک باب کے طور پر پڑھیں، نہ ہر حکمران کے لیے فقہی حجت۔",
+      "english": "The Umayyad era (roughly 661–750 CE) centred caliphal power in Syria, especially Damascus. Treat it as political history, not uniform legal precedent for every ruler."
+    },
+    {
+      "id": "uy-sh1",
+      "type": "subheading",
+      "urdu": "Muawiya اور اتحاد",
+      "english": "Muawiya and consolidation"
+    },
+    {
+      "id": "uy-p1",
+      "type": "paragraph",
+      "urdu": "حکمرانی، علاقوں کی ملاحظہ، اور مشورے کے ذریعے ریاست کو سمیٹنے کی روایتیں۔ تفصیل و نقدِ متن عصری مآخذ میں۔",
+      "english": "Chronicles describe consolidating rule through provinces, advisers, and frontier management. Modern works debate causes and justice of each policy."
+    },
+    {
+      "id": "uy-h1",
+      "type": "heading",
+      "urdu": "عبدالملک اور انتظام",
+      "english": "Abd al-Malik and administration"
+    },
+    {
+      "id": "uy-p2",
+      "type": "paragraph",
+      "urdu": "سکے، دیوان، اور ریاستی زبانٴٕکاری جیسے امور میں اصلاحات کا ذکر ملتا ہے۔",
+      "english": "Coinage, registers, and Arabisation of administration are among themes discussed in surveys of his reign."
+    },
+    {
+      "id": "uy-h2",
+      "type": "heading",
+      "urdu": "عمر بن عبدالعزیز",
+      "english": "Umar ibn Abd al-Aziz"
+    },
+    {
+      "id": "uy-p3",
+      "type": "paragraph",
+      "urdu": "مختصر دور مگر اصلاحاتٴٕ مالی و انسانی کے بیاناتٴٕمشہورٴٕمآخذ میں۔",
+      "english": "A short caliphate widely noted in later literature for reformist measures; details should be checked against critical history."
+    },
+    {
+      "id": "uy-h3",
+      "type": "heading",
+      "urdu": "ختامٴٕدور",
+      "english": "End of the dynasty"
+    },
+    {
+      "id": "uy-p4",
+      "type": "paragraph",
+      "urdu": "آباسی انقلاب (٧٥٠ عیسویٴٕتقریبی) نے اموی سلسلے کو ختم کیا۔",
+      "english": "The Abbasid revolution (750 CE, commonly given) ended Umayyad rule in the core lands; Marwanid lines in al-Andalus continued separately (see regional histories)."
+    }
+  ]
+}

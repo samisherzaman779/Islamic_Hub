@@ -1,0 +1,80 @@
+{
+  "id": "umar",
+  "title": {
+    "urdu": "حضرت عمر بن خطاب رضی اللہ عنہ",
+    "english": "Umar ibn al-Khattab"
+  },
+  "summary": {
+    "urdu": "دوسرے خلیفہٴ راشد؛ انصاف، شورا، فتوحات، اور دیوان کے ذریعے ابتدائی ریاست کا ڈھانچا۔",
+    "english": "The second Rightly Guided Caliph; classical accounts stress justice, consultation (shūrā), early conquests, and state registers (dīwān)."
+  },
+  "keywords": ["Umar", "rashidun", "diwan", "shura", "conquests", "justice"],
+  "era": "rashidun",
+  "caliphName": {
+    "urdu": "حضرت عمر بن الخطاب رضی اللہ عنہ",
+    "english": "Umar ibn al-Khattab"
+  },
+  "timeline": [
+    {
+      "year": "634 CE",
+      "urdu": "خلافت۔",
+      "english": "Accession."
+    },
+    {
+      "year": "644 CE",
+      "urdu": "شہادت (روایتی تاریخ)۔",
+      "english": "Martyred after injury (classical chronology)."
+    }
+  ],
+  "sections": [
+    {
+      "id": "um-h0",
+      "type": "heading",
+      "urdu": "تعارف",
+      "english": "Overview"
+    },
+    {
+      "id": "um-p0",
+      "type": "paragraph",
+      "urdu": "حضرت عمر رضی اللہ عنہ دوسرے خلیفہٴ راشد ہیں۔ کلاسیکی روایتیں انصاف، شورا، فتوحات، اور ریاستی انتظام (دیوان) میں ان کے کردار کی نشاندہی کرتی ہیں۔ یہ خلاصے تاریخی مطالعہ کے لیے ہیں، فقہی یا حدیثی حجت الاطلاق کے طور پر نہیں۔",
+      "english": "Umar ibn al-Khattab (Allah be pleased with him) was the second Rightly Guided Caliph. Classical accounts highlight justice, shūrā (consultation), conquests, and state organisation—including registers (dīwān). These summaries support historical study, not a blanket claim to legal or hadith proof."
+    },
+    {
+      "id": "um-sh1",
+      "type": "subheading",
+      "urdu": "حکمرانی",
+      "english": "Governance"
+    },
+    {
+      "id": "um-p1",
+      "type": "paragraph",
+      "urdu": "صوبوں کی تنظیم، محصولات کا انتظام، اور اہل ِذمہٴ افراد کی تقرری سے ریاستی ڈھانچا پختہ ہوا۔",
+      "english": "Provincial organisation, revenue administration, and appointment of responsible governors strengthened the structure of the early state, as later chronicles report."
+    },
+    {
+      "id": "um-h1",
+      "type": "heading",
+      "urdu": "عوام اور انصاف",
+      "english": "Public welfare and justice"
+    },
+    {
+      "id": "um-p2",
+      "type": "paragraph",
+      "urdu": "ذمہ داری، سادگی، اور اہل ِریاست کے لیے جوابداری کی تلقین متعدد ابواب میں ملتی ہے۔",
+      "english": "Narrative sources stress responsibility, plain living, and accountability for officials, alongside care for people under treaty."
+    },
+    {
+      "id": "um-q1",
+      "type": "quote",
+      "urdu": "حوصلہ و انصاف کے ساتھ مشورے پر عمل — یہاں تک کہ عام مشورے کو بھی معتبر سمجھا جاتا تھا۔",
+      "english": "Courage and justice with consultation—so that even common counsel was taken seriously in the reports ascribed to his rule (paraphrased for clarity)."
+    },
+    {
+      "id": "um-hf1",
+      "type": "hadith_ref",
+      "urdu": "راشدون کی فضیلت کے بیانات علما کے درمیان اختلاف ِنظر کے ساتھ روایتی کتب میں مروج ہیں۔",
+      "english": "Discussions of the virtues of the Rightly Guided caliphs appear across classical works with scholarly debate; consult hadith compendia with commentary.",
+      "ref": { "kind": "hadith", "collection": "Sahih al-Bukhari", "hadithNumber": 1 }
+    }
+  ]
+}

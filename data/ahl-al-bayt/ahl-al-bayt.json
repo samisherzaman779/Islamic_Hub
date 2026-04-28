@@ -1,0 +1,692 @@
+[
+  {
+    "id": "prophet-muhammad",
+    "name": "Prophet Muhammad",
+    "arabic": "محمد المصطفى",
+    "title": "al-Mustafa; Rasul Allah",
+    "kunya": "Abu al-Qasim",
+    "shortDescription": "The final Messenger of God, seal of the prophets.",
+    "category": "prophet",
+    "born": "17th Rabi al-Awwal, Year of the Elephant / 570 CE, Makkah",
+    "martyrdom": "28th Safar, 11 AH / 632 CE",
+    "ageAtMartyrdom": 63,
+    "buried": "Madinah, Hejaz region of the Arabian Peninsula",
+    "parents": { "father": "Abdullah ibn Abdul Mutallib", "mother": "Amina bint Wahhab" },
+    "biography": "Muhammad was an orphan for most of his life. His upright character distinguished him even at an early age. He participated in tribal agreements which aimed at ensuring the welfare of the oppressed. Muhammad worked as a forbearing shepherd and then as a successful merchant, becoming known as 'The Honest One' and 'The Trustworthy One.' One day, an angel appeared to Muhammad in the Cave of Hira and revealed the first verses of the Quran (96:1-5). Under God's command, he delivered the Divine Law. Before leaving this world, he emphasized the principle of Divine Leadership and declared that Ali and eleven of his descendants were the Divinely selected Imams.",
+    "teachings": ["Tawhid (Oneness of God)", "Justice and compassion", "The importance of Ahl al-Bayt", "Divine Leadership (Imamah)"],
+    "quotes": [
+      { "text": "I am leaving with you two weighty things: the Book of God and my family (Ahl al-Bayt). As long as you hold onto them both, you will never go astray.", "source": "Hadith of Thaqalayn" },
+      { "text": "So where are you going? It is just a reminder for all the nations; for those of you who wish to walk straight.", "source": "Quran 81:26-29" }
+    ],
+    "related_quran": [
+      { "surah": 33, "ayah": 33, "reference": "Surah Al-Ahzab 33:33", "excerpt": "Allah intends only to remove from you the impurity, O people of the household..." },
+      { "surah": 96, "ayah": 1, "reference": "Surah Al-Alaq 96:1-5", "excerpt": "Read in the Name of your Lord who created..." },
+      { "surah": 12, "ayah": 92, "reference": "Surah Yusuf 12:92", "excerpt": "There shall be no reproach on you today. God will forgive you..." },
+      { "surah": 81, "ayah": 26, "reference": "Surah At-Takwir 81:26-29", "excerpt": "So where are you going? It is just a reminder..." }
+    ],
+    "related_hadith": [{ "reference": "Hadith of Thaqalayn", "text": "I am leaving with you two weighty things: the Book of God and my family (Ahl al-Bayt)." }],
+    "hadith_relevance_anchors": [
+      "Muhammad",
+      "محمد",
+      "Messenger of Allah",
+      "Allah's Messenger",
+      "Allah’s Messenger",
+      "Apostle",
+      "نبي",
+      "رسول",
+      "Ahl al-Bayt"
+    ],
+    "hadith_search_queries": [
+      { "query": "Prophet Muhammad" },
+      { "query": "Messenger of Allah" },
+      { "query": "Ahl al-Bayt" }
+    ],
+    "timeline": [
+      { "year": "570 CE", "event": "Born in Makkah" },
+      { "year": "610 CE", "event": "First revelation in Cave of Hira" },
+      { "year": "622 CE", "event": "Migration to Madinah (Hijrah)" },
+      { "year": "632 CE", "event": "Farewell Pilgrimage; passed away" }
+    ]
+  },
+  {
+    "id": "fatimah-al-zahra",
+    "name": "Fatimah al-Zahra",
+    "arabic": "فاطمة الزهراء",
+    "title": "al-Zahra; al-Batul (The Pure One)",
+    "kunya": "Umm Abiha; Umm al-A'immah (Mother of the Imams)",
+    "shortDescription": "Daughter of the Prophet, mother of the Imams, Lady of the women of the worlds.",
+    "category": "fatimah",
+    "born": "20th Jumada al-Thani, 5 BH or 8 BH",
+    "martyrdom": "13th Jumada al-Awwal or 3rd Jumada al-Thani, 11 AH",
+    "ageAtMartyrdom": 18,
+    "buried": "Unknown location in Madinah al-Munawarah",
+    "parents": { "father": "Muhammad ibn Abdullah (Prophet)", "mother": "Khadijah bint Khuwaylid" },
+    "spouse": "Imam Ali ibn Abi Talib",
+    "children": ["Imam Hasan", "Imam Husayn", "Zaynab", "Umm Kulthum"],
+    "biography": "Lady Fatimah was the daughter of Prophet Muhammad and wife of Imam Ali. The Prophet said: 'Oh Fatimah! Indeed God is angered for your anger, and is pleased for your pleasure.' He also said: 'Oh Fatimah, aren't you pleased to be the Lady of the Worlds, the Lady of this Nation, and the Lady of the Faithful?' After the Prophet's death, she defended justice against the usurpation of Fadak. When oppressors attacked her house, she was injured and her child Muhsin was aborted. She was buried secretly by Imam Ali; her grave's exact location remains unknown.",
+    "teachings": ["Devotion to God", "Support for the oppressed", "The station of Ahl al-Bayt", "Neighbors before ourselves"],
+    "quotes": [
+      { "text": "Then where do you stray? The Book of God is in your midst! Its affairs are apparent. Its rulings are manifest.", "source": "Sermon of Fatimah" },
+      { "text": "My son! The neighbor, then the home.", "source": "When asked why she prayed for others but not herself" }
+    ],
+    "related_quran": [
+      { "surah": 108, "ayah": 1, "reference": "Surah Al-Kawthar 108:1", "excerpt": "Indeed, We have granted you al-Kawthar (abundance)" },
+      { "surah": 10, "ayah": 34, "reference": "Surah Yunus 10:34", "excerpt": "Then where do you stray?" },
+      { "surah": 3, "ayah": 85, "reference": "Surah Al-Imran 3:85", "excerpt": "Should anyone follow a religion other than Submission to God..." }
+    ],
+    "related_hadith": [
+      { "reference": "Prophet Muhammad", "text": "God is angered for your anger, and is pleased for your pleasure, O Fatimah." },
+      { "reference": "Prophet Muhammad", "text": "Fatimah is the Lady of the Worlds, the Lady of this Nation, and the Lady of the Faithful." }
+    ],
+    "hadith_relevance_anchors": ["Fatimah", "فاطمة", "Fatima", "Fāṭimah", "Zahra", "al-Zahra"],
+    "hadith_search_queries": [
+      { "query": "Fatimah" },
+      { "query": "Fatimah al-Zahra" }
+    ],
+    "timeline": [
+      { "year": "~615 CE", "event": "Born in Makkah" },
+      { "year": "624 CE", "event": "Marriage to Imam Ali" },
+      { "year": "632 CE", "event": "Prophet's passing; Sermon of Fadak" },
+      { "year": "11 AH", "event": "Martyrdom; buried secretly" }
+    ]
+  },
+  {
+    "id": "ali-ibn-abi-talib",
+    "name": "Ali ibn Abi Talib",
+    "arabic": "علي بن أبي طالب",
+    "title": "Amir al-Mu'minin, Asadullah, Haydar",
+    "kunya": "Abu al-Hasan",
+    "shortDescription": "First Imam, cousin and son-in-law of the Prophet, Commander of the Faithful.",
+    "category": "imam",
+    "imamNumber": 1,
+    "born": "13th Rajab, 23 BH / 595 CE, inside the Holy Kaabah, Makkah",
+    "martyrdom": "21st Ramadan, 40 AH / 661 CE",
+    "ageAtMartyrdom": 63,
+    "periodOfImamate": "29 years",
+    "buried": "Najaf, Iraq",
+    "parents": { "father": "Abu Talib", "mother": "Fatimah bint Asad" },
+    "spouse": "Fatimah al-Zahra",
+    "children": ["Hasan", "Husayn", "Zaynab", "Umm Kulthum", "and others"],
+    "biography": "Imam Ali was raised by the Prophet himself and was truly the Prophet's shadow for most of his life. The first man to outwardly accept the Prophet's message, he never bowed to false idols. At Ghadir Khumm, the Prophet declared: 'For whomever I am the Leader, Ali is the Leader.' At the Battle of the Trench (Khandaq), Imam Ali defeated the enemy hero Amr. The Prophet said: 'The challenge that Ali met Amr with on the Day of the Trench is greater than the deeds of my entire nation until the Day of Judgment.' His wisdom is preserved in Nahj al-Balaghah. He was martyred while in prayer at the Mosque of Kufah.",
+    "teachings": ["Justice and equity", "Knowledge and wisdom", "Courage in truth"],
+    "quotes": [
+      { "text": "People are of two types: either your brother in faith or your equal in humanity.", "source": "Letter to Malik al-Ashtar" },
+      { "text": "The one who is not your brother in faith is your brother in humanity.", "source": "Nahj al-Balaghah" }
+    ],
+    "timeline": [
+      { "year": "595 CE", "event": "Born inside the Kaabah" },
+      { "year": "610 CE", "event": "First to embrace Islam" },
+      { "year": "632 CE", "event": "Appointed at Ghadir Khumm" },
+      { "year": "656 CE", "event": "Became Caliph" },
+      { "year": "661 CE", "event": "Martyrdom in Kufa" }
+    ],
+    "related_quran": [{ "surah": 5, "ayah": 55, "reference": "Surah Al-Ma'idah 5:55", "excerpt": "Your guardian is only Allah, His Apostle, and the faithful..." }],
+    "related_hadith": [{ "reference": "Hadith of Ghadir", "text": "For whomever I am the Leader, Ali is the Leader." }],
+    "hadith_relevance_anchors": [
+      "Ali ibn",
+      "Imam Ali",
+      "Ameerul Momineen",
+      "علي",
+      "Ghadir",
+      "Amir al-Mu'minin"
+    ],
+    "hadith_search_queries": [
+      { "query": "Ghadir" },
+      { "query": "Ali ibn Abi Talib" }
+    ]
+  },
+  {
+    "id": "hasan-ibn-ali",
+    "name": "Hasan ibn Ali",
+    "arabic": "الحسن بن علي",
+    "title": "al-Mujtaba (The Chosen One)",
+    "shortDescription": "Second Imam, grandson of the Prophet, master of the youth of Paradise.",
+    "category": "imam",
+    "imamNumber": 2,
+    "born": "15th Ramadan, 3 AH / 625 CE, Madinah",
+    "martyrdom": "7th Safar, 50 AH / 670 CE, poisoned by his wife Ja'da",
+    "ageAtMartyrdom": 48,
+    "periodOfImamate": "9 years",
+    "buried": "Jannat al-Baqi, Madinah",
+    "parents": { "father": "Imam Ali", "mother": "Fatimah al-Zahra" },
+    "biography": "Imam Hasan was the beloved grandson of the Prophet. The Prophet said: 'Hasan and Hussain are the Masters of the Youth in Paradise.' He made a treaty with Muawiyah to preserve the Muslim community when his army was betrayed and morale was shaken. He said: 'By God, I have not submitted the authority to him. However, I have not found supporters.' Muawiyah broke the treaty and persecuted the followers of Imam Ali.",
+    "teachings": ["Peace and patience", "Preserving unity", "Resistance through wisdom", "Treating people with beautiful conduct"],
+    "quotes": [
+      { "text": "The peak of intelligence is to treat people with beautiful conduct.", "source": "Imam Hasan" },
+      { "text": "The soundest of hearts is the heart that is pure of suspicions.", "source": "Imam Hasan" }
+    ],
+    "related_quran": [
+      { "surah": 49, "ayah": 10, "reference": "Surah Al-Hujurat 49:10", "excerpt": "The believers are but brothers, so make peace between your brothers..." },
+      { "surah": 3, "ayah": 103, "reference": "Surah Al-Imran 3:103", "excerpt": "And hold firmly to the rope of Allah all together and do not become divided." }
+    ],
+    "related_hadith": [{ "reference": "Prophet Muhammad", "text": "Hasan and Hussain are the Masters of the Youth in Paradise." }],
+    "hadith_relevance_anchors": [
+      "al-Hasan",
+      "Imam Hasan",
+      "Hasan ibn",
+      "Hasan b",
+      "Hassan",
+      "Masters of the Youth",
+      "الحسن"
+    ],
+    "hadith_search_queries": [
+      { "query": "Hasan ibn Ali" },
+      { "query": "Masters of the Youth" }
+    ],
+    "timeline": [
+      { "year": "625 CE", "event": "Born in Madinah" },
+      { "year": "661 CE", "event": "Became Imam after father's martyrdom" },
+      { "year": "670 CE", "event": "Treaty with Muawiyah; martyrdom" }
+    ]
+  },
+  {
+    "id": "husayn-ibn-ali",
+    "name": "Husayn ibn Ali",
+    "arabic": "الحسين بن علي",
+    "title": "Sayyid al-Shuhada (Master of Martyrs)",
+    "shortDescription": "Third Imam, grandson of the Prophet, leader of the martyrs of Karbala.",
+    "category": "imam",
+    "imamNumber": 3,
+    "born": "3rd Shaban, 4 AH / 626 CE, Madinah",
+    "martyrdom": "10th Muharram, 61 AH / 680 CE, Karbala",
+    "ageAtMartyrdom": 57,
+    "periodOfImamate": "11 years",
+    "buried": "Karbala, Iraq",
+    "parents": { "father": "Imam Ali", "mother": "Fatimah al-Zahra" },
+    "biography": "Imam Husayn was the second grandson of the Prophet. The Prophet said: 'Hussain is from me, and I am from Hussain – God loves those who love Hussain.' He stood against Yazid's tyranny. Before departing he said: 'I did not leave to cause corruption or oppression. Rather, I left to seek reform in the nation of my grandfather. I wish to promote virtue and prevent vice.' On the 10th of Muharram (Ashura), 61 AH, he was martyred at Karbala with 72 defenders. His revolution continues to inspire the world.",
+    "teachings": ["Standing against oppression", "Sacrifice for truth", "Dignity in martyrdom", "Knowing God through prayer"],
+    "quotes": [
+      { "text": "Indeed, I did not leave out of self-conceit or vanity; neither to cause corruption nor oppression. Rather, I left to seek reform in the nation of my grandfather.", "source": "Will of Imam Husayn" },
+      { "text": "O people, be pious of God and know that to him you will return.", "source": "Imam Husayn" }
+    ],
+    "related_quran": [
+      { "surah": 22, "ayah": 39, "reference": "Surah Al-Hajj 22:39", "excerpt": "Permission to fight is given to those who are fought..." },
+      { "surah": 4, "ayah": 75, "reference": "Surah An-Nisa 4:75", "excerpt": "And why do you not fight in the cause of Allah and the oppressed..." }
+    ],
+    "related_hadith": [{ "reference": "Prophet Muhammad", "text": "Hussain is from me, and I am from Hussain – God loves those who love Hussain." }],
+    "hadith_relevance_anchors": [
+      "Husayn",
+      "Hussain",
+      "Hussein",
+      "Imam Husayn",
+      "al-Husayn",
+      "الحسین",
+      "الحسين"
+    ],
+    "hadith_search_queries": [
+      { "query": "Imam Husayn" },
+      { "query": "Husayn Karbala" }
+    ],
+    "timeline": [
+      { "year": "626 CE", "event": "Born in Madinah" },
+      { "year": "670 CE", "event": "Became Imam after brother's martyrdom" },
+      { "year": "680 CE", "event": "Martyrdom at Karbala on Ashura" }
+    ]
+  },
+  {
+    "id": "ali-ibn-husayn",
+    "name": "Ali ibn Husayn",
+    "arabic": "علي بن الحسين",
+    "title": "Zayn al-Abidin, al-Sajjad (The Ornament of the Worshippers)",
+    "shortDescription": "Fourth Imam, known for his profound worship and supplications.",
+    "category": "imam",
+    "imamNumber": 4,
+    "born": "5th Shaban, 38 AH / 658 CE, Madinah",
+    "martyrdom": "25th Muharram, 95 AH / 713 CE, poisoned by Walid",
+    "periodOfImamate": "35 years",
+    "buried": "Jannat al-Baqi, Madinah",
+    "parents": { "father": "Imam Husayn", "mother": "Shahrbanu (also called Ghazalah, Salafah, Shahzanan)" },
+    "biography": "Imam Zayn al-Abidin was the only adult male to survive Ashura. He led the caravan of prisoners to Damascus. In Yazid's court he declared: 'This Muhammad, is he my grandfather or your grandfather, O Yazid? If you say he is my grandfather, then why did you kill his family?' His Sahifa al-Sajjadiyya (Book of the One in Frequent Prostration) encodes the secrets of spiritual awakening. He wrote a Treatise on Rights covering the rights of every member of society.",
+    "teachings": ["Spiritual devotion", "Supplication and remembrance", "Patience after tragedy"],
+    "quotes": [
+      { "text": "The one who is not your brother in faith is your brother in humanity.", "source": "Sahifa al-Sajjadiyya" },
+      { "text": "Righteousness is the best companion.", "source": "Imam Zayn al-Abidin" }
+    ],
+    "related_quran": [
+      { "surah": 17, "ayah": 70, "reference": "Surah Al-Isra 17:70", "excerpt": "We have honored the children of Adam..." },
+      { "surah": 49, "ayah": 13, "reference": "Surah Al-Hujurat 49:13", "excerpt": "O mankind, indeed We have created you from male and female..." }
+    ],
+    "related_hadith": [{ "reference": "Sahifa al-Sajjadiyya", "text": "Treatise on Rights - comprehensive guide to human rights" }],
+    "hadith_relevance_anchors": [
+      "Zayn al-Abidin",
+      "Sajjad",
+      "Sajjadiyya",
+      "Sahifa",
+      "Ali ibn Husayn",
+      "امام سجاد",
+      "علی بن الحسین"
+    ],
+    "hadith_search_queries": [
+      { "query": "Zayn al-Abidin" },
+      { "query": "Sahifa Sajjadiyya" }
+    ],
+    "timeline": [
+      { "year": "658 CE", "event": "Born in Madinah" },
+      { "year": "680 CE", "event": "Survived Ashura, led prisoners to Damascus" },
+      { "year": "713 CE", "event": "Martyrdom in Madinah" }
+    ]
+  },
+  {
+    "id": "muhammad-al-baqir",
+    "name": "Muhammad al-Baqir",
+    "arabic": "محمد الباقر",
+    "title": "al-Baqir (The Splitter of Knowledge)",
+    "shortDescription": "Fifth Imam, opened the gates of Islamic knowledge and jurisprudence.",
+    "category": "imam",
+    "imamNumber": 5,
+    "born": "1st Rajab, 57 AH / 676 CE, Madinah",
+    "martyrdom": "7th Dhu al-Hijjah, 114 AH / 733 CE, poisoned by Caliph Hisham",
+    "periodOfImamate": "19 years",
+    "buried": "Jannat al-Baqi, Madinah",
+    "parents": { "father": "Imam Ali ibn Husayn (Zayn al-Abidin)", "mother": "Fatimah bint al-Hasan" },
+    "biography": "Prophet Muhammad prophesied to Jabir: 'You will live to see my descendant Muhammad, son of Ali, son of Husayn – known in the Torah as al-Baqir (the Revealer of Knowledge).' Imam al-Baqir revealed more insight about Islamic sciences than any counterpart since Imam Hasan and Husayn. Abu Hanifa said: 'I have not seen anyone more knowledgeable than Ja'far, son of Muhammad' – but that was the sixth Imam who studied under al-Baqir. Imam al-Baqir taught that hard work is a form of obedience to God.",
+    "teachings": ["Islamic jurisprudence", "Hadith sciences", "Spiritual and legal knowledge"],
+    "quotes": [
+      { "text": "Hard work is a form of worship.", "source": "Imam al-Baqir" },
+      { "text": "Knowledge is the life of the soul.", "source": "Imam al-Baqir" }
+    ],
+    "related_quran": [{ "surah": 5, "ayah": 3, "reference": "Surah Al-Ma'idah 5:3", "excerpt": "Today I have perfected your religion for you..." }],
+    "related_hadith": [{ "reference": "Imam al-Baqir", "text": "Prophet said: You will live to see my descendant Muhammad, son of Ali - known as al-Baqir (the Revealer of Knowledge)" }],
+    "hadith_relevance_anchors": [
+      "al-Baqir",
+      "Baqir",
+      "al-Bāqir",
+      "Imam al-Baqir",
+      "Muhammad al-Baqir",
+      "الباقر"
+    ],
+    "hadith_search_queries": [
+      { "query": "al-Baqir" },
+      { "query": "Muhammad Baqir" }
+    ],
+    "timeline": [
+      { "year": "676 CE", "event": "Born in Madinah" },
+      { "year": "714 CE", "event": "Became Imam after father's martyrdom" },
+      { "year": "733 CE", "event": "Martyrdom in Madinah" }
+    ]
+  },
+  {
+    "id": "jafar-al-sadiq",
+    "name": "Ja'far al-Sadiq",
+    "arabic": "جعفر الصادق",
+    "title": "al-Sadiq (The Truthful)",
+    "shortDescription": "Sixth Imam, founder of Ja'fari jurisprudence, teacher of thousands.",
+    "category": "imam",
+    "imamNumber": 6,
+    "born": "17th Rabi al-Awwal, 83 AH / 702 CE, Madinah",
+    "martyrdom": "25th Shawwal, 148 AH / 765 CE",
+    "periodOfImamate": "34 years",
+    "buried": "Jannat al-Baqi, Madinah",
+    "parents": { "father": "Imam Muhammad al-Baqir", "mother": "Umm al-Farwa" },
+    "biography": "Imam Ja'far al-Sadiq lived during the transition between Umayyad and Abbasid rule. Over 4,000 students studied under him, including Abu Hanifa and Malik ibn Anas. Malik said: 'No eye had seen, nor ear had heard, anyone more virtuous than Ja'far in knowledge, worship, and piety.' The term Ja'fari refers to the Shia school of thought. When Mansur asked why God created the fly, Imam al-Sadiq replied: 'To humiliate the arrogant ones.' He was poisoned by the Abbasid Caliph al-Mansur.",
+    "teachings": ["Ja'fari jurisprudence", "Islamic theology", "Science and philosophy"],
+    "quotes": [
+      { "text": "To humiliate the arrogant ones - God created the fly.", "source": "Reply to Caliph Mansur" },
+      { "text": "Our followers are those who follow our footsteps and act upon our teachings.", "source": "Imam al-Sadiq" }
+    ],
+    "related_quran": [
+      { "surah": 18, "ayah": 65, "reference": "Surah Al-Kahf 18:65", "excerpt": "And they found a servant from among Our servants..." },
+      { "surah": 39, "ayah": 9, "reference": "Surah Az-Zumar 39:9", "excerpt": "Are those who know equal to those who do not know?" }
+    ],
+    "related_hadith": [{ "reference": "Malik ibn Anas", "text": "No eye had seen, nor ear had heard, anyone more virtuous than Ja'far in knowledge, worship, and piety." }],
+    "hadith_relevance_anchors": [
+      "Ja'far",
+      "Jafar",
+      "al-Sadiq",
+      "Imam al-Sadiq",
+      "Ja'far al-Sadiq",
+      "الصادق",
+      "جعفر"
+    ],
+    "hadith_search_queries": [
+      { "query": "Ja'far al-Sadiq" },
+      { "query": "al-Sadiq" }
+    ],
+    "timeline": [
+      { "year": "702 CE", "event": "Born in Madinah" },
+      { "year": "732 CE", "event": "Became Imam" },
+      { "year": "765 CE", "event": "Martyrdom - poisoned by Caliph al-Mansur" }
+    ]
+  },
+  {
+    "id": "musa-al-kadhim",
+    "name": "Musa al-Kadhim",
+    "arabic": "موسى الكاظم",
+    "title": "al-Kadhim (The Restrained)",
+    "shortDescription": "Seventh Imam, known for his patience and forbearance under oppression.",
+    "category": "imam",
+    "imamNumber": 7,
+    "born": "7th Safar, 128 AH / 745 CE, Madinah",
+    "martyrdom": "25th Rajab, 183 AH / 799 CE, Baghdad",
+    "periodOfImamate": "35 years",
+    "buried": "Kadhimiya, Baghdad, Iraq",
+    "parents": { "father": "Imam Ja'far al-Sadiq", "mother": "Hamidah al-Barbariyyah" },
+    "biography": "Imam Musa al-Kadhim (peace be upon him) endured long imprisonment under the Abbasids. He is buried in Kadhimiya, a major shrine for Muslims.",
+    "teachings": ["Patience under oppression", "Silent resistance", "Forgiveness"],
+    "quotes": [
+      { "text": "Patience is the key to relief.", "source": "Imam al-Kadhim" },
+      { "text": "The best worship is to refrain from what Allah has forbidden.", "source": "Imam al-Kadhim" }
+    ],
+    "related_quran": [
+      { "surah": 2, "ayah": 153, "reference": "Surah Al-Baqarah 2:153", "excerpt": "O you who have believed, seek help through patience and prayer..." },
+      { "surah": 39, "ayah": 10, "reference": "Surah Az-Zumar 39:10", "excerpt": "Indeed, the patient will be given their reward without account." }
+    ],
+    "related_hadith": [{ "reference": "Imam al-Kadhim", "text": "Known as al-Kadhim (The Restrained) for his patience under oppression" }],
+    "hadith_relevance_anchors": [
+      "Musa al-Kadhim",
+      "Musa al-Kazim",
+      "al-Kadhim",
+      "al-Kazim",
+      "al-Kāẓim",
+      "Imam al-Kadhim",
+      "الکاظم",
+      "موسی"
+    ],
+    "hadith_search_queries": [
+      { "query": "Musa Kadhim" },
+      { "query": "Musa al-Kazim" }
+    ],
+    "timeline": [
+      { "year": "745 CE", "event": "Born in Madinah" },
+      { "year": "765 CE", "event": "Became Imam" },
+      { "year": "799 CE", "event": "Martyrdom in Baghdad prison" }
+    ]
+  },
+  {
+    "id": "ali-al-rida",
+    "name": "Ali al-Rida",
+    "arabic": "علي الرضا",
+    "title": "al-Rida (The Satisfied One)",
+    "shortDescription": "Eighth Imam, designated heir by the Abbasid caliph al-Ma'mun.",
+    "category": "imam",
+    "imamNumber": 8,
+    "born": "11th Dhu al-Qi'dah, 148 AH / 765 CE, Madinah",
+    "martyrdom": "29th Safar, 203 AH / 818 CE, Tus",
+    "periodOfImamate": "20 years",
+    "buried": "Mashhad, Iran",
+    "parents": { "father": "Imam Musa al-Kadhim", "mother": "Najmah" },
+    "biography": "Imam Ali al-Rida (peace be upon him) was invited to Khorasan by al-Ma'mun. His shrine in Mashhad is one of the most visited in the Muslim world.",
+    "teachings": ["Dialogue with other faiths", "Knowledge and wisdom", "Dignity in leadership"],
+    "quotes": [
+      { "text": "Knowledge is a treasure and a key to all good.", "source": "Imam al-Rida" },
+      { "text": "The believer's silence is wisdom.", "source": "Imam al-Rida" }
+    ],
+    "related_quran": [
+      { "surah": 3, "ayah": 18, "reference": "Surah Al-Imran 3:18", "excerpt": "Allah witnesses that there is no deity except Him, and the angels and those of knowledge..." },
+      { "surah": 58, "ayah": 11, "reference": "Surah Al-Mujadila 58:11", "excerpt": "Allah will raise those who have believed among you and those who were given knowledge by degrees." }
+    ],
+    "related_hadith": [{ "reference": "Imam al-Rida", "text": "Designated heir by Caliph al-Ma'mun; shrine in Mashhad" }],
+    "hadith_relevance_anchors": [
+      "al-Rida",
+      "al-Reza",
+      "Ali al-Rida",
+      "Imam Rida",
+      "الرضا",
+      "علی بن موسی"
+    ],
+    "hadith_search_queries": [
+      { "query": "Ali al-Rida" },
+      { "query": "Imam Rida" }
+    ],
+    "timeline": [
+      { "year": "765 CE", "event": "Born in Madinah" },
+      { "year": "799 CE", "event": "Became Imam" },
+      { "year": "818 CE", "event": "Martyrdom in Tus, Iran" }
+    ]
+  },
+  {
+    "id": "muhammad-al-jawad",
+    "name": "Muhammad al-Jawad",
+    "arabic": "محمد الجواد",
+    "title": "al-Jawad, al-Taqi (The Generous, The God-Fearing)",
+    "shortDescription": "Ninth Imam, became Imam at a young age, known for his wisdom.",
+    "category": "imam",
+    "imamNumber": 9,
+    "born": "10th Rajab, 195 AH / 811 CE, Madinah",
+    "martyrdom": "29th Dhu al-Qi'dah, 220 AH / 835 CE, Baghdad",
+    "periodOfImamate": "17 years",
+    "buried": "Kadhimiya, Baghdad, Iraq",
+    "parents": { "father": "Imam Ali al-Rida", "mother": "Sabika" },
+    "biography": "Imam Muhammad al-Jawad (peace be upon him) became Imam at the age of eight. Despite his youth, he demonstrated profound knowledge in scholarly debates.",
+    "teachings": ["Youth and knowledge", "Generosity", "Scholarly excellence"],
+    "quotes": [
+      { "text": "Generosity is a tree whose roots are in Paradise.", "source": "Imam al-Jawad" },
+      { "text": "The best of people are those who benefit others.", "source": "Imam al-Jawad" }
+    ],
+    "related_quran": [
+      { "surah": 21, "ayah": 107, "reference": "Surah Al-Anbiya 21:107", "excerpt": "And We have not sent you except as a mercy to the worlds." },
+      { "surah": 76, "ayah": 8, "reference": "Surah Al-Insan 76:8", "excerpt": "And they give food in spite of love for it to the needy, the orphan, and the captive." }
+    ],
+    "related_hadith": [{ "reference": "Imam al-Jawad", "text": "Became Imam at age eight; demonstrated profound knowledge in debates" }],
+    "hadith_relevance_anchors": [
+      "al-Jawad",
+      "al-Taqi",
+      "Muhammad al-Jawad",
+      "Imam al-Jawad",
+      "الجواد",
+      "التقی"
+    ],
+    "hadith_search_queries": [
+      { "query": "Muhammad al-Jawad" },
+      { "query": "al-Jawad" }
+    ],
+    "timeline": [
+      { "year": "811 CE", "event": "Born in Madinah" },
+      { "year": "818 CE", "event": "Became Imam at age eight" },
+      { "year": "835 CE", "event": "Martyrdom in Baghdad" }
+    ]
+  },
+  {
+    "id": "ali-al-hadi",
+    "name": "Ali al-Hadi",
+    "arabic": "علي الهادي",
+    "title": "al-Hadi, al-Naqi (The Guide, The Pure)",
+    "shortDescription": "Tenth Imam, lived under strict Abbasid surveillance in Samarra.",
+    "category": "imam",
+    "imamNumber": 10,
+    "born": "15th Dhu al-Hijjah, 212 AH / 828 CE, Madinah",
+    "martyrdom": "3rd Rajab, 254 AH / 868 CE, Samarra",
+    "periodOfImamate": "34 years",
+    "buried": "Samarra, Iraq",
+    "parents": { "father": "Imam Muhammad al-Jawad", "mother": "Samanah" },
+    "biography": "Imam Ali al-Hadi (peace be upon him) was forced to move to Samarra by the Abbasids. He continued to guide the community despite severe restrictions.",
+    "teachings": ["Steadfastness under surveillance", "Spiritual guidance", "Patience"],
+    "quotes": [
+      { "text": "The one who is pleased with Allah's decree is content.", "source": "Imam al-Hadi" },
+      { "text": "Patience in the face of oppression is a form of worship.", "source": "Imam al-Hadi" }
+    ],
+    "related_quran": [
+      { "surah": 13, "ayah": 28, "reference": "Surah Ar-Ra'd 13:28", "excerpt": "Those who have believed and whose hearts are assured by the remembrance of Allah..." },
+      { "surah": 2, "ayah": 177, "reference": "Surah Al-Baqarah 2:177", "excerpt": "Righteousness is not that you turn your faces toward the east or the west..." }
+    ],
+    "related_hadith": [{ "reference": "Imam al-Hadi", "text": "Forced to Samarra by Abbasids; continued guiding under surveillance" }],
+    "hadith_relevance_anchors": [
+      "al-Hadi",
+      "al-Naqi",
+      "Ali al-Hadi",
+      "Imam al-Hadi",
+      "الهادي",
+      "النقي"
+    ],
+    "hadith_search_queries": [
+      { "query": "Ali al-Hadi" },
+      { "query": "al-Naqi" }
+    ],
+    "timeline": [
+      { "year": "828 CE", "event": "Born in Madinah" },
+      { "year": "835 CE", "event": "Became Imam" },
+      { "year": "868 CE", "event": "Martyrdom in Samarra" }
+    ]
+  },
+  {
+    "id": "hasan-al-askari",
+    "name": "Hasan al-Askari",
+    "arabic": "الحسن العسكري",
+    "title": "al-Askari (The One of the Army)",
+    "shortDescription": "Eleventh Imam, father of Imam al-Mahdi, lived under house arrest.",
+    "category": "imam",
+    "imamNumber": 11,
+    "born": "10th Rabi al-Thani, 232 AH / 846 CE, Madinah",
+    "martyrdom": "8th Rabi al-Awwal, 260 AH / 874 CE, Samarra",
+    "periodOfImamate": "6 years",
+    "buried": "Samarra, Iraq",
+    "parents": { "father": "Imam Ali al-Hadi", "mother": "Hudayth" },
+    "biography": "Imam Hasan al-Askari (peace be upon him) lived most of his life under Abbasid surveillance in Samarra. He was the father of Imam al-Mahdi, the awaited savior.",
+    "teachings": ["Preparation for occultation", "Steadfastness", "Trust in God"],
+    "quotes": [
+      { "text": "The one who obeys Allah has not lost.", "source": "Imam Hasan al-Askari" },
+      { "text": "Prepare for the reappearance of the savior.", "source": "Imam Hasan al-Askari" }
+    ],
+    "related_quran": [
+      { "surah": 24, "ayah": 55, "reference": "Surah An-Nur 24:55", "excerpt": "Allah has promised those who have believed among you and done righteous deeds that He will..." },
+      { "surah": 21, "ayah": 105, "reference": "Surah Al-Anbiya 21:105", "excerpt": "Indeed, the righteous will inherit the earth." }
+    ],
+    "related_hadith": [{ "reference": "Imam Hasan al-Askari", "text": "Father of Imam al-Mahdi; lived under Abbasid surveillance in Samarra" }],
+    "hadith_relevance_anchors": [
+      "Hasan al-Askari",
+      "al-Askari",
+      "Imam al-Askari",
+      "العسكري",
+      "الحسن العسکری"
+    ],
+    "hadith_search_queries": [
+      { "query": "Hasan al-Askari" },
+      { "query": "al-Askari" }
+    ],
+    "timeline": [
+      { "year": "846 CE", "event": "Born in Madinah" },
+      { "year": "868 CE", "event": "Became Imam" },
+      { "year": "874 CE", "event": "Martyrdom in Samarra" }
+    ]
+  },
+  {
+    "id": "muhammad-al-mahdi",
+    "name": "Muhammad al-Mahdi",
+    "arabic": "محمد المهدي",
+    "title": "al-Mahdi, al-Hujjah (The Guided One, The Proof)",
+    "shortDescription": "Twelfth Imam, the awaited savior who will establish justice on earth.",
+    "category": "imam",
+    "imamNumber": 12,
+    "born": "15th Shaban, 255 AH / 869 CE, Samarra",
+    "periodOfImamate": "Ongoing (in occultation)",
+    "parents": { "father": "Imam Hasan al-Askari", "mother": "Narjis" },
+    "biography": "Imam Muhammad al-Mahdi (may God hasten his reappearance) is the twelfth and final Imam. He is in occultation and will reappear to fill the earth with justice and equity.",
+    "teachings": ["Awaiting the savior", "Preparation for his return", "Justice and equity"],
+    "quotes": [
+      { "text": "The one who awaits our reappearance is like one who is under the tent of the Imam.", "source": "Hadith" },
+      { "text": "He will fill the earth with justice and equity as it was filled with oppression and tyranny.", "source": "Prophetic tradition" }
+    ],
+    "related_quran": [
+      { "surah": 21, "ayah": 105, "reference": "Surah Al-Anbiya 21:105", "excerpt": "Indeed, the righteous will inherit the earth." },
+      { "surah": 24, "ayah": 55, "reference": "Surah An-Nur 24:55", "excerpt": "Allah has promised those who have believed... that He will grant them succession upon the earth." }
+    ],
+    "related_hadith": [
+      { "reference": "Prophet Muhammad", "text": "The Mahdi is from my household; Allah will establish justice through him." },
+      { "reference": "Prophet Muhammad", "text": "Even if one day remains of the world, Allah will extend it until the Mahdi appears." }
+    ],
+    "hadith_relevance_anchors": [
+      "al-Mahdi",
+      "Imam Mahdi",
+      "Muhammad al-Mahdi",
+      "Hujjah",
+      "al-Hujjah",
+      "المهدي",
+      "ابن الحسن"
+    ],
+    "hadith_search_queries": [
+      { "query": "Imam Mahdi" },
+      { "query": "al-Mahdi" }
+    ],
+    "timeline": [
+      { "year": "869 CE", "event": "Born in Samarra" },
+      { "year": "874 CE", "event": "Minor occultation began" },
+      { "year": "941 CE", "event": "Major occultation began" },
+      { "year": "Ongoing", "event": "In occultation until Allah's decree" }
+    ]
+  },
+  {
+    "id": "zaynab-bint-ali",
+    "name": "Zaynab bint Ali",
+    "arabic": "زينب بنت علي",
+    "title": "al-Aqilah; al-Hawraa'",
+    "kunya": "al-Hawraa'",
+    "shortDescription": "Daughter of Imam Ali, defender of the message of Karbala after Ashura.",
+    "category": "prominent",
+    "born": "5th Jumada al-Awwal, 5 AH",
+    "martyrdom": "15th Rajab, 62 AH",
+    "ageAtMartyrdom": 57,
+    "buried": "Damascus, Syria (most historians); also said Madinah or Cairo, Egypt",
+    "parents": { "father": "Imam Ali ibn Abi Talib", "mother": "Sayyida Fatimah bint Muhammad" },
+    "spouse": "Abdullah ibn Ja'far al-Tayyar",
+    "children": ["Ali", "Aun", "Muhammad", "Abbas", "Umm Kulthum"],
+    "biography": "Sayyida Zaynab witnessed the martyrdom of her children, nephews, and brothers Abbas and Imam Husayn at Karbala when she was 55. She became the pillar for the women and children. In Yazid's palace she declared: 'Do you assume that we became slaves or captives? By God, you will never erase the memory of us. Your view will be futile, your days will be short.' She is an example of steadfastness, courage, and strength.",
+    "teachings": ["Courage in speaking truth", "Preserving the message", "Resilience after tragedy"],
+    "quotes": [
+      { "text": "Do you assume that we became slaves or captives? By God, you will never erase the memory of us.", "source": "In Yazid's palace" },
+      { "text": "I did not leave for corruption or oppression. I left to seek reform in the nation of my grandfather.", "source": "Defending Imam Husayn's cause" }
+    ],
+    "related_quran": [
+      { "surah": 33, "ayah": 33, "reference": "Surah Al-Ahzab 33:33", "excerpt": "Allah intends only to remove from you the impurity, O people of the household..." },
+      { "surah": 42, "ayah": 23, "reference": "Surah Ash-Shura 42:23", "excerpt": "Say, I do not ask of you any reward for it except love of the near relatives." }
+    ],
+    "related_hadith": [{ "reference": "Sayyida Zaynab", "text": "Pillar for women and children after Karbala; defender of the message" }],
+    "hadith_relevance_anchors": [
+      "Zaynab",
+      "Zainab",
+      "Sayyida Zaynab",
+      "زینب",
+      "زينب"
+    ],
+    "hadith_search_queries": [
+      { "query": "Zaynab bint Ali" },
+      { "query": "Sayyida Zaynab" }
+    ],
+    "timeline": [
+      { "year": "626 CE", "event": "Born in Madinah" },
+      { "year": "680 CE", "event": "Witnessed Karbala, led prisoners" },
+      { "year": "682 CE", "event": "Martyrdom in Damascus" }
+    ]
+  },
+  {
+    "id": "abbas-ibn-ali",
+    "name": "Abbas ibn Ali",
+    "arabic": "العباس بن علي",
+    "title": "Qamar Bani Hashim (Moon of the Hashemites)",
+    "kunya": "Abu al-Fadl al-Abbas",
+    "shortDescription": "Standard-bearer of Karbala, half-brother of Imam Husayn, symbol of loyalty.",
+    "category": "prominent",
+    "born": "4th Shaban, 26 AH / 647 CE, Madinah",
+    "martyrdom": "10th Muharram, 61 AH / 680 CE, Battle of Karbala",
+    "ageAtMartyrdom": 33,
+    "buried": "Karbala, Iraq",
+    "parents": { "father": "Imam Ali ibn Abi Talib", "mother": "Fatimah bint Hizam al-Qilabiyyah (Umm al-Banin)" },
+    "biography": "Al-Abbas was called the full moon of Banu Hashim. He kept the banner of Imam Husayn. When the enemy blocked water, he recited: 'I am not afraid of death because death keeps calling for retaliation. I fight until I cannot be seen in the heat of the battlefield. My soul is to protect the soul of al-Mustafa, the purified one. I am al-Abbas and I have come with the water carrier.' He was martyred on the 10th of Muharram.",
+    "teachings": ["Loyalty to the Imam", "Sacrifice for family", "Courage in battle"],
+    "quotes": [
+      { "text": "I am not afraid of death because death keeps calling for retaliation. I fight until I cannot be seen in the heat of the battlefield.", "source": "At the Euphrates" },
+      { "text": "My soul is to protect the soul of al-Mustafa, the purified one. I am al-Abbas and I have come with the water carrier.", "source": "Al-Abbas" }
+    ],
+    "related_quran": [
+      { "surah": 2, "ayah": 153, "reference": "Surah Al-Baqarah 2:153", "excerpt": "O you who have believed, seek help through patience and prayer..." },
+      { "surah": 33, "ayah": 23, "reference": "Surah Al-Ahzab 33:23", "excerpt": "Among the believers are men who have been true to their covenant with Allah." }
+    ],
+    "related_hadith": [{ "reference": "Al-Abbas", "text": "Standard-bearer of Karbala; full moon of Banu Hashim" }],
+    "hadith_relevance_anchors": [
+      "al-Abbas",
+      "Al-Abbas",
+      "Abbas ibn",
+      "Abu al-Fadl",
+      "Abu al-Fadl al-Abbas",
+      "العباس",
+      "عمود الکربلاء"
+    ],
+    "hadith_search_queries": [
+      { "query": "Abbas ibn Ali" },
+      { "query": "Abu al-Fadl al-Abbas" }
+    ],
+    "timeline": [
+      { "year": "647 CE", "event": "Born in Madinah" },
+      { "year": "680 CE", "event": "Martyrdom at Karbala on Ashura" }
+    ]
+  }
+]

@@ -1,0 +1,301 @@
+{
+  "meta": {
+    "version": "1.0",
+    "description": "Prophet family trees with proper connectivity - direct, skip_generation, sibling",
+    "edgeTypes": {
+      "direct": "Solid line - direct parent-child",
+      "skip_generation": "Dashed line - generations skipped",
+      "sibling": "Horizontal - same parent",
+      "spouse": "Horizontal - marriage"
+    }
+  },
+  "trees": {
+    "idris": {
+      "title": "Family tree of Prophet Idris",
+      "rootId": "adam",
+      "nodes": [
+        { "id": "adam", "name": "Adam", "arabic": "آدم", "type": "prophet", "mentionedInQuran": true },
+        { "id": "sheth", "name": "Sheth (Seth)", "arabic": "شيث", "type": "person" },
+        { "id": "idris", "name": "Idris", "arabic": "إدريس", "type": "prophet", "mentionedInQuran": true }
+      ],
+      "edges": [
+        { "source": "adam", "target": "sheth", "type": "direct" },
+        { "source": "sheth", "target": "idris", "type": "skip_generation" }
+      ]
+    },
+    "adam": {
+      "title": "Family tree of Prophet Adam",
+      "rootId": "adam",
+      "nodes": [
+        { "id": "adam", "name": "Adam", "arabic": "آدم", "type": "prophet", "mentionedInQuran": true },
+        { "id": "hawwa", "name": "Hawwa (Eve)", "arabic": "حواء", "type": "person", "relation": "Wife" },
+        { "id": "qabil", "name": "Qabil (Cain)", "arabic": "قابيل", "type": "person" },
+        { "id": "habil", "name": "Habil (Abel)", "arabic": "هابيل", "type": "person" },
+        { "id": "sheth", "name": "Sheth (Seth)", "arabic": "شيث", "type": "person", "note": "Lineage continued through Sheth" }
+      ],
+      "edges": [
+        { "source": "adam", "target": "hawwa", "type": "spouse" },
+        { "source": "adam", "target": "qabil", "type": "direct" },
+        { "source": "adam", "target": "habil", "type": "sibling" },
+        { "source": "adam", "target": "sheth", "type": "sibling" }
+      ]
+    },
+    "nuh": {
+      "title": "Family tree of Prophet Nuh",
+      "rootId": "nuh",
+      "nodes": [
+        { "id": "nuh", "name": "Nuh", "arabic": "نوح", "type": "prophet", "mentionedInQuran": true },
+        { "id": "sam", "name": "Sam", "arabic": "سام", "type": "person" },
+        { "id": "yafith", "name": "Yafith", "arabic": "يافث", "type": "person" },
+        { "id": "artakhshad", "name": "Artakhshad", "arabic": "أرفخشذ", "type": "person" },
+        { "id": "shalikh", "name": "Shalikh", "arabic": "شالح", "type": "person" },
+        { "id": "abir", "name": "Abir", "arabic": "عابر", "type": "person" },
+        { "id": "falikh", "name": "Falikh", "arabic": "فالح", "type": "person" },
+        { "id": "nahur", "name": "Nahur", "arabic": "ناحور", "type": "person" },
+        { "id": "azar", "name": "Azar", "arabic": "آزر", "type": "person" },
+        { "id": "ibrahim", "name": "Ibrahim", "arabic": "إبراهيم", "type": "prophet", "mentionedInQuran": true },
+        { "id": "iram", "name": "Iram", "arabic": "إرم", "type": "person" },
+        { "id": "ars", "name": "'Ars", "arabic": "عارص", "type": "person" },
+        { "id": "salih", "name": "Salih", "arabic": "صالح", "type": "prophet", "mentionedInQuran": true }
+      ],
+      "edges": [
+        { "source": "nuh", "target": "sam", "type": "direct" },
+        { "source": "nuh", "target": "yafith", "type": "sibling" },
+        { "source": "sam", "target": "artakhshad", "type": "direct" },
+        { "source": "artakhshad", "target": "shalikh", "type": "direct" },
+        { "source": "shalikh", "target": "abir", "type": "direct" },
+        { "source": "shalikh", "target": "falikh", "type": "sibling" },
+        { "source": "abir", "target": "nahur", "type": "direct" },
+        { "source": "nahur", "target": "azar", "type": "direct" },
+        { "source": "azar", "target": "ibrahim", "type": "direct" },
+        { "source": "yafith", "target": "iram", "type": "direct" },
+        { "source": "iram", "target": "ars", "type": "direct" },
+        { "source": "ars", "target": "salih", "type": "direct" }
+      ]
+    },
+    "musa-harun": {
+      "title": "Family tree of Prophet Harun and Prophet Musa",
+      "rootId": "imran",
+      "nodes": [
+        { "id": "imran", "name": "Imran", "arabic": "عمران", "type": "person" },
+        { "id": "musa", "name": "Musa", "arabic": "موسى", "type": "prophet", "mentionedInQuran": true },
+        { "id": "harun", "name": "Harun", "arabic": "هارون", "type": "prophet", "mentionedInQuran": true },
+        { "id": "izar", "name": "Izar", "arabic": "عزار", "type": "person" },
+        { "id": "fahnaz", "name": "Fahnaz", "arabic": "فحناز", "type": "person" },
+        { "id": "yasin", "name": "Yasin", "arabic": "ياسين", "type": "person" },
+        { "id": "ukhtub", "name": "Ukhtub", "arabic": "أختوب", "type": "person" },
+        { "id": "ilyas", "name": "Ilyas", "arabic": "إلياس", "type": "prophet", "mentionedInQuran": true },
+        { "id": "alyasa", "name": "Alyasa'", "arabic": "اليسع", "type": "prophet", "mentionedInQuran": true }
+      ],
+      "edges": [
+        { "source": "imran", "target": "musa", "type": "direct" },
+        { "source": "imran", "target": "harun", "type": "sibling" },
+        { "source": "harun", "target": "izar", "type": "direct" },
+        { "source": "izar", "target": "fahnaz", "type": "direct" },
+        { "source": "fahnaz", "target": "yasin", "type": "direct" },
+        { "source": "fahnaz", "target": "ukhtub", "type": "sibling" },
+        { "source": "yasin", "target": "ilyas", "type": "direct" },
+        { "source": "ukhtub", "target": "alyasa", "type": "direct" }
+      ]
+    },
+    "hud-lut": {
+      "title": "Family tree of Prophet Hud and Prophet Lut",
+      "rootId": "aush",
+      "nodes": [
+        { "id": "aush", "name": "Aush", "arabic": "عوص", "type": "person" },
+        { "id": "ad", "name": "Ad", "arabic": "عاد", "type": "person" },
+        { "id": "khulud", "name": "Khulud", "arabic": "خلود", "type": "person" },
+        { "id": "raya", "name": "Raya", "arabic": "رعاية", "type": "person" },
+        { "id": "abdullah-hud", "name": "Abdullah", "arabic": "عبدالله", "type": "person" },
+        { "id": "hud", "name": "Hud", "arabic": "هود", "type": "prophet", "mentionedInQuran": true },
+        { "id": "haran", "name": "Haran", "arabic": "هاران", "type": "person" },
+        { "id": "lut", "name": "Lut", "arabic": "لوط", "type": "prophet", "mentionedInQuran": true },
+        { "id": "safyun", "name": "Safyun", "arabic": "صفيون", "type": "person" },
+        { "id": "shuayb", "name": "Shu'ayb", "arabic": "شعيب", "type": "prophet", "mentionedInQuran": true }
+      ],
+      "edges": [
+        { "source": "aush", "target": "ad", "type": "direct" },
+        { "source": "ad", "target": "khulud", "type": "direct" },
+        { "source": "khulud", "target": "raya", "type": "direct" },
+        { "source": "raya", "target": "abdullah-hud", "type": "direct" },
+        { "source": "abdullah-hud", "target": "hud", "type": "direct" },
+        { "source": "hud", "target": "haran", "type": "direct" },
+        { "source": "haran", "target": "lut", "type": "direct" },
+        { "source": "lut", "target": "safyun", "type": "collateral" },
+        { "source": "safyun", "target": "shuayb", "type": "direct" }
+      ]
+    },
+    "ibrahim": {
+      "title": "Family tree of Prophet Ibrahim",
+      "rootId": "nuh",
+      "nodes": [
+        { "id": "nuh", "name": "Nuh", "arabic": "نوح", "type": "prophet", "mentionedInQuran": true },
+        { "id": "sam", "name": "Sam", "arabic": "سام", "type": "person" },
+        { "id": "azar", "name": "Azar", "arabic": "آزر", "type": "person" },
+        { "id": "ibrahim", "name": "Ibrahim", "arabic": "إبراهيم", "type": "prophet", "mentionedInQuran": true },
+        { "id": "ismail", "name": "Isma'il", "arabic": "إسماعيل", "type": "prophet", "mentionedInQuran": true },
+        { "id": "ishaq", "name": "Ishaq", "arabic": "إسحاق", "type": "prophet", "mentionedInQuran": true },
+        { "id": "madyan", "name": "Madyan", "arabic": "مدين", "type": "person" }
+      ],
+      "edges": [
+        { "source": "nuh", "target": "sam", "type": "direct" },
+        { "source": "sam", "target": "azar", "type": "skip_generation" },
+        { "source": "azar", "target": "ibrahim", "type": "direct" },
+        { "source": "ibrahim", "target": "ismail", "type": "direct" },
+        { "source": "ibrahim", "target": "ishaq", "type": "sibling" },
+        { "source": "ibrahim", "target": "madyan", "type": "sibling" }
+      ]
+    },
+    "yusuf": {
+      "title": "Family tree of Prophet Yusuf",
+      "rootId": "yaqub",
+      "nodes": [
+        { "id": "yaqub", "name": "Yaqub", "arabic": "يعقوب", "type": "prophet", "mentionedInQuran": true },
+        { "id": "imran", "name": "Imran", "arabic": "عمران", "type": "person" },
+        { "id": "kohath", "name": "Kohath", "arabic": "قاهات", "type": "person" },
+        { "id": "levi", "name": "Levi", "arabic": "لاوي", "type": "person" },
+        { "id": "bunyamin", "name": "Bunyamin", "arabic": "بنيامين", "type": "person" },
+        { "id": "yusuf", "name": "Yusuf", "arabic": "يوسف", "type": "prophet", "mentionedInQuran": true },
+        { "id": "yahudza", "name": "Yahudza", "arabic": "يهوذا", "type": "person" },
+        { "id": "abumata", "name": "Abumata", "arabic": "أبوماطا", "type": "person" },
+        { "id": "matta", "name": "Matta", "arabic": "ماطا", "type": "person" },
+        { "id": "yunus", "name": "Yunus", "arabic": "يونس", "type": "prophet", "mentionedInQuran": true },
+        { "id": "bares", "name": "Bares", "arabic": "بارص", "type": "person" },
+        { "id": "hasrun", "name": "Hasrun", "arabic": "حصرون", "type": "person" }
+      ],
+      "edges": [
+        { "source": "yaqub", "target": "imran", "type": "direct" },
+        { "source": "yaqub", "target": "kohath", "type": "sibling" },
+        { "source": "yaqub", "target": "levi", "type": "sibling" },
+        { "source": "yaqub", "target": "bunyamin", "type": "sibling" },
+        { "source": "yaqub", "target": "yusuf", "type": "sibling" },
+        { "source": "yaqub", "target": "yahudza", "type": "sibling" },
+        { "source": "bunyamin", "target": "abumata", "type": "direct" },
+        { "source": "abumata", "target": "matta", "type": "direct" },
+        { "source": "matta", "target": "yunus", "type": "direct" },
+        { "source": "yahudza", "target": "bares", "type": "direct" },
+        { "source": "bares", "target": "hasrun", "type": "direct" }
+      ]
+    },
+    "dawud-sulayman": {
+      "title": "Family tree of Prophet Daud and Sulaiman",
+      "rootId": "uwaid",
+      "nodes": [
+        { "id": "uwaid", "name": "Uwaid", "arabic": "عويد", "type": "person" },
+        { "id": "dawud", "name": "Dawud", "arabic": "داود", "type": "prophet", "mentionedInQuran": true },
+        { "id": "sulayman", "name": "Sulayman", "arabic": "سليمان", "type": "prophet", "mentionedInQuran": true },
+        { "id": "hezekiah", "name": "Hezekiah", "arabic": "حزقيا", "type": "person" },
+        { "id": "heli", "name": "Heli", "arabic": "هالي", "type": "person" },
+        { "id": "maryam", "name": "Maryam", "arabic": "مريم", "type": "person" },
+        { "id": "isa", "name": "Isa", "arabic": "عيسى", "type": "prophet", "mentionedInQuran": true },
+        { "id": "zakariya", "name": "Zakariya", "arabic": "زكريا", "type": "prophet", "mentionedInQuran": true },
+        { "id": "yahya", "name": "Yahya", "arabic": "يحيى", "type": "prophet", "mentionedInQuran": true }
+      ],
+      "edges": [
+        { "source": "uwaid", "target": "dawud", "type": "direct" },
+        { "source": "dawud", "target": "sulayman", "type": "direct" },
+        { "source": "sulayman", "target": "hezekiah", "type": "skip_generation" },
+        { "source": "hezekiah", "target": "heli", "type": "direct" },
+        { "source": "heli", "target": "maryam", "type": "direct" },
+        { "source": "maryam", "target": "isa", "type": "direct" },
+        { "source": "hezekiah", "target": "zakariya", "type": "skip_generation" },
+        { "source": "zakariya", "target": "yahya", "type": "direct" }
+      ]
+    },
+    "ayyub-dhul-kifl": {
+      "title": "Family tree of Prophet Ayyub and Dhu'l-Kifl",
+      "rootId": "yaqub",
+      "nodes": [
+        { "id": "yaqub", "name": "Yaqub", "arabic": "يعقوب", "type": "prophet", "mentionedInQuran": true },
+        { "id": "yahudza", "name": "Yahudza", "arabic": "يهوذا", "type": "person" },
+        { "id": "bares", "name": "Bares", "arabic": "بارص", "type": "person" },
+        { "id": "hasrun", "name": "Hasrun", "arabic": "حصرون", "type": "person" },
+        { "id": "raum", "name": "Raum", "arabic": "راعوم", "type": "person" },
+        { "id": "ummanizab", "name": "Ummanizab", "arabic": "أمّنيزاب", "type": "person" },
+        { "id": "yaakboun", "name": "Yaakboun", "arabic": "يعقوبون", "type": "person" },
+        { "id": "ayyub", "name": "Ayyub", "arabic": "أيوب", "type": "prophet", "mentionedInQuran": true },
+        { "id": "rahma", "name": "Rahma", "arabic": "رحمة", "type": "person", "relation": "Wife" },
+        { "id": "dhul-kifl", "name": "Dhu'l-Kifl", "arabic": "ذو الكفل", "type": "prophet", "mentionedInQuran": true }
+      ],
+      "edges": [
+        { "source": "yaqub", "target": "yahudza", "type": "direct" },
+        { "source": "yahudza", "target": "bares", "type": "direct" },
+        { "source": "bares", "target": "hasrun", "type": "direct" },
+        { "source": "hasrun", "target": "raum", "type": "direct" },
+        { "source": "raum", "target": "ummanizab", "type": "direct" },
+        { "source": "ummanizab", "target": "yaakboun", "type": "direct" },
+        { "source": "yaakboun", "target": "ayyub", "type": "direct" },
+        { "source": "ayyub", "target": "rahma", "type": "spouse" },
+        { "source": "ayyub", "target": "dhul-kifl", "type": "direct" }
+      ]
+    },
+    "prophet-muhammad": {
+      "title": "Prophet Muhammad's family tree",
+      "rootId": "prophet-muhammad",
+      "nodes": [
+        { "id": "prophet-muhammad", "name": "Muhammad", "arabic": "محمد", "type": "prophet", "mentionedInQuran": true },
+        { "id": "khadijah", "name": "Khadijah", "arabic": "خديجة", "type": "person", "relation": "First wife" },
+        { "id": "fatima", "name": "Fatima", "arabic": "فاطمة", "type": "person" },
+        { "id": "ali", "name": "Ali", "arabic": "علي", "type": "person", "relation": "Son-in-law" },
+        { "id": "hasan", "name": "Hasan", "arabic": "حسن", "type": "person" },
+        { "id": "husayn", "name": "Husayn", "arabic": "حسين", "type": "person" },
+        { "id": "zaynab-d", "name": "Zaynab", "arabic": "زينب", "type": "person" },
+        { "id": "ruqayyah", "name": "Ruqayyah", "arabic": "رقية", "type": "person" },
+        { "id": "uthman", "name": "Uthman", "arabic": "عثمان", "type": "person", "relation": "Son-in-law" },
+        { "id": "qasim", "name": "Qasim", "arabic": "القاسم", "type": "person" },
+        { "id": "abdullah-son", "name": "Abdullah", "arabic": "عبدالله", "type": "person" },
+        { "id": "aisha", "name": "Aisha", "arabic": "عائشة", "type": "person", "relation": "Wife" },
+        { "id": "sawda", "name": "Sawda", "arabic": "سودة", "type": "person", "relation": "Wife" },
+        { "id": "hafsa", "name": "Hafsa", "arabic": "حفصة", "type": "person", "relation": "Wife" },
+        { "id": "zayd", "name": "Zayd", "arabic": "زيد", "type": "person", "relation": "Adopted son" },
+        { "id": "maria", "name": "Maria", "arabic": "مارية", "type": "person", "relation": "Wife" },
+        { "id": "ibrahim-son", "name": "Ibrahim", "arabic": "إبراهيم", "type": "person" }
+      ],
+      "edges": [
+        { "source": "prophet-muhammad", "target": "khadijah", "type": "spouse" },
+        { "source": "khadijah", "target": "fatima", "type": "direct" },
+        { "source": "khadijah", "target": "zaynab-d", "type": "sibling" },
+        { "source": "khadijah", "target": "ruqayyah", "type": "sibling" },
+        { "source": "khadijah", "target": "qasim", "type": "sibling" },
+        { "source": "khadijah", "target": "abdullah-son", "type": "sibling" },
+        { "source": "fatima", "target": "ali", "type": "spouse" },
+        { "source": "ali", "target": "hasan", "type": "direct" },
+        { "source": "ali", "target": "husayn", "type": "sibling" },
+        { "source": "ruqayyah", "target": "uthman", "type": "spouse" },
+        { "source": "prophet-muhammad", "target": "aisha", "type": "spouse" },
+        { "source": "prophet-muhammad", "target": "sawda", "type": "spouse" },
+        { "source": "prophet-muhammad", "target": "hafsa", "type": "spouse" },
+        { "source": "prophet-muhammad", "target": "zayd", "type": "skip_generation" },
+        { "source": "prophet-muhammad", "target": "maria", "type": "spouse" },
+        { "source": "maria", "target": "ibrahim-son", "type": "direct" }
+      ]
+    }
+  },
+  "prophetToTree": {
+    "adam": "adam",
+    "idris": "idris",
+    "nuh": "nuh",
+    "salih": "nuh",
+    "musa": "musa-harun",
+    "harun": "musa-harun",
+    "ilyas": "musa-harun",
+    "alyasa": "musa-harun",
+    "hud": "hud-lut",
+    "lut": "hud-lut",
+    "shuayb": "hud-lut",
+    "ibrahim": "ibrahim",
+    "ismail": "ibrahim",
+    "ishaq": "ibrahim",
+    "yaqub": "yusuf",
+    "yusuf": "yusuf",
+    "yunus": "yusuf",
+    "ayyub": "ayyub-dhul-kifl",
+    "dhul-kifl": "ayyub-dhul-kifl",
+    "dawud": "dawud-sulayman",
+    "sulayman": "dawud-sulayman",
+    "zakariya": "dawud-sulayman",
+    "yahya": "dawud-sulayman",
+    "isa": "dawud-sulayman",
+    "prophet-muhammad": "prophet-muhammad"
+  }
+}

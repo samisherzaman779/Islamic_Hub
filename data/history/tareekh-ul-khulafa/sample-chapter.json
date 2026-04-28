@@ -1,0 +1,42 @@
+{
+  "id": "sample-chapter",
+  "title": {
+    "urdu": "نمونہ باب",
+    "english": "Sample chapter"
+  },
+  "sections": [
+    {
+      "id": "sample-chapter-s0-3",
+      "type": "heading",
+      "urdu": "عنوان اردو",
+      "english": "Heading EN"
+    },
+    {
+      "id": "sample-chapter-s1-0",
+      "type": "paragraph",
+      "urdu": "یہ ایک پیراگراف ہے جو مطالعہ کا نمونہ فراہم کرتا ہے",
+      "english": "This paragraph illustrates the ingest format for bilingual body text."
+    },
+    {
+      "id": "sample-chapter-s2-2",
+      "type": "subheading",
+      "urdu": "ذیلی عنوان",
+      "english": "Subheading EN"
+    },
+    {
+      "id": "sample-chapter-s3-1",
+      "type": "quote",
+      "urdu": "حوالہ یا اقتباس",
+      "english": "Quote or excerpt for demonstration."
+    }
+  ],
+  "summary": {
+    "urdu": "مختصر تعارف — یہ نمونہ ہے۔",
+    "english": "Brief intro — this is sample ingest text."
+  },
+  "era": "general",
+  "keywords": [
+    "sample",
+    "intro"
+  ]
+}

@@ -1,0 +1,611 @@
+{
+  "meta": {
+    "version": "1.0",
+    "description": "Miracles (Mu'jizat) of prophets from Quran and authentic Islamic tradition",
+    "sources": ["Quran", "Authentic Hadith", "Tafsir Ibn Kathir"]
+  },
+  "prophets": {
+    "adam": [
+      {
+        "id": "adam-creation",
+        "title": "Creation from clay",
+        "description": "Allah created Adam from clay and breathed into him the soul, making him the first human.",
+        "quran_reference": "2:30-34",
+        "hadith_reference": null,
+        "related_entities": ["Hawwa"]
+      },
+      {
+        "id": "adam-names",
+        "title": "Knowledge of all names",
+        "description": "Allah taught Adam the names of all things, which the angels did not know.",
+        "quran_reference": "2:31",
+        "hadith_reference": null,
+        "related_entities": []
+      },
+      {
+        "id": "adam-prostration",
+        "title": "Prostration of angels",
+        "description": "Allah commanded the angels to prostrate to Adam. All obeyed except Iblis.",
+        "quran_reference": "2:34, 7:11",
+        "hadith_reference": null,
+        "related_entities": ["Iblis"]
+      },
+      {
+        "id": "adam-speech",
+        "title": "Direct speech with Allah",
+        "description": "Adam received words of repentance directly from his Lord and was forgiven.",
+        "quran_reference": "2:37",
+        "hadith_reference": null,
+        "related_entities": []
+      }
+    ],
+    "idris": [
+      {
+        "id": "idris-elevation",
+        "title": "Elevation to heaven",
+        "description": "Idris was raised to a high station by Allah. Some scholars hold he was taken up alive.",
+        "quran_reference": "19:56-57",
+        "hadith_reference": "Sahih al-Bukhari",
+        "related_entities": []
+      },
+      {
+        "id": "idris-knowledge",
+        "title": "Gift of wisdom and knowledge",
+        "description": "Idris was given great wisdom and was among the first to write with a pen.",
+        "quran_reference": "19:56",
+        "hadith_reference": null,
+        "related_entities": []
+      }
+    ],
+    "nuh": [
+      {
+        "id": "nuh-ark",
+        "title": "The Ark (Safina)",
+        "description": "Allah commanded Nuh to build an ark. It carried the believers and pairs of animals through the flood.",
+        "quran_reference": "11:37-44, 23:27",
+        "hadith_reference": null,
+        "related_entities": []
+      },
+      {
+        "id": "nuh-flood",
+        "title": "The Great Flood",
+        "description": "Allah sent a flood that destroyed the disbelievers. The ark sailed safely by Allah's command.",
+        "quran_reference": "11:40-44",
+        "hadith_reference": null,
+        "related_entities": []
+      },
+      {
+        "id": "nuh-longevity",
+        "title": "Extraordinary longevity",
+        "description": "Nuh lived for 950 years, preaching to his people.",
+        "quran_reference": "29:14",
+        "hadith_reference": null,
+        "related_entities": []
+      }
+    ],
+    "hud": [
+      {
+        "id": "hud-survival",
+        "title": "Survival of believers",
+        "description": "Hud and the believers were saved when a violent wind destroyed the people of Ad.",
+        "quran_reference": "41:16, 46:24-25",
+        "hadith_reference": null,
+        "related_entities": []
+      }
+    ],
+    "salih": [
+      {
+        "id": "salih-camel",
+        "title": "The She-Camel (Naqat Allah)",
+        "description": "Allah sent a she-camel as a sign. She emerged from a rock and was to share water with the people of Thamud.",
+        "quran_reference": "7:73, 11:64, 26:155",
+        "hadith_reference": null,
+        "related_entities": []
+      },
+      {
+        "id": "salih-rock",
+        "title": "Camel from the rock",
+        "description": "The she-camel came out of a solid rock as a clear sign from Allah.",
+        "quran_reference": "7:73",
+        "hadith_reference": null,
+        "related_entities": []
+      }
+    ],
+    "lut": [
+      {
+        "id": "lut-escape",
+        "title": "Escape of Lut and believers",
+        "description": "Lut and his family (except his wife) were saved when Allah destroyed the people of Sodom.",
+        "quran_reference": "11:81, 15:59-60",
+        "hadith_reference": null,
+        "related_entities": []
+      },
+      {
+        "id": "lut-blindness",
+        "title": "Blinding of the transgressors",
+        "description": "The angels struck the people of Lut with blindness when they sought to harm the guests.",
+        "quran_reference": "15:72-73",
+        "hadith_reference": null,
+        "related_entities": []
+      }
+    ],
+    "ibrahim": [
+      {
+        "id": "ibrahim-fire",
+        "title": "Fire did not burn him",
+        "description": "When Ibrahim was thrown into fire, Allah commanded it to be cool and safe for him.",
+        "quran_reference": "21:69, 37:97",
+        "hadith_reference": null,
+        "related_entities": ["Nimrod"]
+      },
+      {
+        "id": "ibrahim-birds",
+        "title": "Birds brought to life",
+        "description": "Ibrahim asked Allah to show him how He gives life to the dead. Allah had him take four birds, cut them, place parts on hills, then call them—they came flying.",
+        "quran_reference": "2:260",
+        "hadith_reference": null,
+        "related_entities": []
+      },
+      {
+        "id": "ibrahim-guests",
+        "title": "Angels as guests",
+        "description": "Angels came to Ibrahim in human form and announced the birth of Ishaq. Ibrahim served them a calf.",
+        "quran_reference": "11:69-73, 51:24-30",
+        "hadith_reference": null,
+        "related_entities": ["ishaq", "Sarah"]
+      },
+      {
+        "id": "ibrahim-ram",
+        "title": "Ram in place of sacrifice",
+        "description": "When Ibrahim was about to sacrifice Isma'il, Allah provided a ram to sacrifice instead.",
+        "quran_reference": "37:102-107",
+        "hadith_reference": null,
+        "related_entities": ["ismail"]
+      }
+    ],
+    "ismail": [
+      {
+        "id": "ismail-water",
+        "title": "Zamzam spring",
+        "description": "When Hajar and Isma'il were in Makkah, Allah caused the spring of Zamzam to gush forth.",
+        "quran_reference": null,
+        "hadith_reference": "Sahih al-Bukhari",
+        "related_entities": ["Hajar", "ibrahim"]
+      },
+      {
+        "id": "ismail-kaaba",
+        "title": "Building the Kaaba",
+        "description": "Isma'il assisted Ibrahim in building the Kaaba by Allah's command.",
+        "quran_reference": "2:127",
+        "hadith_reference": null,
+        "related_entities": ["ibrahim"]
+      }
+    ],
+    "ishaq": [
+      {
+        "id": "ishaq-birth",
+        "title": "Birth in old age",
+        "description": "Ishaq was born to Ibrahim and Sarah when they were very old, as glad tidings from the angels.",
+        "quran_reference": "11:71-72, 37:112",
+        "hadith_reference": null,
+        "related_entities": ["ibrahim", "Sarah"]
+      }
+    ],
+    "yaqub": [
+      {
+        "id": "yaqub-vision",
+        "title": "Prophecy and visions",
+        "description": "Yaqub received revelation and was given knowledge of the unseen regarding Yusuf.",
+        "quran_reference": "12:6, 12:86",
+        "hadith_reference": null,
+        "related_entities": ["yusuf"]
+      }
+    ],
+    "yusuf": [
+      {
+        "id": "yusuf-dream",
+        "title": "True dreams",
+        "description": "Yusuf's dreams of the sun, moon, and stars prostrating to him came true when his family came to Egypt.",
+        "quran_reference": "12:4, 12:100",
+        "hadith_reference": null,
+        "related_entities": ["yaqub"]
+      },
+      {
+        "id": "yusuf-interpretation",
+        "title": "Interpretation of dreams",
+        "description": "Allah taught Yusuf the interpretation of dreams, including the king's dream of seven fat and seven lean cows.",
+        "quran_reference": "12:43-49",
+        "hadith_reference": null,
+        "related_entities": []
+      },
+      {
+        "id": "yusuf-shirt",
+        "title": "Shirt that restored sight",
+        "description": "When Yusuf's shirt was cast over Yaqub's face, his sight was restored.",
+        "quran_reference": "12:96",
+        "hadith_reference": null,
+        "related_entities": ["yaqub"]
+      }
+    ],
+    "shuayb": [
+      {
+        "id": "shuayb-punishment",
+        "title": "Day of the Canopy",
+        "description": "The disbelievers of Madyan were destroyed. Shu'ayb and the believers were saved.",
+        "quran_reference": "7:91-93, 11:94-95",
+        "hadith_reference": null,
+        "related_entities": []
+      }
+    ],
+    "ayyub": [
+      {
+        "id": "ayyub-healing",
+        "title": "Healing from severe illness",
+        "description": "Ayyub was tested with severe illness. When he called upon Allah, he was healed and his family was restored.",
+        "quran_reference": "21:83-84, 38:41-44",
+        "hadith_reference": null,
+        "related_entities": []
+      },
+      {
+        "id": "ayyub-spring",
+        "title": "Spring of water",
+        "description": "Allah commanded Ayyub to strike the ground with his foot, and a cool spring gushed forth for bathing and drinking.",
+        "quran_reference": "38:42",
+        "hadith_reference": null,
+        "related_entities": []
+      }
+    ],
+    "dhul-kifl": [
+      {
+        "id": "dhul-kifl-patience",
+        "title": "Exemplary patience",
+        "description": "Dhu'l-Kifl was known for his patience and devotion. He is mentioned among the patient and righteous.",
+        "quran_reference": "21:85, 38:48",
+        "hadith_reference": null,
+        "related_entities": []
+      }
+    ],
+    "musa": [
+      {
+        "id": "musa-staff",
+        "title": "Staff turning into serpent",
+        "description": "Musa's staff was cast down and became a serpent that swallowed the magicians' ropes.",
+        "quran_reference": "7:107, 20:20, 26:32",
+        "hadith_reference": null,
+        "related_entities": ["harun", "Pharaoh"]
+      },
+      {
+        "id": "musa-hand",
+        "title": "White hand (Yad al-Bayda)",
+        "description": "When Musa drew his hand from his bosom, it came forth white and radiant without any harm.",
+        "quran_reference": "7:108, 20:22, 26:33",
+        "hadith_reference": null,
+        "related_entities": ["Pharaoh"]
+      },
+      {
+        "id": "musa-sea",
+        "title": "Parting of the Red Sea",
+        "description": "Allah parted the sea for Bani Israel. They crossed safely. Pharaoh and his army were drowned.",
+        "quran_reference": "20:77-78, 26:63-66",
+        "hadith_reference": null,
+        "related_entities": ["harun", "Pharaoh"]
+      },
+      {
+        "id": "musa-rock",
+        "title": "Water from the rock",
+        "description": "Musa struck the rock with his staff and twelve springs gushed forth, one for each tribe.",
+        "quran_reference": "2:60, 7:160",
+        "hadith_reference": null,
+        "related_entities": []
+      },
+      {
+        "id": "musa-speech",
+        "title": "Direct speech with Allah",
+        "description": "Allah spoke directly to Musa on Mount Sinai during the forty nights.",
+        "quran_reference": "4:164, 7:143-144",
+        "hadith_reference": null,
+        "related_entities": []
+      },
+      {
+        "id": "musa-tawrat",
+        "title": "Receiving the Tawrat",
+        "description": "Musa received the Torah (Tawrat) as a revelation from Allah.",
+        "quran_reference": "7:142-145",
+        "hadith_reference": null,
+        "related_entities": []
+      }
+    ],
+    "harun": [
+      {
+        "id": "harun-partnership",
+        "title": "Partnership in prophethood",
+        "description": "Harun was granted prophethood and assisted Musa as his spokesman before Pharaoh.",
+        "quran_reference": "20:29-36, 28:34",
+        "hadith_reference": null,
+        "related_entities": ["musa"]
+      }
+    ],
+    "dawud": [
+      {
+        "id": "dawud-mountains",
+        "title": "Mountains and birds glorifying with him",
+        "description": "Allah made the mountains and birds repeat the glorification of Allah with Dawud.",
+        "quran_reference": "21:79, 34:10",
+        "hadith_reference": null,
+        "related_entities": []
+      },
+      {
+        "id": "dawud-iron",
+        "title": "Softening of iron",
+        "description": "Allah taught Dawud to make coats of mail and softened iron for him.",
+        "quran_reference": "34:10-11",
+        "hadith_reference": null,
+        "related_entities": []
+      },
+      {
+        "id": "dawud-jalut",
+        "title": "Victory over Jalut (Goliath)",
+        "description": "Dawud slew Jalut with a stone from his sling, by Allah's permission.",
+        "quran_reference": "2:251",
+        "hadith_reference": null,
+        "related_entities": []
+      },
+      {
+        "id": "dawud-zabur",
+        "title": "Receiving the Zabur",
+        "description": "Allah gave Dawud the Zabur (Psalms) as a revelation.",
+        "quran_reference": "4:163, 17:55",
+        "hadith_reference": null,
+        "related_entities": []
+      }
+    ],
+    "sulayman": [
+      {
+        "id": "sulayman-wind",
+        "title": "Control of the wind",
+        "description": "Allah subjected the wind to Sulayman, traveling a month's distance in a morning and a month's in an afternoon.",
+        "quran_reference": "21:81, 34:12, 38:36",
+        "hadith_reference": null,
+        "related_entities": []
+      },
+      {
+        "id": "sulayman-jinn",
+        "title": "Control of the jinn",
+        "description": "Allah subjected the jinn to Sulayman to build and dive for him.",
+        "quran_reference": "21:82, 34:12-13",
+        "hadith_reference": null,
+        "related_entities": []
+      },
+      {
+        "id": "sulayman-birds",
+        "title": "Understanding the speech of birds",
+        "description": "Sulayman was taught the language of birds and all creatures.",
+        "quran_reference": "27:16",
+        "hadith_reference": null,
+        "related_entities": []
+      },
+      {
+        "id": "sulayman-ant",
+        "title": "Conversation with the ant",
+        "description": "Sulayman heard an ant warning its colony and smiled, thanking Allah.",
+        "quran_reference": "27:18-19",
+        "hadith_reference": null,
+        "related_entities": []
+      },
+      {
+        "id": "sulayman-hudhud",
+        "title": "The hoopoe (Hudhud)",
+        "description": "The hoopoe brought news of Bilqis and the kingdom of Saba. Sulayman sent a letter inviting her to Islam.",
+        "quran_reference": "27:20-28",
+        "hadith_reference": null,
+        "related_entities": ["Bilqis"]
+      },
+      {
+        "id": "sulayman-throne",
+        "title": "Throne of Bilqis",
+        "description": "Sulayman asked for Bilqis's throne to be brought before she arrived. A jinn or one with knowledge brought it in the blink of an eye.",
+        "quran_reference": "27:38-40",
+        "hadith_reference": null,
+        "related_entities": ["Bilqis"]
+      }
+    ],
+    "ilyas": [
+      {
+        "id": "ilyas-rain",
+        "title": "Withholding and sending rain",
+        "description": "Ilyas prayed for rain to be withheld, then for it to return. Allah answered his prayers.",
+        "quran_reference": "37:125",
+        "hadith_reference": null,
+        "related_entities": []
+      },
+      {
+        "id": "ilyas-fire",
+        "title": "Fire from heaven",
+        "description": "When his people rejected him, Ilyas called upon Allah and fire came down upon the disbelievers.",
+        "quran_reference": null,
+        "hadith_reference": "Authentic tradition",
+        "related_entities": []
+      }
+    ],
+    "alyasa": [
+      {
+        "id": "alyasa-healing",
+        "title": "Healing the sick",
+        "description": "Alyasa' was granted the ability to heal the sick by Allah's permission.",
+        "quran_reference": "38:48",
+        "hadith_reference": null,
+        "related_entities": ["ilyas"]
+      }
+    ],
+    "yunus": [
+      {
+        "id": "yunus-whale",
+        "title": "In the belly of the whale",
+        "description": "Yunus was swallowed by a whale. He called upon Allah from the darkness and was delivered.",
+        "quran_reference": "37:139-145",
+        "hadith_reference": null,
+        "related_entities": []
+      },
+      {
+        "id": "yunus-deliverance",
+        "title": "Deliverance and repentance of his people",
+        "description": "When Yunus was cast ashore, his people had already believed. Allah increased them in guidance.",
+        "quran_reference": "10:98",
+        "hadith_reference": null,
+        "related_entities": []
+      }
+    ],
+    "zakariya": [
+      {
+        "id": "zakariya-yahya",
+        "title": "Birth of Yahya in old age",
+        "description": "Zakariya and his wife were barren and old. Allah granted them Yahya as a son.",
+        "quran_reference": "3:38-41, 19:2-15",
+        "hadith_reference": null,
+        "related_entities": ["yahya"]
+      },
+      {
+        "id": "zakariya-sign",
+        "title": "Sign of silence",
+        "description": "Zakariya was given a sign: he would not speak to people for three days except by gesture.",
+        "quran_reference": "3:41",
+        "hadith_reference": null,
+        "related_entities": []
+      }
+    ],
+    "yahya": [
+      {
+        "id": "yahya-wisdom",
+        "title": "Wisdom in childhood",
+        "description": "Yahya was given wisdom and prophethood while still a child.",
+        "quran_reference": "19:12",
+        "hadith_reference": null,
+        "related_entities": ["zakariya"]
+      },
+      {
+        "id": "yahya-purity",
+        "title": "Confirmation of Isa",
+        "description": "Yahya confirmed the word of Allah (Isa) and was pure and righteous.",
+        "quran_reference": "3:39",
+        "hadith_reference": null,
+        "related_entities": ["isa"]
+      }
+    ],
+    "isa": [
+      {
+        "id": "isa-birth",
+        "title": "Born without a father",
+        "description": "Isa was born to Maryam without a father, by the command of Allah.",
+        "quran_reference": "3:45-47, 19:20-21",
+        "hadith_reference": null,
+        "related_entities": ["Maryam"]
+      },
+      {
+        "id": "isa-infant",
+        "title": "Spoke as an infant",
+        "description": "Isa spoke in the cradle, declaring his prophethood and that he was a servant of Allah.",
+        "quran_reference": "3:46, 5:110, 19:29-33",
+        "hadith_reference": null,
+        "related_entities": ["Maryam"]
+      },
+      {
+        "id": "isa-blind",
+        "title": "Healing the blind",
+        "description": "Isa healed those born blind by Allah's permission.",
+        "quran_reference": "3:49, 5:110",
+        "hadith_reference": null,
+        "related_entities": []
+      },
+      {
+        "id": "isa-lepers",
+        "title": "Healing the lepers",
+        "description": "Isa healed those afflicted with leprosy by Allah's permission.",
+        "quran_reference": "3:49, 5:110",
+        "hadith_reference": null,
+        "related_entities": []
+      },
+      {
+        "id": "isa-dead",
+        "title": "Raising the dead",
+        "description": "Isa brought the dead to life by Allah's permission.",
+        "quran_reference": "3:49, 5:110",
+        "hadith_reference": null,
+        "related_entities": []
+      },
+      {
+        "id": "isa-birds",
+        "title": "Creating birds from clay",
+        "description": "Isa created birds from clay and breathed into them; they became living birds by Allah's permission.",
+        "quran_reference": "3:49, 5:110",
+        "hadith_reference": null,
+        "related_entities": []
+      },
+      {
+        "id": "isa-injil",
+        "title": "Receiving the Injil",
+        "description": "Allah gave Isa the Injil (Gospel) as a revelation.",
+        "quran_reference": "5:46",
+        "hadith_reference": null,
+        "related_entities": []
+      }
+    ],
+    "prophet-muhammad": [
+      {
+        "id": "muhammad-split-moon",
+        "title": "Splitting of the Moon",
+        "description": "The moon was split into two when the disbelievers of Makkah challenged the Prophet to show a sign.",
+        "quran_reference": "54:1-2",
+        "hadith_reference": "Sahih al-Bukhari, Sahih Muslim",
+        "related_entities": []
+      },
+      {
+        "id": "muhammad-isra-miraj",
+        "title": "Isra and Mi'raj",
+        "description": "The Prophet was taken from Makkah to Jerusalem (Isra) and then ascended through the heavens (Mi'raj) in one night.",
+        "quran_reference": "17:1",
+        "hadith_reference": "Sahih al-Bukhari, Sahih Muslim",
+        "related_entities": []
+      },
+      {
+        "id": "muhammad-water",
+        "title": "Water flowing from fingers",
+        "description": "Water flowed from the Prophet's fingers during the Battle of Hudaybiyyah, sufficient for the entire army.",
+        "quran_reference": null,
+        "hadith_reference": "Sahih al-Bukhari",
+        "related_entities": []
+      },
+      {
+        "id": "muhammad-food",
+        "title": "Multiplication of food",
+        "description": "A small amount of food was multiplied to feed many companions on several occasions.",
+        "quran_reference": null,
+        "hadith_reference": "Sahih al-Bukhari, Sahih Muslim",
+        "related_entities": []
+      },
+      {
+        "id": "muhammad-quran",
+        "title": "The Quran",
+        "description": "The Quran is the greatest miracle—the eternal, inimitable speech of Allah revealed to the Prophet.",
+        "quran_reference": "2:23, 17:88",
+        "hadith_reference": null,
+        "related_entities": []
+      },
+      {
+        "id": "muhammad-tree",
+        "title": "Tree trunk weeping",
+        "description": "When the Prophet moved from the mimbar to a pulpit, the tree trunk he used to lean on wept with longing.",
+        "quran_reference": null,
+        "hadith_reference": "Sahih al-Bukhari",
+        "related_entities": []
+      },
+      {
+        "id": "muhammad-healing",
+        "title": "Healing by his blessing",
+        "description": "The Prophet healed the sick through du'a and by the permission of Allah.",
+        "quran_reference": null,
+        "hadith_reference": "Sahih al-Bukhari, Sahih Muslim",
+        "related_entities": []
+      }
+    ]
+  }
+}

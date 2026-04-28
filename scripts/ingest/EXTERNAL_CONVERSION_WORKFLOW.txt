@@ -1,0 +1,67 @@
+================================================================================
+Tareekh al-Khulafa — offline conversion (Python OUTSIDE this repo)
+================================================================================
+
+Goal
+----
+Convert OCR / PDF export / Word dump → ONE UTF-8 file this ingest understands:
+  data/raw/history/tareekh-full.txt
+
+The conversion script should NOT live in this Next.js project folder. Put it next to
+the project (or anywhere else), run it, save output INTO the path below, then delete
+the external folder when you no longer need it.
+
+Canonical output path (inside THIS repo)
+----------------------------------------
+  data/raw/history/tareekh-full.txt
+
+Use forward slashes or escaped Windows paths. Example env var:
+  set TAREEKH_INGEST_OUT=D:\Projects\PP\Qur'an+Hadees_Platform_+_AI-Bot\data\raw\history\tareekh-full.txt
+
+Ingest format (must match)
+---------------------------
+See header comment in: scripts/ingest/tareekh-ul-khulafa.ts
+
+Quick checklist per chapter:
+  @@@@ CHAPTER:<slug>
+  title_ur: ...
+  title_en: ...
+  (optional meta: keywords, era, summary_ur, summary_en, caliph_ur, caliph_en)
+  ---
+  # Heading|||Heading EN
+  Body Ur line|||Body EN line
+  ## Sub|||Sub EN
+  > Quote|||Quote EN
+
+Chapter slugs must match the reader / index (use these ids):
+  muqadima, abu-bakr, umar, uthman, ali, umayyad, abbasid, major-rulers
+
+Starter Python stub (copy OUTSIDE repo)
+---------------------------------------
+  scripts/ingest/examples/offsite_convert_stub.py
+
+Copy that file to e.g. D:\tools\tareekh-convert\convert.py, edit `build_book_text()`
+with your logic, then:
+
+  set TAREEKH_INGEST_OUT=<path\to\repo>\data\raw\history\tareekh-full.txt
+  python convert.py --input <your_ocr_or_plain.txt>
+
+Then INSIDE the repo:
+  npm run ingest:tareekh -- --input data/raw/history/tareekh-full.txt --out data/history/tareekh-ul-khulafa --write-index
+  npm run validate:tareekh
+  npm run preprocess
+
+Smoke test without touching production index:
+  npm run ingest:tareekh
+
+After everything works
+----------------------
+Delete the external Python folder from disk (optional). Nothing in this repo depends on it.
+
+================================================================================
+Urdu / Roman Urdu short summary
+================================================================================
+• Poori kitab ka raw text (OCR se) pehle Python bahar project ke folder mein convert karo.
+• Output HAMESHA is repo ke andar: data/raw/history/tareekh-full.txt
+• Phir npm ingest / validate / preprocess — web aur RAG update ho jate hain.
+• Jab kaam ho jaye, bahar wali Python script delete kar den — zarurat nahi phir.

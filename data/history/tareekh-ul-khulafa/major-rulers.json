@@ -1,0 +1,76 @@
+{
+  "id": "major-rulers",
+  "title": {
+    "urdu": "نمایاں حکمران",
+    "english": "Major rulers and legacies"
+  },
+  "summary": {
+    "urdu": "اموی و عباسی اور دیگر ناموں کا مختصر خاکہ؛ گہرے مطالعہ کے لیے درسی مآخذ کی طرف اشارہ۔",
+    "english": "A concise roster bridging Umayyad, Abbasid, and other figures—points toward textbooks and critical histories for depth."
+  },
+  "keywords": ["survey", "major rulers", "Umayyad", "Abbasid", "legacies", "next steps"],
+  "era": "survey",
+  "sections": [
+    {
+      "id": "mr-h0",
+      "type": "heading",
+      "urdu": "تعارف",
+      "english": "Overview"
+    },
+    {
+      "id": "mr-p0",
+      "type": "paragraph",
+      "urdu": "یہ باب کتاب کے دوسرے ابواب میں نہ آنے والے یا مختصر رکھے گئے حکمرانوں کا ایک محدود خاکہ ہے۔ ناموں اور تاریخوں میں منابع کے اختلاف ممکن ہیں۔",
+      "english": "This capstone sketches notable rulers not given full chapters above. Dates and titles vary by source always verify with critical histories."
+    },
+    {
+      "id": "mr-sh1",
+      "type": "subheading",
+      "urdu": "راشدون کے بعد",
+      "english": "After the Rashidun pattern"
+    },
+    {
+      "id": "mr-p1",
+      "type": "paragraph",
+      "urdu": "معاویہ، عبد الملک، اور عمر بن عبد العزیز جیسے نام اموی روایت میں بار بار آتے ہیں۔ صالح بن عبد الملک اور دیگر کو بھی ذکر کیا جاتا ہے۔",
+      "english": "Muawiya Abd al-Malik and Umar ibn Abd al-Aziz recur in Umayyad narratives; Salih ibn Abd al-Malik and others appear in regional chronicles."
+    },
+    {
+      "id": "mr-h1",
+      "type": "heading",
+      "urdu": "عباسی نام",
+      "english": "Abbasid figures"
+    },
+    {
+      "id": "mr-p2",
+      "type": "paragraph",
+      "urdu": "ہارون الرشید اور المامون علم و انتظام کی روایتوں میں نمایاں ہیں۔ بعد میں انتشارِ طاقت اور علاقائی سلطنتوں کا سلسلہ بڑھتا ہے۔",
+      "english": "Harun al-Rashid and al-Mamun anchor imperial Abbasid memory for scholarship and rule; later centuries fragment political unity though cultural ties persist."
+    },
+    {
+      "id": "mr-q1",
+      "type": "quote",
+      "urdu": "نام بڑے ہو سکتے ہیں؛ عدل و احسان کا معیار ہمیشہ ذاتی تقوا اور مشروط تاریخ پر رہتا ہے۔",
+      "english": "Great titles exist; the measure of justice and mercy stays tied to conscience and careful historical reading."
+    },
+    {
+      "id": "mr-h2",
+      "type": "heading",
+      "urdu": "آگے کیا پڑھیں",
+      "english": "What to read next"
+    },
+    {
+      "id": "mr-p3",
+      "type": "paragraph",
+      "urdu": "درسی تاریخ، نقشے، اور اولین مآخذ کا مطالعہ ضروری ہے۔ یہ ڈیجیٹل کتاب تعارف دے؛ تحقیق کا راستہ آپ کا ہے۔",
+      "english": "Use textbooks maps and primary-facing scholarship next this digital reader only introduces the terrain."
+    },
+    {
+      "id": "mr-hf1",
+      "type": "hadith_ref",
+      "urdu": "سنت نبوی صلی اللہ علیہ وسلم اور صحابہ کی فضیلت عام طور پر حدیثِ صحیح و مسند میں علما کی بحث ہے۔",
+      "english": "Virtues of Prophetic sunnah and companionship belong to hadith corpora and scholarly debate not to one dynastic chapter alone.",
+      "ref": { "kind": "hadith", "collection": "Sahih Muslim", "hadithNumber": 1 }
+    }
+  ]
+}
